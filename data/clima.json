@@ -1,33 +1,6 @@
 {
- "atualizadoEm": "2026-11-27T18:16:00-03:00",
+ "atualizadoEm": "2026-11-30T12:35:00-03:00",
  "noticias": [
-  {
-   "titulo": "INMET emite alertas de tempestade para Minas Gerais; Norte do estado tem risco de temporais",
-   "fonte": "Sou Notícia",
-   "data": "17/11/2026",
-   "url": "https://www.sounoticia.com.br/noticia/141110/clima-e-tempo/inmet-emite-alertas-de-tempestade-para-minas-gerais-norte-do-estado-tem-risco-de-temporais-17112026",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Alerta laranja no Norte e amarelo em outras regiões. Vale reforçar drenagem e conferir estradas rurais."
-  },
-  {
-   "titulo": "Chuva forte e granizo: alerta atinge todos os municípios de Minas",
-   "fonte": "Estado de Minas",
-   "data": "18/11/2026",
-   "url": "https://www.em.com.br/gerais/2026/11/7540661-chuva-forte-e-granizo-alerta-atinge-todos-os-municipios-de-minas.html",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Os 853 municípios entraram em alerta do INMET em 18/11, com risco de granizo, queda de energia e dano a lavouras."
-  },
-  {
-   "titulo": "Chuvas fortes deixam Minas Gerais em alerta",
-   "fonte": "Agência Brasil (Radioagência Nacional)",
-   "data": "18/11/2026",
-   "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/chuvas-fortes-deixam-minas-gerais-em-alerta",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Segundo a Defesa Civil, 29 cidades já tinham decretado emergência, com alagamentos e deslizamentos."
-  },
   {
    "titulo": "Defesa Civil alerta para previsão de chuvas intensas em MG",
    "fonte": "Poços Já",
@@ -90,6 +63,33 @@
    "tema": "chuva",
    "regiao": "Brasil",
    "impacto": "O aviso laranja de 27/11 é para o Sul do país; Minas aparece apenas em aviso amarelo."
+  },
+  {
+   "titulo": "Inmet alerta para chuva de até 100 mm em SP, RJ e MG neste domingo",
+   "fonte": "IstoÉ Independente",
+   "data": "29/11/2026",
+   "url": "https://istoe.com.br/inmet-alerta-chuva-forte-sp-rj-mg-29-novembro-2026",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "Aviso laranja de 29/11 cobriu Sul, Sudoeste, Triângulo e outras regiões de Minas, com 50 a 100 mm no dia."
+  },
+  {
+   "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em Minas Gerais e outros 10 estados",
+   "fonte": "Diário do Nordeste (Agência Brasil)",
+   "data": "29/11/2026",
+   "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-minas-gerais-e-outros-10-estados-1.3808924",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "Juiz de Fora teve cerca de 117 mm em 3 horas em 29/11, com alagamentos, e Matias Barbosa decretou emergência."
+  },
+  {
+   "titulo": "SIMGE e INMET alertam para chuva intensa no Sul de Minas",
+   "fonte": "Revista Empreende",
+   "data": "30/11/2026",
+   "url": "https://revistaempreende.com.br/simge-inmet-alerta-chuva-intensa-sul-de-minas/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "Aviso de perigo potencial vale para 30/11 no Sul e Sudoeste, com 20 a 30 mm por hora ou até 50 mm no dia e rajadas de até 60 km/h."
   }
  ],
  "links": [

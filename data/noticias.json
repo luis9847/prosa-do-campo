@@ -1,6 +1,30 @@
 {
- "atualizadoEm": "2026-11-27T18:16:00-03:00",
+ "atualizadoEm": "2026-11-30T12:35:00-03:00",
  "itens": [
+  {
+   "titulo": "Boi gordo alcança R$ 398,20 por arroba e mercado testa força da demanda em dezembro",
+   "fonte": "Folha Agrícola",
+   "data": "30/11/2026",
+   "url": "https://folhaagricola.com.br/2026/11/30/boi-gordo-alcanca-r-39820-por-arroba-e-mercado-testa-forca-da-demanda-em-dezembro/",
+   "tema": "boi",
+   "impacto": "O indicador paulista subiu 0,76% na semana até 27/11 e a demanda de dezembro é o ponto de atenção; a matéria não traz preço de Minas."
+  },
+  {
+   "titulo": "Boi gordo acumula alta de 2,13% em novembro, aponta Cepea",
+   "fonte": "Canal Rural",
+   "data": "30/11/2026",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-acumula-alta-de-213-em-novembro-aponta-cepea/",
+   "tema": "boi",
+   "impacto": "O Cepea descreve praças em geral estáveis, com atenção ao consumo de fim de ano; a matéria não traz preço de Minas."
+  },
+  {
+   "titulo": "Soja recua 0,98% em Minas, mas segue perto do topo de 12 meses",
+   "fonte": "O Tempo",
+   "data": "30/11/2026",
+   "url": "https://www.otempo.com.br/agro/2026/11/30/cotacoes-do-agro-em-minas-30-11-2026",
+   "tema": "graos",
+   "impacto": "Resumo diário de Minas: soja em queda, feijão em alta e café, milho e frango sem grandes mudanças."
+  },
   {
    "titulo": "Preço do boi gordo sobe no físico e cai no futuro no final de novembro",
    "fonte": "Farmnews",
@@ -77,30 +101,6 @@
    "data": "23/11/2026",
    "url": "https://www.otempo.com.br/agro/2026/11/23/cotacoes-do-agro-em-minas-23-11-2026",
    "tema": "cafe"
-  },
-  {
-   "titulo": "Conab: nova estimativa da safra de grãos é de 366,1 milhões de toneladas",
-   "fonte": "Agência Gov (EBC), sobre levantamento da Conab",
-   "data": "13/11/2026",
-   "url": "https://agenciagov.ebc.com.br/noticias/202611/nova-estimativa-da-conab-para-safra-de-graos-2026-27-e-de-366-1-milhoes-de-toneladas",
-   "tema": "graos",
-   "impacto": "Uma safra nacional grande tende a segurar o preço do milho de ração para quem cria gado e produz leite em Minas."
-  },
-  {
-   "titulo": "Safra de grãos 2026/27 pode alcançar 366,1 milhões de toneladas",
-   "fonte": "Rádio Itatiaia",
-   "data": "14/11/2026",
-   "url": "https://www.itatiaia.com.br/agro/safra-de-graos-2026-27-pode-alcancar-3661-milhoes-de-toneladas/",
-   "tema": "graos",
-   "impacto": "A área de milho cresce, mas a produtividade média deve cair; vale acompanhar o clima antes de travar preço de ração."
-  },
-  {
-   "titulo": "Carne bovina brasileira movimenta US$ 170 milhões na CIIE 2026, na China",
-   "fonte": "Canal Rural",
-   "data": "16/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/carne-bovina-brasileira-movimenta-us-170-milhoes-na-ciie-2026-na-china/",
-   "tema": "mercado",
-   "impacto": "Negócios com a China reforçam a demanda por carne brasileira, o que sustenta a arroba."
   },
   {
    "titulo": "Boi gordo fica estável em SP, enquanto oferta restrita sustenta mercado gaúcho",

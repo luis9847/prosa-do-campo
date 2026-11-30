@@ -1,24 +1,34 @@
 {
- "atualizadoEm": "2026-11-30T07:51:00-03:00",
+ "atualizadoEm": "2026-11-30T12:35:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.5156,
-  "variacaoPct": -3.97,
-  "hora": "17h43",
-  "data": "27/11/2026",
-  "tipo": "Fechamento",
+  "valor": 5.56,
+  "variacaoPct": 0.86,
+  "hora": "10h20",
+  "data": "30/11/2026",
+  "tipo": "Pregão (estimativa)",
   "ptax": "R$ 5,5430 (de 27/11)",
-  "fonte": "Misto Brasil",
-  "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/",
-  "nota": "Fechamento de 27/11 (Misto Brasil, 17h43): R$ 5,5156, queda de 3,97% sobre o fechamento de 26/11 (cerca de R$ 5,744, valor que confere com R$ 5,7441 do fechamento anterior). O PTAX de venda de 27/11 (R$ 5,5430, Banco Central, via Piranot) é uma média do dia e por isso difere do fechamento. Manchetes que citam R$ 5,74 se referem ao dia 26/11.",
+  "fonte": "Metrópoles",
+  "url": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11",
+  "nota": "Estimativa do pregão de 30/11 às 10h20 (Metrópoles): cerca de R$ 5,56, alta de 0,86% sobre o fechamento de 27/11 (R$ 5,5156, Misto Brasil; o Café em Foco registra R$ 5,5150 no mesmo fechamento, valores que conferem). O valor muda ao longo do dia e não é fechamento. O PTAX de venda de 27/11 (R$ 5,5430, Banco Central, via Piranot) é uma média do dia e por isso difere do fechamento.",
   "linhas": [
+   {
+    "hora": "10h20",
+    "sub": "30/11, durante o pregão (estimativa)",
+    "valor": "R$ 5,56",
+    "variacao": "+0,86%",
+    "cls": "up",
+    "fonte": "Metrópoles (pregão)",
+    "url": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11"
+   },
    {
     "hora": "17h43",
     "valor": "R$ 5,5156",
     "variacao": "−3,97%",
     "cls": "down",
     "fonte": "Misto Brasil (fechamento)",
-    "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/"
+    "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/",
+    "sub": "27/11, fechamento"
    },
    {
     "hora": "13h40",
@@ -41,58 +51,58 @@
   },
   {
    "k": "Soja MG",
-   "v": "159,00",
+   "v": "158,00",
    "u": "R$/sc",
-   "d": "27/11",
+   "d": "30/11",
    "dir": -1
   },
   {
    "k": "Milho MG",
    "v": "62,75",
    "u": "R$/sc",
-   "d": "27/11",
-   "dir": -1
+   "d": "30/11",
+   "dir": 0
   },
   {
    "k": "Café Guaxupé",
    "v": "1.782,00",
    "u": "R$/sc",
-   "d": "26/11, fech.",
+   "d": "27/11, fech.",
    "dir": 0
   },
   {
    "k": "Café Varginha",
-   "v": "1.700,00",
+   "v": "1.740,00",
    "u": "R$/sc",
-   "d": "26/11, fech.",
-   "dir": 0
+   "d": "27/11, fech.",
+   "dir": 1
   },
   {
    "k": "Café Poços",
-   "v": "1.730,00",
+   "v": "1.680,00",
    "u": "R$/sc",
-   "d": "26/11, fech.",
+   "d": "27/11, fech.",
    "dir": -1
   },
   {
    "k": "Café Machado",
-   "v": "1.740,00",
+   "v": "1.720,00",
    "u": "R$/sc",
-   "d": "26/11, fech.",
+   "d": "27/11, fech.",
    "dir": -1
   },
   {
    "k": "Café Araguari",
    "v": "1.750,00",
    "u": "R$/sc",
-   "d": "26/11, fech.",
-   "dir": -1
+   "d": "27/11, fech.",
+   "dir": 0
   },
   {
    "k": "Feijão",
-   "v": "318,57",
+   "v": "321,67",
    "u": "R$/sc",
-   "d": "27/11",
+   "d": "30/11",
    "dir": 1
   },
   {
@@ -106,7 +116,7 @@
    "k": "Frango MG",
    "v": "5,50",
    "u": "R$/kg",
-   "d": "27/11",
+   "d": "30/11",
    "dir": 0
   }
  ],
@@ -235,15 +245,15 @@
         "s": "R$ por arroba, à vista"
        },
        {
-        "t": "396,70",
+        "t": "398,20",
         "cls": "val"
        },
        {
-        "t": "−0,06%",
-        "cls": "down"
+        "t": "+0,38%",
+        "cls": "up"
        },
        {
-        "t": "26/11",
+        "t": "27/11",
         "cls": "dt"
        }
       ],
@@ -268,8 +278,8 @@
      ],
      "fontes": [
       {
-       "t": "Cepea/Esalq via Canal Rural; B3 via Notícias Agrícolas",
-       "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/"
+       "t": "Cepea/Esalq via Canal Rural e Folha Agrícola",
+       "u": "https://www.canalrural.com.br/pecuaria/boi-gordo-acumula-alta-de-213-em-novembro-aponta-cepea/"
       },
       {
        "t": "Cepea/Esalq e B3, via Notícias Agrícolas",
@@ -318,7 +328,7 @@
      "fontes": [
       {
        "t": "O Tempo (Conseleite-MG)",
-       "u": "https://www.otempo.com.br/agro/2026/11/25/cotacoes-do-agro-em-minas-25-11-2026"
+       "u": "https://www.otempo.com.br/agro/2026/11/30/cotacoes-do-agro-em-minas-30-11-2026"
       },
       {
        "t": "Diário do Comércio (Cepea)",
@@ -347,7 +357,7 @@
         "s": "Uberlândia e Uberaba"
        },
        {
-        "t": "159,00",
+        "t": "158,00",
         "cls": "val"
        },
        {
@@ -355,7 +365,7 @@
         "cls": "down"
        },
        {
-        "t": "27/11",
+        "t": "30/11",
         "cls": "dt"
        }
       ],
@@ -368,12 +378,9 @@
         "t": "62,75",
         "cls": "val"
        },
+       "estável",
        {
-        "t": "−0,20%",
-        "cls": "down"
-       },
-       {
-        "t": "27/11",
+        "t": "30/11",
         "cls": "dt"
        }
       ],
@@ -383,24 +390,24 @@
         "s": "Paracatu e Unaí"
        },
        {
-        "t": "318,57",
+        "t": "321,67",
         "cls": "val"
        },
        {
-        "t": "+0,53%",
+        "t": "+0,97%",
         "cls": "up"
        },
        {
-        "t": "27/11",
+        "t": "30/11",
         "cls": "dt"
        }
       ]
      ],
-     "nota": "A variação do dia é a média das praças acompanhadas.",
+     "nota": "A variação do dia é a média das praças acompanhadas, por isso pode não bater com a diferença entre o preço de referência de hoje e o de 27/11 (soja: R$ 159,00 para R$ 158,00).",
      "fontes": [
       {
-       "t": "O Tempo, com dados da BBM (27/11)",
-       "u": "https://www.otempo.com.br/agro/2026/11/27/cotacoes-do-agro-em-minas-27-11-2026"
+       "t": "O Tempo, com dados da BBM (30/11)",
+       "u": "https://www.otempo.com.br/agro/2026/11/30/cotacoes-do-agro-em-minas-30-11-2026"
       }
      ]
     }
@@ -430,7 +437,7 @@
        },
        "estável",
        {
-        "t": "27/11",
+        "t": "30/11",
         "cls": "dt"
        }
       ],
@@ -455,12 +462,12 @@
         "s": "R$ por kg, Conab"
        },
        {
-        "t": "9,18",
+        "t": "9,43",
         "cls": "val"
        },
        "sem dado",
        {
-        "t": "sem data",
+        "t": "30/11",
         "cls": "dt"
        }
       ],
@@ -475,7 +482,7 @@
        },
        "sem dado",
        {
-        "t": "26/11",
+        "t": "30/11",
         "cls": "dt"
        }
       ]
@@ -483,8 +490,8 @@
      "nota": "Ovos de Minas: ainda sem valor de novembro de 2026 confirmado.",
      "fontes": [
       {
-       "t": "O Tempo (27/11)",
-       "u": "https://www.otempo.com.br/agro/2026/11/27/cotacoes-do-agro-em-minas-27-11-2026"
+       "t": "O Tempo (30/11)",
+       "u": "https://www.otempo.com.br/agro/2026/11/30/cotacoes-do-agro-em-minas-30-11-2026"
       },
       {
        "t": "Brasil 61 (Cepea), suíno",
@@ -502,7 +509,7 @@
    "duasColunas": true,
    "blocos": [
     {
-     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 26/11",
+     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 27/11",
      "colunas": [
       "Praça",
       "Preço",
@@ -526,11 +533,11 @@
         "s": "CaféPoços · Sul de Minas"
        },
        {
-        "t": "1.730,00",
+        "t": "1.680,00",
         "cls": "val"
        },
        {
-        "t": "−1,14%",
+        "t": "−2,89%",
         "cls": "down"
        }
       ],
@@ -540,10 +547,13 @@
         "s": "Minasul · Sul de Minas"
        },
        {
-        "t": "1.700,00",
+        "t": "1.740,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "+2,35%",
+        "cls": "up"
+       }
       ],
       [
        {
@@ -551,11 +561,11 @@
         "s": "Coopama · Sul de Minas"
        },
        {
-        "t": "1.740,00",
+        "t": "1.720,00",
         "cls": "val"
        },
        {
-        "t": "−2,79%",
+        "t": "−1,15%",
         "cls": "down"
        }
       ],
@@ -565,11 +575,11 @@
         "s": "Coopercam · Sul de Minas"
        },
        {
-        "t": "1.715,00",
+        "t": "1.695,00",
         "cls": "val"
        },
        {
-        "t": "−0,87%",
+        "t": "−1,17%",
         "cls": "down"
        }
       ],
@@ -582,10 +592,7 @@
         "t": "1.750,00",
         "cls": "val"
        },
-       {
-        "t": "−2,78%",
-        "cls": "down"
-       }
+       "estável"
       ],
       [
        {
@@ -593,25 +600,25 @@
         "s": "Expocaccer · Cerrado Mineiro"
        },
        {
-        "t": "1.710,00",
+        "t": "1.720,00",
         "cls": "val"
        },
        {
-        "t": "−3,12%",
-        "cls": "down"
+        "t": "+0,58%",
+        "cls": "up"
        }
       ]
      ],
-     "nota": "Fechamento de 26/11, não é mais estimativa de pregão. A variação é sobre o fechamento anterior. Esta tabela trocou a do pregão de 25/11 (Cotação do Café), por isso Guaxupé aparece estável mesmo com o pregão de 25/11 em 1.747,00. O Tempo/BBM cita R$ 1.800,00 para Araguari e Patrocínio em 26/11, outra metodologia.",
+     "nota": "Fechamento de 27/11 (Café em Foco), variação sobre o fechamento de 26/11. O Tempo/BBM de 30/11 também cita Guaxupé a R$ 1.782,00 (−0,27% na média de 30/11) e as cinco praças dela entre R$ 1.600,00 e R$ 1.782,00, outra metodologia. As cotações de 30/11 ainda não saíram no Café em Foco.",
      "fontes": [
       {
-       "t": "Café em Foco, Muzambinho.com (26/11)",
-       "u": "https://muzambinho.com.br/2026/11/26/cafe-em-foco-26-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Café em Foco, Muzambinho.com (27/11)",
+       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
       }
      ]
     },
     {
-     "titulo": "Cereja descascado · fechamento de 26/11",
+     "titulo": "Cereja descascado · fechamento de 27/11",
      "colunas": [
       "Praça",
       "Preço",
@@ -624,11 +631,11 @@
         "s": "CaféPoços"
        },
        {
-        "t": "1.860,00",
+        "t": "1.810,00",
         "cls": "val"
        },
        {
-        "t": "−1,06%",
+        "t": "−2,69%",
         "cls": "down"
        }
       ],
@@ -649,10 +656,13 @@
         "s": "Minasul"
        },
        {
-        "t": "1.780,00",
+        "t": "1.820,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "+2,25%",
+        "cls": "up"
+       }
       ],
       [
        {
@@ -663,16 +673,13 @@
         "t": "1.750,00",
         "cls": "val"
        },
-       {
-        "t": "−2,78%",
-        "cls": "down"
-       }
+       "estável"
       ]
      ],
      "fontes": [
       {
-       "t": "Café em Foco, Muzambinho.com (26/11)",
-       "u": "https://muzambinho.com.br/2026/11/26/cafe-em-foco-26-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Café em Foco, Muzambinho.com (27/11)",
+       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
       }
      ]
     },
@@ -688,15 +695,15 @@
       [
        "Arábica Cepea/Esalq",
        {
-        "t": "1.665,87",
+        "t": "1.668,99",
         "cls": "val"
        },
        {
-        "t": "−0,78%",
-        "cls": "down"
+        "t": "+0,19%",
+        "cls": "up"
        },
        {
-        "t": "26/11",
+        "t": "27/11",
         "cls": "dt"
        }
       ],
@@ -718,8 +725,8 @@
      ],
      "fontes": [
       {
-       "t": "Muzambinho.com (26/11)",
-       "u": "https://muzambinho.com.br/2026/11/26/cafe-em-foco-26-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Muzambinho.com (27/11)",
+       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
       },
       {
        "t": "Brasil 61",
