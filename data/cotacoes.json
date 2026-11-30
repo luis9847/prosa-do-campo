@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-27T18:16:00-03:00",
+ "atualizadoEm": "2026-11-30T07:51:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
   "valor": 5.5156,
@@ -41,17 +41,17 @@
   },
   {
    "k": "Soja MG",
-   "v": "160,00",
+   "v": "159,00",
    "u": "R$/sc",
-   "d": "26/11",
-   "dir": 0
+   "d": "27/11",
+   "dir": -1
   },
   {
    "k": "Milho MG",
-   "v": "63,00",
+   "v": "62,75",
    "u": "R$/sc",
-   "d": "26/11",
-   "dir": 0
+   "d": "27/11",
+   "dir": -1
   },
   {
    "k": "Café Guaxupé",
@@ -90,9 +90,9 @@
   },
   {
    "k": "Feijão",
-   "v": "316,88",
+   "v": "318,57",
    "u": "R$/sc",
-   "d": "26/11",
+   "d": "27/11",
    "dir": 1
   },
   {
@@ -106,7 +106,7 @@
    "k": "Frango MG",
    "v": "5,50",
    "u": "R$/kg",
-   "d": "26/11",
+   "d": "27/11",
    "dir": 0
   }
  ],
@@ -347,12 +347,15 @@
         "s": "Uberlândia e Uberaba"
        },
        {
-        "t": "160,00",
+        "t": "159,00",
         "cls": "val"
        },
-       "estável",
        {
-        "t": "26/11",
+        "t": "−0,98%",
+        "cls": "down"
+       },
+       {
+        "t": "27/11",
         "cls": "dt"
        }
       ],
@@ -362,12 +365,15 @@
         "s": "Uberlândia e Uberaba"
        },
        {
-        "t": "63,00",
+        "t": "62,75",
         "cls": "val"
        },
-       "estável",
        {
-        "t": "26/11",
+        "t": "−0,20%",
+        "cls": "down"
+       },
+       {
+        "t": "27/11",
         "cls": "dt"
        }
       ],
@@ -377,15 +383,15 @@
         "s": "Paracatu e Unaí"
        },
        {
-        "t": "316,88",
+        "t": "318,57",
         "cls": "val"
        },
        {
-        "t": "+0,68%",
+        "t": "+0,53%",
         "cls": "up"
        },
        {
-        "t": "26/11",
+        "t": "27/11",
         "cls": "dt"
        }
       ]
@@ -393,8 +399,8 @@
      "nota": "A variação do dia é a média das praças acompanhadas.",
      "fontes": [
       {
-       "t": "O Tempo, com dados da BBM (26/11)",
-       "u": "https://www.otempo.com.br/agro/2026/11/26/cotacoes-do-agro-em-minas-26-11-2026"
+       "t": "O Tempo, com dados da BBM (27/11)",
+       "u": "https://www.otempo.com.br/agro/2026/11/27/cotacoes-do-agro-em-minas-27-11-2026"
       }
      ]
     }
@@ -424,7 +430,7 @@
        },
        "estável",
        {
-        "t": "26/11",
+        "t": "27/11",
         "cls": "dt"
        }
       ],
@@ -477,8 +483,8 @@
      "nota": "Ovos de Minas: ainda sem valor de novembro de 2026 confirmado.",
      "fontes": [
       {
-       "t": "O Tempo (26/11)",
-       "u": "https://www.otempo.com.br/agro/2026/11/26/cotacoes-do-agro-em-minas-26-11-2026"
+       "t": "O Tempo (27/11)",
+       "u": "https://www.otempo.com.br/agro/2026/11/27/cotacoes-do-agro-em-minas-27-11-2026"
       },
       {
        "t": "Brasil 61 (Cepea), suíno",
