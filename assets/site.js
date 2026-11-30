@@ -56,6 +56,25 @@ function bloco(b) {
   if (nota) h += '<p class="sub" style="margin:10px 0 0">' + nota + "</p>";
   return h;
 }
+/* Cartão de preço da página inicial: o quê, onde, quanto e de quando */
+var UNIDADES = { "R$/@": "por arroba", "R$/sc": "por saca", "R$/litro": "por litro", "R$/kg": "por kg" };
+function statLabel(k) {
+  return /^Boi\b/.test(k) && !/à vista/i.test(k) ? k.replace(/^Boi\s*/, "Boi à vista · ") : k;
+}
+function statData(d) {
+  d = String(d || "");
+  var m = d.match(/^(\d{2})\/(\d{2})(?:,\s*fech\.?)?$/);
+  if (!m) return { txt: d ? "Referência: " + d : "Sem data", old: false };
+  var dt = new Date(2026, +m[2] - 1, +m[1]), now = new Date();
+  var dias = Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - dt) / 86400000);
+  var data = m[1] + "/" + m[2];
+  return { txt: (/fech/.test(d) ? "Fechamento em " : "Última cotação em ") + data, old: dias >= 4 };
+}
+function statCard(t) {
+  var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
+  var dd = statData(t.d), un = UNIDADES[t.u] || t.u;
+  return '<div class="stat"><div class="k">' + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div></div>";
+}
 function painel(p) {
   var h = '<div class="panel q' + (p.wide ? " wide" : "") + '"><h3><span class="ttl"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true">' + (ICONS[p.icone] || "") + "</svg>" + esc(p.titulo) + "</span>" + (p.sub ? ' <span class="sub">' + esc(p.sub) + "</span>" : "") + "</h3>";
   if (p.vazio) h += '<p class="empty">' + esc(p.vazio) + "</p>";
@@ -161,10 +180,7 @@ function loadCotacoes() {
       renderDollarTable(data.dolar);
     }
     if (PAGE === "inicio") {
-      setHtml("home-stats", data.ticker.map(function (t) {
-        var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
-        return '<div class="stat"><div class="k">' + esc(t.k) + '</div><div class="v">' + esc(t.v) + arrow + '</div><div class="u">' + esc(t.u) + '</div><div class="d">' + esc(t.d) + "</div></div>";
-      }).join(""));
+      setHtml("home-stats", data.ticker.map(statCard).join(""));
     }
   }).catch(function () {
     setHtml("ticker", "");
