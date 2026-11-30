@@ -47,3 +47,15 @@ Este documento descreve como atualizar os arquivos de dados do site: `data/cotac
 ## Texto para a tarefa agendada do Claude
 
 > Atualize `data/cotacoes.json` do site Prosa do Campo seguindo `ATUALIZACAO-DIARIA.md`. Busque os preços de hoje de Minas Gerais (soja, milho, feijão, café por cooperativa, leite, boi, hortifrúti, frango, dólar) . Não invente valores, confira o ano e as datas, mantenha a data de cada preço, atualize `atualizadoEm`, valide o JSON e publique com a mensagem "Atualiza cotações DD/MM". No fim, liste o que não foi possível confirmar.
+
+## Como achar os preços do dia (regra obrigatória, acrescentada em 30/11/2026)
+
+Em 27/11 as atualizações rodaram, mas deixaram soja, milho, feijão e frango com a data de 26/11, embora a página de 27/11 do O Tempo já estivesse no ar desde as 12h01. O motivo foi não achar essa página. Para não repetir:
+
+1. A fonte principal de grãos, feijão, frango, algodão, banana e leite é a página diária do O Tempo "Cotações do agro em Minas", com endereço no formato `https://www.otempo.com.br/agro/AAAA/MM/D/cotacoes-do-agro-em-minas-DD-MM-AAAA` (o dia pode ter um ou dois dígitos). Ela sai por volta das 12h em dias úteis.
+2. Procure-a com WebSearch no modo "extended" usando o texto `cotações do agro em Minas O Tempo DD/MM/AAAA` com a data de hoje e, se não aparecer, a do último dia útil. Abra o resultado com WebFetch e leia a frase "Preços em DD/MM" no rodapé da seção de cotações.
+3. Use o preço e a variação dessa página e coloque na coluna Data a data que a própria página informa. Atualize a faixa rolante (ticker) com os mesmos valores.
+4. As páginas de sábado e domingo repetem os valores da sexta, sem preço novo: ignore-as e não use a data do fim de semana.
+5. Na execução do meio-dia, se a página de hoje ainda não saiu, use a do último dia útil. Na do fim do dia, procure de novo a de hoje antes de desistir.
+6. Se o valor da página for diferente do que está no arquivo, ele deve ser atualizado, mesmo que a diferença seja pequena. Só deixe como está se a página realmente trouxer a mesma data e os mesmos números.
+7. No resumo final, diga quais itens ficaram com data antiga e por quê.
