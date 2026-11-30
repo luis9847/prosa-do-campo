@@ -1,43 +1,43 @@
 {
- "atualizadoEm": "2026-11-30T12:35:00-03:00",
+ "atualizadoEm": "2026-11-30T18:20:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.56,
-  "variacaoPct": 0.86,
-  "hora": "10h20",
+  "valor": 5.568,
+  "variacaoPct": 0.95,
+  "hora": "17h45",
   "data": "30/11/2026",
-  "tipo": "Pregão (estimativa)",
-  "ptax": "R$ 5,5430 (de 27/11)",
-  "fonte": "Metrópoles",
-  "url": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11",
-  "nota": "Estimativa do pregão de 30/11 às 10h20 (Metrópoles): cerca de R$ 5,56, alta de 0,86% sobre o fechamento de 27/11 (R$ 5,5156, Misto Brasil; o Café em Foco registra R$ 5,5150 no mesmo fechamento, valores que conferem). O valor muda ao longo do dia e não é fechamento. O PTAX de venda de 27/11 (R$ 5,5430, Banco Central, via Piranot) é uma média do dia e por isso difere do fechamento.",
+  "tipo": "Fechamento",
+  "ptax": "R$ 5,5501 (de 30/11)",
+  "fonte": "BPMoney (fechamento)",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-r-5-5680-pressao-externa-trabuco/",
+  "nota": "Fechamento de 30/11 (BPMoney, 17h45): R$ 5,5680, alta de 0,95%. A variação confere com o fechamento de 27/11 (R$ 5,5156, Misto Brasil): 5,5156 × 1,0095 ≈ 5,568. O PTAX de venda de 30/11 (R$ 5,5501, +0,13% sobre o PTAX de 27/11, Banco Central via Piranot, 13h07) é uma média do dia e por isso difere do fechamento. A estimativa de R$ 5,56 do pregão da manhã foi substituída.",
   "linhas": [
    {
-    "hora": "10h20",
-    "sub": "30/11, durante o pregão (estimativa)",
-    "valor": "R$ 5,56",
-    "variacao": "+0,86%",
+    "hora": "17h45",
+    "sub": "30/11, fechamento",
+    "valor": "R$ 5,5680",
+    "variacao": "+0,95%",
     "cls": "up",
-    "fonte": "Metrópoles (pregão)",
-    "url": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11"
+    "fonte": "BPMoney (fechamento)",
+    "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-r-5-5680-pressao-externa-trabuco/"
+   },
+   {
+    "hora": "13h07",
+    "sub": "PTAX de venda de 30/11, média do dia",
+    "valor": "R$ 5,5501",
+    "variacao": "+0,13%",
+    "cls": "up",
+    "fonte": "Piranot (Banco Central)",
+    "url": "https://www.piranot.com.br/2026/11/30/noticias/economia/dolar-ptax-fecha-em-r-55501-nesta-segunda-feira-30-11-2026-veja-a/"
    },
    {
     "hora": "17h43",
+    "sub": "27/11, fechamento",
     "valor": "R$ 5,5156",
     "variacao": "−3,97%",
     "cls": "down",
     "fonte": "Misto Brasil (fechamento)",
-    "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/",
-    "sub": "27/11, fechamento"
-   },
-   {
-    "hora": "13h40",
-    "sub": "PTAX de venda, média do dia",
-    "valor": "R$ 5,5430",
-    "variacao": "sem dado",
-    "cls": "dt",
-    "fonte": "Piranot (Banco Central)",
-    "url": "https://www.piranot.com.br/2026/11/27/noticias/economia/dolar-ptax-fecha-em-r-55430-nesta-sexta-feira-27-11-2026-veja-a/"
+    "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/"
    }
   ]
  },
