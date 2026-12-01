@@ -1,17 +1,26 @@
 {
- "atualizadoEm": "2026-11-30T18:20:00-03:00",
+ "atualizadoEm": "2026-12-01T12:34:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.568,
-  "variacaoPct": 0.95,
-  "hora": "17h45",
-  "data": "30/11/2026",
-  "tipo": "Fechamento",
+  "valor": 5.549,
+  "variacaoPct": -0.36,
+  "hora": "9h03",
+  "data": "01/12/2026",
+  "tipo": "Pregão (estimativa)",
   "ptax": "R$ 5,5501 (de 30/11)",
-  "fonte": "BPMoney (fechamento)",
-  "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-r-5-5680-pressao-externa-trabuco/",
-  "nota": "Fechamento de 30/11 (BPMoney, 17h45): R$ 5,5680, alta de 0,95%. A variação confere com o fechamento de 27/11 (R$ 5,5156, Misto Brasil): 5,5156 × 1,0095 ≈ 5,568. O PTAX de venda de 30/11 (R$ 5,5501, +0,13% sobre o PTAX de 27/11, Banco Central via Piranot, 13h07) é uma média do dia e por isso difere do fechamento. A estimativa de R$ 5,56 do pregão da manhã foi substituída.",
+  "fonte": "Istoé Dinheiro (pregão da manhã)",
+  "url": "https://istoedinheiro.com.br/dolar-hoje-01-12-2026-trabuco-durigan-galipolo",
+  "nota": "Cotação do pregão de 01/12, às 9h03 (Istoé Dinheiro): R$ 5,549, queda de 0,36%. É estimativa e muda ao longo do dia. A variação confere com o fechamento de 30/11 (R$ 5,5680): 5,5680 × 0,9964 ≈ 5,548. O PTAX de 30/11 (R$ 5,5501) é média do dia e por isso difere do fechamento. O fechamento de hoje ainda não saiu.",
   "linhas": [
+   {
+    "hora": "9h03",
+    "sub": "01/12, pregão (estimativa)",
+    "valor": "R$ 5,5490",
+    "variacao": "−0,36%",
+    "cls": "down",
+    "fonte": "Istoé Dinheiro",
+    "url": "https://istoedinheiro.com.br/dolar-hoje-01-12-2026-trabuco-durigan-galipolo"
+   },
    {
     "hora": "17h45",
     "sub": "30/11, fechamento",

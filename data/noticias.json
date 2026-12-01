@@ -1,6 +1,14 @@
 {
- "atualizadoEm": "2026-11-30T18:20:00-03:00",
+ "atualizadoEm": "2026-12-01T12:34:00-03:00",
  "itens": [
+  {
+   "titulo": "Dólar hoje recua com evento de Durigan, Trabuco e Galípolo no radar",
+   "fonte": "Istoé Dinheiro",
+   "data": "01/12/2026",
+   "url": "https://istoedinheiro.com.br/dolar-hoje-01-12-2026-trabuco-durigan-galipolo",
+   "tema": "mercado",
+   "impacto": "O dólar abriu o mês em queda de 0,36%, perto de R$ 5,55, o que alivia o custo de insumos importados e pesa um pouco no preço em reais de soja e café."
+  },
   {
    "titulo": "Dólar sobe 0,95% e fecha a R$ 5,5680 após euforia com Trabuco na Fazenda",
    "fonte": "BPMoney",
@@ -109,14 +117,6 @@
    "data": "23/11/2026",
    "url": "https://www.otempo.com.br/agro/2026/11/23/cotacoes-do-agro-em-minas-23-11-2026",
    "tema": "cafe"
-  },
-  {
-   "titulo": "Boi gordo sobe R$ 10 em Goiás, enquanto contrato futuro da arroba recua na B3",
-   "fonte": "Canal Rural",
-   "data": "18/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-sobe-r-10-em-goias-enquanto-contrato-futuro-da-arroba-recua-na-b3/",
-   "tema": "boi",
-   "impacto": "Goiás é vizinho do Triângulo e do Noroeste de Minas. A matéria traz alta de até R$ 10 por arroba no norte de Goiás e queda de 0,86% no contrato de novembro da B3."
   },
   {
    "titulo": "Boi gordo chega a R$ 394 por arroba em São Paulo",
