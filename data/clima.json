@@ -1,33 +1,6 @@
 {
- "atualizadoEm": "2026-12-01T12:34:00-03:00",
+ "atualizadoEm": "2026-12-01T18:09:00-03:00",
  "noticias": [
-  {
-   "titulo": "Defesa Civil alerta para previsão de chuvas intensas em MG",
-   "fonte": "Poços Já",
-   "data": "20/11/2026",
-   "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/11/20/defesa-civil-alerta-para-previsao-de-chuvas-intensas-em-mg-nos-proximos-15-dias/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "Para 19/11 a 3/12, a previsão é de 150 a 300 mm no Sul e Sudoeste. Há risco de enxurrada; planeje o escoamento e o manejo do solo."
-  },
-  {
-   "titulo": "Minas pode registrar até 400mm de chuva em 15 dias, alerta Defesa Civil",
-   "fonte": "Estado de Minas",
-   "data": "22/11/2026",
-   "url": "https://www.em.com.br/gerais/2026/11/7542277-minas-pode-registrar-ate-400mm-de-chuva-em-15-dias-alerta-defesa-civil.html",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Os maiores volumes (250 a 400 mm) são esperados na região de BH, Central, Oeste e Campo das Vertentes, com risco de cheia de córregos."
-  },
-  {
-   "titulo": "BH permanece em alerta para temporais; Minas terá semana de chuva",
-   "fonte": "Estado de Minas",
-   "data": "24/11/2026",
-   "url": "https://www.em.com.br/gerais/2026/11/7543190-bh-permanece-em-alerta-para-temporais-minas-tera-semana-de-chuva.html",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "O texto cita pancadas fortes em cidades do Sul e Sudoeste, como Poços de Caldas, Pouso Alegre, Varginha, Passos e Alfenas, com acumulados de até 100 mm em áreas específicas."
-  },
   {
    "titulo": "INMET emite alerta de tempestade para centenas de cidades de Minas Gerais; veja lista",
    "fonte": "Correio de Minas",
@@ -90,6 +63,33 @@
    "tema": "chuva",
    "regiao": "Sul de Minas",
    "impacto": "Aviso de perigo potencial vale para 30/11 no Sul e Sudoeste, com 20 a 30 mm por hora ou até 50 mm no dia e rajadas de até 60 km/h."
+  },
+  {
+   "titulo": "Dezembro terá chuva acima da média histórica, principalmente no centro-sul",
+   "fonte": "CNN Brasil",
+   "data": "29/11/2026",
+   "url": "https://www.cnnbrasil.com.br/nacional/brasil/dezembro-tera-chuva-acima-da-media-historica-principalmente-no-centro-sul/",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "O INMET espera em dezembro chuva acima do normal em grande parte de Minas, o que pede atenção à colheita e ao escoamento em estradas rurais."
+  },
+  {
+   "titulo": "Dezembro terá calor acima da média e chuvas intensas em Minas Gerais e outras regiões do Brasil",
+   "fonte": "Plox",
+   "data": "30/11/2026",
+   "url": "https://plox.com.br/noticia/30/11/2026/dezembro-calor-acima-da-media-chuvas-intensas-minas-gerais",
+   "tema": "calor",
+   "regiao": "Minas Gerais",
+   "impacto": "A previsão do INMET combina temperaturas acima do normal com chuvas acima do padrão em áreas do Centro-Sul, incluindo boa parte de Minas."
+  },
+  {
+   "titulo": "Inmet prevê dezembro de calor extremo e mais chuvas em MG",
+   "fonte": "Poços Já",
+   "data": "01/12/2026",
+   "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/01/inmet-preve-dezembro-calor-chuvas-mg/",
+   "tema": "calor",
+   "regiao": "Sul de Minas",
+   "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
   }
  ],
  "links": [

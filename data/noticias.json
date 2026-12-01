@@ -1,6 +1,38 @@
 {
- "atualizadoEm": "2026-12-01T12:34:00-03:00",
+ "atualizadoEm": "2026-12-01T18:09:00-03:00",
  "itens": [
+  {
+   "titulo": "Dólar fecha a R$ 5,58 após alta por reflexo global e expectativa interna",
+   "fonte": "Metrópoles",
+   "data": "01/12/2026",
+   "url": "https://www.metropoles.com/brasil/dolar-fecha-a-r-559-apos-alta-por-reflexo-global-e-expectativa-interna",
+   "tema": "mercado",
+   "impacto": "O dólar encerrou o dia em alta de 0,33%, perto de R$ 5,58, o que ajuda um pouco o preço em reais de soja e café vendidos para fora."
+  },
+  {
+   "titulo": "Café recua 2,92% em Minas e feijão sobe 1,92%; veja cotações do agro",
+   "fonte": "O Tempo",
+   "data": "01/12/2026",
+   "url": "https://www.otempo.com.br/agro/2026/12/1/cotacoes-do-agro-em-minas-01-12-2026",
+   "tema": "cafe",
+   "impacto": "A média das praças mineiras de café caiu 2,92% no dia, com Guaxupé a R$ 1.707 a saca, enquanto o feijão subiu e a soja ficou parada."
+  },
+  {
+   "titulo": "Boi gordo fecha novembro com alta de 2,1%, aponta Cepea",
+   "fonte": "Canal Rural",
+   "data": "01/12/2026",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-fecha-novembro-com-alta-de-21-aponta-cepea/",
+   "tema": "boi",
+   "impacto": "A arroba fechou novembro em R$ 398,10 pelo Cepea, sustentada pela oferta curta de animais e por negócios em ritmo moderado."
+  },
+  {
+   "titulo": "Futuro do boi começa dezembro mais tímido e em queda",
+   "fonte": "CNN Brasil",
+   "data": "01/12/2026",
+   "url": "https://www.cnnbrasil.com.br/agro/futuro-do-boi-comeca-dezembro-mais-timido-e-em-queda/",
+   "tema": "boi",
+   "impacto": "O contrato de dezembro na B3 abriu o mês em R$ 406,80, abaixo dos R$ 410 do início de novembro, sinal de mercado mais cauteloso."
+  },
   {
    "titulo": "Dólar hoje recua com evento de Durigan, Trabuco e Galípolo no radar",
    "fonte": "Istoé Dinheiro",
@@ -117,38 +149,6 @@
    "data": "23/11/2026",
    "url": "https://www.otempo.com.br/agro/2026/11/23/cotacoes-do-agro-em-minas-23-11-2026",
    "tema": "cafe"
-  },
-  {
-   "titulo": "Boi gordo chega a R$ 394 por arroba em São Paulo",
-   "fonte": "Agrolink",
-   "data": "18/11/2026",
-   "url": "https://www.agrolink.com.br/noticias/boi-gordo-chega-a-r--394-por-arroba-em-sao-paulo_521261.html",
-   "tema": "boi",
-   "impacto": "O indicador paulista é referência para a arroba em Minas."
-  },
-  {
-   "titulo": "Repasses adicionais dos preços da carne ao consumidor tendem a limitar altas da arroba, diz Itaú BBA",
-   "fonte": "Canal Rural",
-   "data": "18/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/repasses-adicionais-dos-precos-da-carne-ao-consumidor-tendem-a-limitar-altas-da-arroba-diz-itau-bba/",
-   "tema": "boi",
-   "impacto": "A análise indica que o consumidor pode limitar novas altas da arroba; quem vai vender pode avaliar travar parte do preço."
-  },
-  {
-   "titulo": "Dólar dispara e mantém soja no Brasil no maior valor do ano",
-   "fonte": "BrasilAgro",
-   "data": "18/11/2026",
-   "url": "https://www.brasilagro.com.br/conteudo/dolar-dispara-e-mantem-soja-no-brasil-no-maior-valor-do-ano.html",
-   "tema": "graos",
-   "impacto": "Dólar mais alto melhora a soja em reais, mas encarece adubo e defensivos da próxima safra."
-  },
-  {
-   "titulo": "Café arábica sobe 1,14% e saca chega a R$ 1.688,00 em São Paulo",
-   "fonte": "Brasil 61 (indicador Cepea/Esalq)",
-   "data": "18/11/2026",
-   "url": "https://brasil61.com/n/cafe-arabica-sobe-1-14-e-saca-chega-a-r-1-688-00-em-sao-paulo-pagr266654",
-   "tema": "cafe",
-   "impacto": "O indicador do arábica é referência para o cafeicultor do Sul de Minas."
   },
   {
    "titulo": "Captação de leite e recebimento de couro caem no 3º trimestre, diz IBGE",
