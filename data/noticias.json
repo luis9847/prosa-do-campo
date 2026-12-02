@@ -1,6 +1,22 @@
 {
- "atualizadoEm": "2026-12-02T12:41:00-03:00",
+ "atualizadoEm": "2026-12-02T18:20:00-03:00",
  "itens": [
+  {
+   "titulo": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
+   "fonte": "Istoé Dinheiro",
+   "data": "02/12/2026",
+   "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-alta-pib-leiloes-bc",
+   "tema": "mercado",
+   "impacto": "O dólar fechou quarta (02/12) em R$ 5,5872, praticamente igual ao dia anterior, o que mantém sem grande mudança o preço em reais de soja e café."
+  },
+  {
+   "titulo": "Café Arábica avança com suporte do dólar; robusta atinge menor valor real desde 2024",
+   "fonte": "Folha Agrícola",
+   "data": "02/12/2026",
+   "url": "https://folhaagricola.com.br/2026/12/02/cafe-arabica-avanca-com-suporte-do-dolar-robusta-atinge-menor-valor-real-desde-2024/",
+   "tema": "cafe",
+   "impacto": "Segundo o Cepea, o arábica subiu em novembro com o dólar mais alto e os estoques baixos na bolsa de Nova York, enquanto o robusta chegou ao menor nível real desde janeiro de 2024."
+  },
   {
    "titulo": "Arroba do boi gordo recua em SP e apresenta estabilidade na maioria das regiões; veja as cotações",
    "fonte": "Canal Rural",
@@ -32,6 +48,14 @@
    "url": "https://www.acrissul.com.br/2026/12/02/boi-gordo-fecha-novembro-em-alta-e-13o-salario-deve-aquecer-demanda-por-carne-bovina-em-dezembro.html",
    "tema": "boi",
    "impacto": "A Scot cita o boi de Minas a R$ 390 por arroba em 26/11, alta de 2,63% no mês, e aponta o 13º salário como estímulo à demanda de carne em dezembro."
+  },
+  {
+   "titulo": "Queda de 2,93% no preço do leite a ser pago em dezembro/26",
+   "fonte": "eDairy News Brasil",
+   "data": "01/12/2026",
+   "url": "https://br.edairynews.com/queda-293-preco-leite-pago-em-dezembro-26",
+   "tema": "leite",
+   "impacto": "O Conseleite-MG apontou queda de 2,93% no valor de referência do leite entregue em novembro; o texto traz a tabela só como imagem, sem o valor em reais."
   },
   {
    "titulo": "Dólar fecha a R$ 5,58 após alta por reflexo global e expectativa interna",
@@ -106,30 +130,6 @@
    "impacto": "Resumo diário de Minas: soja em queda, feijão em alta e café, milho e frango sem grandes mudanças."
   },
   {
-   "titulo": "Preço do boi gordo sobe no físico e cai no futuro no final de novembro",
-   "fonte": "Farmnews",
-   "data": "27/11/2026",
-   "url": "https://farmnews.com.br/mercado/preco-do-boi-gordo-sobe-no-fisico-e-cai-no-futuro-no-final-de-novembro/",
-   "tema": "boi",
-   "impacto": "O mercado físico renovou a máxima nominal, com a referência Datagro em R$ 397,4 por arroba, enquanto o contrato de dezembro da B3 recuou."
-  },
-  {
-   "titulo": "Arroba do boi gordo tem ligeira queda em São Paulo; veja cotações pelo país",
-   "fonte": "Canal Rural",
-   "data": "27/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-queda-em-sao-paulo-veja-cotacoes-pelo-pais/",
-   "tema": "boi",
-   "impacto": "O indicador Cepea/Esalq fechou em R$ 396,70 em 26/11, e a arroba acumula alta de 1,74% no mês. A matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Boi gordo: retenção de fêmeas pode mudar cenário de oferta e preços da arroba",
-   "fonte": "Canal Rural",
-   "data": "26/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-retencao-de-femeas-pode-mudar-cenario-de-oferta-e-precos-da-arroba/",
-   "tema": "boi",
-   "impacto": "Segundo o Cepea, menos vacas e novilhas indo ao abate devem restringir a oferta no curto prazo e podem aumentar a produção de bezerros depois."
-  },
-  {
    "titulo": "Dólar despenca 4% a R$ 5,51 e Ibovespa fecha em leve alta",
    "fonte": "Misto Brasil",
    "data": "27/11/2026",
@@ -154,12 +154,12 @@
    "impacto": "Os negócios com soja se recuperaram em novembro, ajudados pelo dólar mais alto no mês; a matéria não traz preço de Minas."
   },
   {
-   "titulo": "Captação de leite e recebimento de couro caem no 3º trimestre, diz IBGE",
+   "titulo": "Boi gordo: retenção de fêmeas pode mudar cenário de oferta e preços da arroba",
    "fonte": "Canal Rural",
-   "data": "19/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/captacao-de-leite-e-recebimento-de-couro-caem-no-3o-trimestre-diz-ibge/",
-   "tema": "leite",
-   "impacto": "A captação nacional caiu 0,4% na comparação anual. A matéria não traz dados de Minas."
+   "data": "26/11/2026",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-retencao-de-femeas-pode-mudar-cenario-de-oferta-e-precos-da-arroba/",
+   "tema": "boi",
+   "impacto": "Segundo o Cepea, menos vacas e novilhas indo ao abate devem restringir a oferta no curto prazo e podem aumentar a produção de bezerros depois."
   }
  ]
 }

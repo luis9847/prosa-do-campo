@@ -1,34 +1,34 @@
 {
- "atualizadoEm": "2026-12-02T12:41:00-03:00",
+ "atualizadoEm": "2026-12-02T18:20:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.5865,
-  "variacaoPct": 0.33,
-  "hora": "17h10",
-  "data": "01/12/2026",
+  "valor": 5.5872,
+  "variacaoPct": 0.01,
+  "hora": "18h03",
+  "data": "02/12/2026",
   "tipo": "Fechamento",
-  "ptax": "R$ 5,5686 (de 01/12)",
-  "fonte": "Istoé Dinheiro e Metrópoles (fechamento de 01/12)",
-  "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc",
-  "nota": "Último fechamento confirmado: 01/12, R$ 5,5865 (citado pela Istoé Dinheiro como fechamento anterior; a Metrópoles arredondou para R$ 5,58 e informou +0,33%, que bate com R$ 5,5680 de 30/11). Hoje (02/12) o dólar oscila no pregão e as duas fontes abertas divergem: R$ 5,568 às 9h15 (−0,34%, Istoé Dinheiro) e R$ 5,596 às 10h45 (+0,18%, Mercado Hoje). Os valores de hoje são estimativas do pregão, não fechamento. A PTAX de 01/12 (R$ 5,5686) é a média do dia e difere do fechamento.",
+  "ptax": "R$ 5,5912 (de 02/12)",
+  "fonte": "Istoé Dinheiro (fechamento de 02/12) e Piranot (PTAX)",
+  "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-alta-pib-leiloes-bc",
+  "nota": "Fechamento de 02/12: R$ 5,5872, alta de 0,01% sobre os R$ 5,5865 de 01/12 (a conta bate). A página da Istoé Dinheiro foi publicada às 18h03 e não informa o minuto exato do fechamento; o horário 18h03 é o da publicação. Uma segunda fonte (TMC) aparece na busca com o fechamento em R$ 5,58, coerente, mas a página não abriu. A PTAX de venda de 02/12 (R$ 5,5912, +0,41% sobre R$ 5,5686, divulgada às 13h03) é média do dia e difere do fechamento.",
   "linhas": [
    {
-    "hora": "10h45",
-    "sub": "02/12, durante o pregão (estimativa)",
-    "valor": "R$ 5,596",
-    "variacao": "+0,18%",
+    "hora": "18h03",
+    "sub": "02/12, fechamento",
+    "valor": "R$ 5,5872",
+    "variacao": "+0,01%",
     "cls": "up",
-    "fonte": "Mercado Hoje",
-    "url": "https://mercadohoje.uai.com.br/2026/12/02/dolar-hoje-02-12-2026"
+    "fonte": "Istoé Dinheiro",
+    "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-alta-pib-leiloes-bc"
    },
    {
-    "hora": "9h15",
-    "sub": "02/12, abertura (estimativa)",
-    "valor": "R$ 5,568",
-    "variacao": "−0,34%",
-    "cls": "down",
-    "fonte": "Istoé Dinheiro",
-    "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc"
+    "hora": "13h03",
+    "sub": "PTAX de venda de 02/12, média do dia",
+    "valor": "R$ 5,5912",
+    "variacao": "+0,41%",
+    "cls": "up",
+    "fonte": "Piranot (Banco Central)",
+    "url": "https://www.piranot.com.br/2026/12/02/noticias/economia/dolar-ptax-fecha-em-r-55912-nesta-quarta-feira-02-12-2026-veja-a/"
    },
    {
     "hora": "17h10",
@@ -38,15 +38,6 @@
     "cls": "up",
     "fonte": "Istoé Dinheiro / Metrópoles",
     "url": "https://www.metropoles.com/brasil/dolar-fecha-a-r-559-apos-alta-por-reflexo-global-e-expectativa-interna"
-   },
-   {
-    "hora": "13h08",
-    "sub": "PTAX de venda de 01/12, média do dia",
-    "valor": "R$ 5,5686",
-    "variacao": "+0,33%",
-    "cls": "up",
-    "fonte": "Piranot (Banco Central)",
-    "url": "https://www.piranot.com.br/2026/12/01/noticias/economia/dolar-ptax-fecha-em-r-55686-nesta-terca-feira-01-12-2026-veja-a/"
    },
    {
     "hora": "17h45",
@@ -339,7 +330,7 @@
        }
       ]
      ],
-     "nota": "São dois indicadores diferentes e os períodos não coincidem, por isso os valores não são comparáveis entre si.",
+     "nota": "São dois indicadores diferentes e os períodos não coincidem, por isso os valores não são comparáveis entre si. O Conseleite-MG também divulgou queda de 2,93% no valor de referência do leite entregue em novembro (a pagar em dezembro), segundo o eDairy News de 01/12; o texto não traz o valor em reais, por isso a tabela segue com o de outubro.",
      "fontes": [
       {
        "t": "O Tempo (Conseleite-MG, 02/12)",
@@ -627,7 +618,7 @@
        }
       ]
      ],
-     "nota": "Fechamento de 01/12 (Café em Foco), variação sobre o fechamento anterior de 30/11. A edição de 02/12 ainda não estava no ar. O Tempo/BBM de 02/12 traz café a R$ 1.675,00 em Araguari e Patrocínio, valor igual ao de Patrocínio aqui; a variação de −1,41% do O Tempo é a média das praças e é outra metodologia.",
+     "nota": "Fechamento de 01/12 (Café em Foco), variação sobre o fechamento anterior de 30/11. Às 18h de 02/12 a edição do dia ainda não estava no ar e não achei fechamento de 02/12 por cooperativa; a página da Cotação do Café de 02/12 (pregão) repete os mesmos valores de Patrocínio, Campos Gerais e Araguari. O Tempo/BBM de 02/12 traz café a R$ 1.675,00 em Araguari e Patrocínio, valor igual ao de Patrocínio aqui; a variação de −1,41% do O Tempo é a média das praças e é outra metodologia.",
      "fontes": [
       {
        "t": "Café em Foco, Muzambinho.com (01/12)",
@@ -753,7 +744,8 @@
        "t": "Brasil 61",
        "u": "https://brasil61.com/n/cafe-acucar-e-milho-confira-cotacoes-para-esta-quinta-feira-19-pagr266657"
       }
-     ]
+     ],
+     "nota": "Cepea/Esalq arábica: a página da Cotação do Café mostra R$ 1.635,17 (−0,07%) em 02/12, mas é dado de uma única fonte e a própria página trata os preços do dia como estimativa; o quadro segue com o valor de 01/12 até a confirmação."
     }
    ],
    "rodape": "Ainda sem preço confirmado de Minas para café bebida mole, rio, riado, natural fino e cafés especiais, nem para conilon em praça mineira."

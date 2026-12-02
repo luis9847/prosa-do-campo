@@ -1,6 +1,24 @@
 {
- "atualizadoEm": "2026-12-02T12:41:00-03:00",
+ "atualizadoEm": "2026-12-02T18:20:00-03:00",
  "noticias": [
+  {
+   "titulo": "Alerta amarelo: tempestade e granizo podem atingir 457 cidades de MG; veja lista",
+   "fonte": "Correio de Minas",
+   "data": "02/12/2026",
+   "url": "https://correiodeminas.com.br/2026/12/02/alerta-amarelo-tempestade-e-granizo-podem-atingir-457-cidades-de-mg-veja-lista/",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "O aviso amarelo do Inmet vale das 9h17 às 23h59 de 02/12, inclui as regiões Sul e Sudoeste e prevê granizo, até 50 mm no dia e ventos de 40 a 60 km/h."
+  },
+  {
+   "titulo": "Brasil emite alerta laranja de tempestade para o Centro-Sul do país",
+   "fonte": "CNN Brasil",
+   "data": "02/12/2026",
+   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/brasil-emite-alerta-laranja-de-tempestade-para-o-centro-sul-do-pais/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "O aviso laranja vale até as 23h59 de 02/12 e cobre o Sul e Sudoeste de Minas e o Triângulo e Alto Paranaíba."
+  },
   {
    "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
    "fonte": "Metrópoles",
@@ -18,24 +36,6 @@
    "tema": "chuva",
    "regiao": "Sul de Minas",
    "impacto": "A Climatempo vê a ZCAS mantendo o tempo instável no Sudeste até 5 de dezembro, com Zona da Mata e Sul de Minas sob risco de temporal e solo já saturado."
-  },
-  {
-   "titulo": "Chuvas intensas e ventos fortes colocam Sudeste, Centro-Oeste e Sul Goiano em alerta laranja do INMET",
-   "fonte": "Clima ao Vivo",
-   "data": "26/11/2026",
-   "url": "https://www.climaaovivo.com.br/noticias/chuvas-intensas-e-ventos-fortes-colocam-sudeste-centro-oeste-e-sul-goiano-em-alerta-laranja-do-inmet-26-11-26",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "O aviso laranja de 26/11 inclui o Sul e Sudoeste de Minas; vale proteger lavouras e conferir drenagem."
-  },
-  {
-   "titulo": "Inmet emite alerta de perigo para chuvas intensas e ventos de até 100 km/h no Sul do país",
-   "fonte": "O Tempo (Agência Brasil)",
-   "data": "27/11/2026",
-   "url": "https://www.otempo.com.br/brasil/2026/11/27/inmet-emite-alerta-de-perigo-para-chuvas-intensas-e-ventos-de-ate-100-km-h-no-sul-do-pais",
-   "tema": "chuva",
-   "regiao": "Brasil",
-   "impacto": "O aviso laranja de 27/11 é para o Sul do país; Minas aparece apenas em aviso amarelo."
   },
   {
    "titulo": "Inmet alerta para chuva de até 100 mm em SP, RJ e MG neste domingo",
