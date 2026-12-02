@@ -1,6 +1,38 @@
 {
- "atualizadoEm": "2026-12-01T18:09:00-03:00",
+ "atualizadoEm": "2026-12-02T12:41:00-03:00",
  "itens": [
+  {
+   "titulo": "Arroba do boi gordo recua em SP e apresenta estabilidade na maioria das regiões; veja as cotações",
+   "fonte": "Canal Rural",
+   "data": "02/12/2026",
+   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-sp-e-apresenta-estabilidade-na-maioria-das-regioes-veja-as-cotacoes/",
+   "tema": "boi",
+   "impacto": "O indicador Cepea/Esalq fechou terça (01/12) a R$ 397,50 e o contrato de dezembro da B3 a R$ 405,40, ambos em queda; a matéria não traz preço de Minas."
+  },
+  {
+   "titulo": "Soja recua 3,09% em Minas e puxa queda do agro nesta quarta",
+   "fonte": "O Tempo",
+   "data": "02/12/2026",
+   "url": "https://www.otempo.com.br/agro/2026/12/2/cotacoes-do-agro-em-minas-02-12-2026",
+   "tema": "graos",
+   "impacto": "Resumo diário de Minas: soja em Uberlândia e Uberaba a R$ 152,50, feijão em alta de 0,86% e café a R$ 1.675 em Araguari e Patrocínio."
+  },
+  {
+   "titulo": "Preço em dólares do boi gordo caiu em novembro. Soja e milho subiram!",
+   "fonte": "Farmnews",
+   "data": "02/12/2026",
+   "url": "https://farmnews.com.br/mercado/preco-em-dolares-do-boi-gordo-caiu-em-novembro-soja-e-milho-subiram/",
+   "tema": "mercado",
+   "impacto": "Em novembro a arroba subiu 2,1% em reais, para R$ 398,10, mas recuou 0,3% em dólares, enquanto soja e milho avançaram em dólares no mês."
+  },
+  {
+   "titulo": "Boi gordo fecha novembro em alta e 13º salário deve aquecer demanda por carne bovina em dezembro",
+   "fonte": "Acrissul (Scot Consultoria)",
+   "data": "02/12/2026",
+   "url": "https://www.acrissul.com.br/2026/12/02/boi-gordo-fecha-novembro-em-alta-e-13o-salario-deve-aquecer-demanda-por-carne-bovina-em-dezembro.html",
+   "tema": "boi",
+   "impacto": "A Scot cita o boi de Minas a R$ 390 por arroba em 26/11, alta de 2,63% no mês, e aponta o 13º salário como estímulo à demanda de carne em dezembro."
+  },
   {
    "titulo": "Dólar fecha a R$ 5,58 após alta por reflexo global e expectativa interna",
    "fonte": "Metrópoles",
@@ -120,35 +152,6 @@
    "url": "https://safras.com.br/cambio-garante-precos-melhores-e-ritmo-mais-intenso-na-comercializacao-de-soja-no-brasil-em-novembro/",
    "tema": "graos",
    "impacto": "Os negócios com soja se recuperaram em novembro, ajudados pelo dólar mais alto no mês; a matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Café sobe 1,93% em Minas e lidera cotações do agro nesta quinta",
-   "fonte": "O Tempo",
-   "data": "26/11/2026",
-   "url": "https://www.otempo.com.br/agro/2026/11/26/cotacoes-do-agro-em-minas-26-11-2026",
-   "tema": "cafe",
-   "impacto": "Resumo diário de preços de Minas: café em alta nas cinco praças acompanhadas, soja e milho estáveis."
-  },
-  {
-   "titulo": "Café cai 2,46% e soja sobe 0,98% nas cotações agro de Minas",
-   "fonte": "O Tempo",
-   "data": "25/11/2026",
-   "url": "https://www.otempo.com.br/agro/2026/11/25/cotacoes-do-agro-em-minas-25-11-2026",
-   "tema": "cafe"
-  },
-  {
-   "titulo": "Soja sobe 1,14% em Minas e iguala o maior preço em 12 meses",
-   "fonte": "O Tempo",
-   "data": "24/11/2026",
-   "url": "https://www.otempo.com.br/agro/2026/11/24/cotacoes-do-agro-em-minas-24-11-2026",
-   "tema": "graos"
-  },
-  {
-   "titulo": "Café sobe 0,95% em Minas e lidera alta do agro nesta segunda-feira",
-   "fonte": "O Tempo",
-   "data": "23/11/2026",
-   "url": "https://www.otempo.com.br/agro/2026/11/23/cotacoes-do-agro-em-minas-23-11-2026",
-   "tema": "cafe"
   },
   {
    "titulo": "Captação de leite e recebimento de couro caem no 3º trimestre, diz IBGE",

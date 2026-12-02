@@ -1,24 +1,42 @@
 {
- "atualizadoEm": "2026-12-01T18:09:00-03:00",
+ "atualizadoEm": "2026-12-02T12:41:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.58,
+  "valor": 5.5865,
   "variacaoPct": 0.33,
   "hora": "17h10",
   "data": "01/12/2026",
   "tipo": "Fechamento",
   "ptax": "R$ 5,5686 (de 01/12)",
-  "fonte": "Metrópoles (fechamento)",
-  "url": "https://www.metropoles.com/brasil/dolar-fecha-a-r-559-apos-alta-por-reflexo-global-e-expectativa-interna",
-  "nota": "Fechamento de 01/12 (Metrópoles, matéria das 17h10): R$ 5,58, alta de 0,33%. O valor está arredondado e a própria matéria é ambígua: o título diz R$ 5,58 e o endereço cita R$ 5,59; 0,33% sobre o fechamento de 30/11 (R$ 5,5680) daria cerca de R$ 5,586. Por isso trate como aproximado. A PTAX de 01/12 (R$ 5,5686) é a média do dia e difere do fechamento. Às 15h42 o BPMoney marcava R$ 5,582 (+0,26%), coerente com o fechamento.",
+  "fonte": "Istoé Dinheiro e Metrópoles (fechamento de 01/12)",
+  "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc",
+  "nota": "Último fechamento confirmado: 01/12, R$ 5,5865 (citado pela Istoé Dinheiro como fechamento anterior; a Metrópoles arredondou para R$ 5,58 e informou +0,33%, que bate com R$ 5,5680 de 30/11). Hoje (02/12) o dólar oscila no pregão e as duas fontes abertas divergem: R$ 5,568 às 9h15 (−0,34%, Istoé Dinheiro) e R$ 5,596 às 10h45 (+0,18%, Mercado Hoje). Os valores de hoje são estimativas do pregão, não fechamento. A PTAX de 01/12 (R$ 5,5686) é a média do dia e difere do fechamento.",
   "linhas": [
    {
+    "hora": "10h45",
+    "sub": "02/12, durante o pregão (estimativa)",
+    "valor": "R$ 5,596",
+    "variacao": "+0,18%",
+    "cls": "up",
+    "fonte": "Mercado Hoje",
+    "url": "https://mercadohoje.uai.com.br/2026/12/02/dolar-hoje-02-12-2026"
+   },
+   {
+    "hora": "9h15",
+    "sub": "02/12, abertura (estimativa)",
+    "valor": "R$ 5,568",
+    "variacao": "−0,34%",
+    "cls": "down",
+    "fonte": "Istoé Dinheiro",
+    "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc"
+   },
+   {
     "hora": "17h10",
-    "sub": "01/12, fechamento (valor arredondado)",
-    "valor": "R$ 5,58",
+    "sub": "01/12, fechamento",
+    "valor": "R$ 5,5865",
     "variacao": "+0,33%",
     "cls": "up",
-    "fonte": "Metrópoles",
+    "fonte": "Istoé Dinheiro / Metrópoles",
     "url": "https://www.metropoles.com/brasil/dolar-fecha-a-r-559-apos-alta-por-reflexo-global-e-expectativa-interna"
    },
    {
@@ -38,15 +56,6 @@
     "cls": "up",
     "fonte": "BPMoney (fechamento)",
     "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-r-5-5680-pressao-externa-trabuco/"
-   },
-   {
-    "hora": "17h43",
-    "sub": "27/11, fechamento",
-    "valor": "R$ 5,5156",
-    "variacao": "−3,97%",
-    "cls": "down",
-    "fonte": "Misto Brasil (fechamento)",
-    "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/"
    }
   ]
  },
@@ -60,58 +69,58 @@
   },
   {
    "k": "Soja MG",
-   "v": "158,00",
+   "v": "152,50",
    "u": "R$/sc",
-   "d": "01/12",
-   "dir": 0
+   "d": "02/12",
+   "dir": -1
   },
   {
    "k": "Milho MG",
-   "v": "62,75",
+   "v": "62,50",
    "u": "R$/sc",
-   "d": "01/12",
-   "dir": 0
+   "d": "02/12",
+   "dir": -1
   },
   {
    "k": "Café Guaxupé",
-   "v": "1.782,00",
+   "v": "1.672,00",
    "u": "R$/sc",
-   "d": "27/11, fech.",
-   "dir": 0
+   "d": "01/12, fech.",
+   "dir": -1
   },
   {
    "k": "Café Varginha",
-   "v": "1.740,00",
+   "v": "1.670,00",
    "u": "R$/sc",
-   "d": "27/11, fech.",
-   "dir": 1
+   "d": "01/12, fech.",
+   "dir": 0
   },
   {
    "k": "Café Poços",
-   "v": "1.680,00",
+   "v": "1.660,00",
    "u": "R$/sc",
-   "d": "27/11, fech.",
+   "d": "01/12, fech.",
    "dir": -1
   },
   {
    "k": "Café Machado",
-   "v": "1.720,00",
+   "v": "1.640,00",
    "u": "R$/sc",
-   "d": "27/11, fech.",
+   "d": "01/12, fech.",
    "dir": -1
   },
   {
    "k": "Café Araguari",
-   "v": "1.750,00",
+   "v": "1.700,00",
    "u": "R$/sc",
-   "d": "27/11, fech.",
+   "d": "01/12, fech.",
    "dir": 0
   },
   {
    "k": "Feijão",
-   "v": "327,85",
+   "v": "330,68",
    "u": "R$/sc",
-   "d": "01/12",
+   "d": "02/12",
    "dir": 1
   },
   {
@@ -125,7 +134,7 @@
    "k": "Frango MG",
    "v": "5,50",
    "u": "R$/kg",
-   "d": "01/12",
+   "d": "02/12",
    "dir": 0
   }
  ],
@@ -198,7 +207,7 @@
        }
       ]
      ],
-     "nota": "Preços em R$ por arroba.",
+     "nota": "Preços em R$ por arroba. A Scot Consultoria, em matéria de 02/12 (Acrissul), cita Minas Gerais a R$ 390,00 em 26/11 (+2,63% no mês); é valor do estado, sem praça, e por isso não substitui a tabela.",
      "fontes": [
       {
        "t": "Scot Consultoria, via Notícias Agrícolas",
@@ -254,12 +263,15 @@
         "s": "R$ por arroba, à vista"
        },
        {
-        "t": "398,10",
+        "t": "397,50",
         "cls": "val"
        },
-       "sem dado (+2,10% em novembro)",
        {
-        "t": "30/11",
+        "t": "−0,15%",
+        "cls": "down"
+       },
+       {
+        "t": "01/12",
         "cls": "dt"
        }
       ],
@@ -269,29 +281,26 @@
         "s": "R$ por arroba, fechamento"
        },
        {
-        "t": "410,00",
+        "t": "405,40",
         "cls": "val"
        },
        {
-        "t": "−0,23%",
+        "t": "−0,83%",
         "cls": "down"
        },
        {
-        "t": "25/11",
+        "t": "01/12",
         "cls": "dt"
        }
       ]
      ],
      "fontes": [
       {
-       "t": "Cepea/Esalq via Canal Rural (30/11)",
-       "u": "https://www.canalrural.com.br/pecuaria/boi-gordo-fecha-novembro-com-alta-de-21-aponta-cepea/"
-      },
-      {
-       "t": "Cepea/Esalq e B3, via Notícias Agrícolas",
-       "u": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo"
+       "t": "Cepea/Esalq e B3, via Canal Rural (02/12)",
+       "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-sp-e-apresenta-estabilidade-na-maioria-das-regioes-veja-as-cotacoes/"
       }
-     ]
+     ],
+     "nota": "Indicador Cepea/Esalq: R$ 398,10 em 30/11 para R$ 397,50 em 01/12 (−0,15%). Contrato de dezembro da B3 no fechamento de 01/12."
     }
    ]
   },
@@ -333,8 +342,8 @@
      "nota": "São dois indicadores diferentes e os períodos não coincidem, por isso os valores não são comparáveis entre si.",
      "fontes": [
       {
-       "t": "O Tempo (Conseleite-MG)",
-       "u": "https://www.otempo.com.br/agro/2026/12/1/cotacoes-do-agro-em-minas-01-12-2026"
+       "t": "O Tempo (Conseleite-MG, 02/12)",
+       "u": "https://www.otempo.com.br/agro/2026/12/2/cotacoes-do-agro-em-minas-02-12-2026"
       },
       {
        "t": "Diário do Comércio (Cepea)",
@@ -363,12 +372,15 @@
         "s": "Uberlândia e Uberaba"
        },
        {
-        "t": "158,00",
+        "t": "152,50",
         "cls": "val"
        },
-       "estável",
        {
-        "t": "01/12",
+        "t": "−3,09%",
+        "cls": "down"
+       },
+       {
+        "t": "02/12",
         "cls": "dt"
        }
       ],
@@ -378,12 +390,15 @@
         "s": "Uberlândia e Uberaba"
        },
        {
-        "t": "62,75",
+        "t": "62,50",
         "cls": "val"
        },
-       "estável",
        {
-        "t": "01/12",
+        "t": "−0,20%",
+        "cls": "down"
+       },
+       {
+        "t": "02/12",
         "cls": "dt"
        }
       ],
@@ -393,24 +408,24 @@
         "s": "Paracatu e Unaí"
        },
        {
-        "t": "327,85",
+        "t": "330,68",
         "cls": "val"
        },
        {
-        "t": "+1,92%",
+        "t": "+0,86%",
         "cls": "up"
        },
        {
-        "t": "01/12",
+        "t": "02/12",
         "cls": "dt"
        }
       ]
      ],
-     "nota": "A variação do dia é a média das praças acompanhadas, por isso pode não bater com a diferença entre os preços de referência de dois dias (feijão: R$ 321,67 em 30/11 para R$ 327,85 em 01/12, que seria +1,92%). Soja e milho sem variação em relação a 30/11.",
+     "nota": "A variação do dia é a média das praças acompanhadas, por isso pode não bater com a diferença entre os preços de referência de dois dias. Soja: R$ 158,00 em 01/12 para R$ 152,50 em 02/12 em Uberlândia e Uberaba (−3,48% na referência; −3,09% na média das praças, que variaram de R$ 144,00 a R$ 152,50). Milho: R$ 62,75 para R$ 62,50 (−0,40% na referência; −0,20% na média, com queda em apenas uma das duas praças). Feijão: R$ 327,85 para R$ 330,68, +0,86%.",
      "fontes": [
       {
-       "t": "O Tempo, com dados da BBM (01/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/1/cotacoes-do-agro-em-minas-01-12-2026"
+       "t": "O Tempo, com dados da BBM (02/12)",
+       "u": "https://www.otempo.com.br/agro/2026/12/2/cotacoes-do-agro-em-minas-02-12-2026"
       }
      ]
     }
@@ -440,7 +455,7 @@
        },
        "estável",
        {
-        "t": "01/12",
+        "t": "02/12",
         "cls": "dt"
        }
       ],
@@ -470,7 +485,7 @@
        },
        "sem dado",
        {
-        "t": "01/12",
+        "t": "02/12",
         "cls": "dt"
        }
       ],
@@ -485,7 +500,7 @@
        },
        "sem dado",
        {
-        "t": "01/12",
+        "t": "02/12",
         "cls": "dt"
        }
       ]
@@ -493,8 +508,8 @@
      "nota": "Ovos de Minas: ainda sem valor de novembro de 2026 confirmado.",
      "fontes": [
       {
-       "t": "O Tempo (01/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/1/cotacoes-do-agro-em-minas-01-12-2026"
+       "t": "O Tempo (02/12)",
+       "u": "https://www.otempo.com.br/agro/2026/12/2/cotacoes-do-agro-em-minas-02-12-2026"
       },
       {
        "t": "Brasil 61 (Cepea), suíno",
@@ -512,7 +527,7 @@
    "duasColunas": true,
    "blocos": [
     {
-     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 27/11",
+     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 01/12",
      "colunas": [
       "Praça",
       "Preço",
@@ -525,10 +540,13 @@
         "s": "Cooxupé · Sul de Minas"
        },
        {
-        "t": "1.782,00",
+        "t": "1.672,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "−2,05%",
+        "cls": "down"
+       }
       ],
       [
        {
@@ -536,11 +554,11 @@
         "s": "CaféPoços · Sul de Minas"
        },
        {
-        "t": "1.680,00",
+        "t": "1.660,00",
         "cls": "val"
        },
        {
-        "t": "−2,89%",
+        "t": "−0,60%",
         "cls": "down"
        }
       ],
@@ -550,13 +568,10 @@
         "s": "Minasul · Sul de Minas"
        },
        {
-        "t": "1.740,00",
+        "t": "1.670,00",
         "cls": "val"
        },
-       {
-        "t": "+2,35%",
-        "cls": "up"
-       }
+       "estável"
       ],
       [
        {
@@ -564,11 +579,11 @@
         "s": "Coopama · Sul de Minas"
        },
        {
-        "t": "1.720,00",
+        "t": "1.640,00",
         "cls": "val"
        },
        {
-        "t": "−1,15%",
+        "t": "−2,96%",
         "cls": "down"
        }
       ],
@@ -578,11 +593,11 @@
         "s": "Coopercam · Sul de Minas"
        },
        {
-        "t": "1.695,00",
+        "t": "1.640,00",
         "cls": "val"
        },
        {
-        "t": "−1,17%",
+        "t": "−1,50%",
         "cls": "down"
        }
       ],
@@ -592,7 +607,7 @@
         "s": "Coocacer · Cerrado Mineiro"
        },
        {
-        "t": "1.750,00",
+        "t": "1.700,00",
         "cls": "val"
        },
        "estável"
@@ -603,25 +618,25 @@
         "s": "Expocaccer · Cerrado Mineiro"
        },
        {
-        "t": "1.720,00",
+        "t": "1.675,00",
         "cls": "val"
        },
        {
-        "t": "+0,58%",
-        "cls": "up"
+        "t": "−2,62%",
+        "cls": "down"
        }
       ]
      ],
-     "nota": "Fechamento de 27/11 (Café em Foco), variação sobre o fechamento de 26/11. As edições de 30/11 e 01/12 do Café em Foco ainda não estavam no ar, então os valores por cooperativa continuam os de 27/11. O Tempo/BBM de 01/12 traz Guaxupé a R$ 1.707,00 e queda de 2,92% (média das cinco praças mineiras acompanhadas); é outra metodologia e por isso não substitui a tabela.",
+     "nota": "Fechamento de 01/12 (Café em Foco), variação sobre o fechamento anterior de 30/11. A edição de 02/12 ainda não estava no ar. O Tempo/BBM de 02/12 traz café a R$ 1.675,00 em Araguari e Patrocínio, valor igual ao de Patrocínio aqui; a variação de −1,41% do O Tempo é a média das praças e é outra metodologia.",
      "fontes": [
       {
-       "t": "Café em Foco, Muzambinho.com (27/11)",
-       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Café em Foco, Muzambinho.com (01/12)",
+       "u": "https://muzambinho.com.br/2026/12/01/cafe-em-foco-01-12-26-cotacoes-e-informacoes-da-cafeicultura/"
       }
      ]
     },
     {
-     "titulo": "Cereja descascado · fechamento de 27/11",
+     "titulo": "Cereja descascado · fechamento de 01/12",
      "colunas": [
       "Praça",
       "Preço",
@@ -634,11 +649,11 @@
         "s": "CaféPoços"
        },
        {
-        "t": "1.810,00",
+        "t": "1.790,00",
         "cls": "val"
        },
        {
-        "t": "−2,69%",
+        "t": "−0,56%",
         "cls": "down"
        }
       ],
@@ -648,10 +663,13 @@
         "s": "Cooxupé"
        },
        {
-        "t": "1.845,00",
+        "t": "1.735,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "−1,98%",
+        "cls": "down"
+       }
       ],
       [
        {
@@ -659,13 +677,10 @@
         "s": "Minasul"
        },
        {
-        "t": "1.820,00",
+        "t": "1.750,00",
         "cls": "val"
        },
-       {
-        "t": "+2,25%",
-        "cls": "up"
-       }
+       "estável"
       ],
       [
        {
@@ -673,16 +688,19 @@
         "s": "Expocaccer"
        },
        {
-        "t": "1.750,00",
+        "t": "1.700,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "−2,86%",
+        "cls": "down"
+       }
       ]
      ],
      "fontes": [
       {
-       "t": "Café em Foco, Muzambinho.com (27/11)",
-       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Café em Foco, Muzambinho.com (01/12)",
+       "u": "https://muzambinho.com.br/2026/12/01/cafe-em-foco-01-12-26-cotacoes-e-informacoes-da-cafeicultura/"
       }
      ]
     },
@@ -698,15 +716,15 @@
       [
        "Arábica Cepea/Esalq",
        {
-        "t": "1.668,99",
+        "t": "1.636,34",
         "cls": "val"
        },
        {
-        "t": "+0,19%",
-        "cls": "up"
+        "t": "−1,15%",
+        "cls": "down"
        },
        {
-        "t": "27/11",
+        "t": "01/12",
         "cls": "dt"
        }
       ],
@@ -728,8 +746,8 @@
      ],
      "fontes": [
       {
-       "t": "Muzambinho.com (27/11)",
-       "u": "https://muzambinho.com.br/2026/11/27/cafe-em-foco-27-11-26-cotacoes-e-informacoes-da-cafeicultura/"
+       "t": "Muzambinho.com (01/12)",
+       "u": "https://muzambinho.com.br/2026/12/01/cafe-em-foco-01-12-26-cotacoes-e-informacoes-da-cafeicultura/"
       },
       {
        "t": "Brasil 61",

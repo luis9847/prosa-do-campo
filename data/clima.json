@@ -1,23 +1,23 @@
 {
- "atualizadoEm": "2026-12-01T18:09:00-03:00",
+ "atualizadoEm": "2026-12-02T12:41:00-03:00",
  "noticias": [
   {
-   "titulo": "INMET emite alerta de tempestade para centenas de cidades de Minas Gerais; veja lista",
-   "fonte": "Correio de Minas",
-   "data": "25/11/2026",
-   "url": "https://correiodeminas.com.br/2026/11/25/inmet-emite-alerta-de-tempestade-para-centenas-de-cidades-de-minas-gerais-veja-lista/",
+   "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
+   "fonte": "Metrópoles",
+   "data": "02/12/2026",
+   "url": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes",
    "tema": "chuva",
    "regiao": "Minas Gerais",
-   "impacto": "Aviso amarelo de 25/11, com ventos e possibilidade de granizo em várias regiões."
+   "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
   },
   {
-   "titulo": "Inmet alerta para tempestades em 596 cidades de Minas; veja a lista",
-   "fonte": "Estado de Minas",
-   "data": "26/11/2026",
-   "url": "https://www.em.com.br/gerais/2026/11/7545032-inmet-alerta-para-tempestades-em-596-cidades-de-minas-veja-a-lista.html",
+   "titulo": "ZCAS mantém risco de chuva forte no início de dezembro",
+   "fonte": "Real News",
+   "data": "30/11/2026",
+   "url": "https://realnews.com.br/zcas-chuva-forte-inicio-dezembro-2026/",
    "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Alerta de perigo em 26/11 para chuva de 50 a 100 mm no dia e vento de até 100 km/h, com risco de alagamento e queda de energia."
+   "regiao": "Sul de Minas",
+   "impacto": "A Climatempo vê a ZCAS mantendo o tempo instável no Sudeste até 5 de dezembro, com Zona da Mata e Sul de Minas sob risco de temporal e solo já saturado."
   },
   {
    "titulo": "Chuvas intensas e ventos fortes colocam Sudeste, Centro-Oeste e Sul Goiano em alerta laranja do INMET",
