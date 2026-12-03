@@ -1,6 +1,78 @@
 {
- "atualizadoEm": "2026-12-02T18:20:00-03:00",
+ "atualizadoEm": "2026-12-03T12:50:00-03:00",
  "itens": [
+  {
+   "titulo": "Feijão sobe 3,62% em Paracatu e lidera alta do agro em Minas",
+   "fonte": "O Tempo",
+   "data": "03/12/2026",
+   "url": "https://www.otempo.com.br/agro/2026/12/3/cotacoes-do-agro-em-minas-03-12-2026",
+   "tema": "graos",
+   "impacto": "Resumo diário de Minas: feijão a R$ 342,66 em Paracatu e Unaí, soja a R$ 154 em Uberlândia e Uberaba e milho estável a R$ 62,50."
+  },
+  {
+   "titulo": "Dólar hoje sobe acima de R$ 5,60 com exterior e transição na Fazenda",
+   "fonte": "Istoé Dinheiro",
+   "data": "03/12/2026",
+   "url": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda",
+   "tema": "mercado",
+   "impacto": "Na manhã de quinta (03/12), ainda com o pregão aberto, o dólar subia 0,51%, a R$ 5,616."
+  },
+  {
+   "titulo": "Preço do boi gordo renova recorde real",
+   "fonte": "Folha Agrícola",
+   "data": "03/12/2026",
+   "url": "https://folhaagricola.com.br/2026/12/03/preco-do-boi-gordo-renova-recorde-real/",
+   "tema": "boi",
+   "impacto": "Segundo o Cepea, a pouca oferta de animais prontos e as boas exportações levaram a média de novembro em São Paulo a um recorde real."
+  },
+  {
+   "titulo": "Futuro do boi gordo: expectativa de alta para dezembro diminui",
+   "fonte": "Farmnews",
+   "data": "03/12/2026",
+   "url": "https://farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/",
+   "tema": "boi",
+   "impacto": "O contrato de dezembro na B3 fechou 02/12 em R$ 404, com prêmio menor sobre o boi físico, o que indica menos expectativa de alta no curto prazo."
+  },
+  {
+   "titulo": "Fraqueza em Chicago deve manter mercado de soja esvaziado no Brasil",
+   "fonte": "SAFRAS & Mercado",
+   "data": "03/12/2026",
+   "url": "https://safras.com.br/fraqueza-em-chicago-deve-manter-mercado-de-soja-esvaziado-no-brasil",
+   "tema": "graos",
+   "impacto": "A expectativa para quinta era de poucos negócios com soja, com Chicago em queda e o dólar acima de R$ 5,60 dando algum apoio."
+  },
+  {
+   "titulo": "Soja sobe R$ 1 por saca nos portos brasileiros com alta em Chicago",
+   "fonte": "Folha Agrícola",
+   "data": "03/12/2026",
+   "url": "https://folhaagricola.com.br/2026/12/03/soja-sobe-r-1-por-saca-nos-portos-brasileiros-com-alta-em-chicago/",
+   "tema": "graos",
+   "impacto": "Na quarta (02/12) a soja nos portos ganhou cerca de R$ 1 por saca, acompanhando Chicago; são preços de porto, não de praças mineiras."
+  },
+  {
+   "titulo": "Queda do suíno se confirma em novembro e passa de 10% em algumas regiões, diz Cepea",
+   "fonte": "Agrimídia",
+   "data": "03/12/2026",
+   "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/03/queda-do-suino-se-confirma-em-novembro-e-passa-de-10-em-algumas-regioes-diz-cepea/",
+   "tema": "mercado",
+   "impacto": "O Cepea aponta recuo do suíno vivo em novembro frente a outubro, o que reduz a receita do suinocultor."
+  },
+  {
+   "titulo": "Café arábica cai pelo segundo dia, açúcar sobe em São Paulo e milho reage",
+   "fonte": "Brasil 61",
+   "data": "02/12/2026",
+   "url": "https://brasil61.com/n/cafe-arabica-cai-pelo-segundo-dia-acucar-sobe-em-sao-paulo-e-milho-reage-pagr266685",
+   "tema": "cafe",
+   "impacto": "O indicador Cepea do arábica fechou 02/12 em R$ 1.626,26 a saca, queda de 0,62% no dia."
+  },
+  {
+   "titulo": "MDA avança na construção do Plano Inova Leite 2035 com participação da indústria",
+   "fonte": "Canal Rural",
+   "data": "02/12/2026",
+   "url": "https://canalrural.com.br/pecuaria/mda-avanca-na-construcao-do-plano-inova-leite-2035-com-participacao-da-industria",
+   "tema": "leite",
+   "impacto": "O ministério discute com empresas um plano para a cadeia do leite, com foco na agricultura familiar, em meio à queda do preço ao produtor e à alta de custos."
+  },
   {
    "titulo": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
    "fonte": "Istoé Dinheiro",
@@ -88,78 +160,6 @@
    "url": "https://www.cnnbrasil.com.br/agro/futuro-do-boi-comeca-dezembro-mais-timido-e-em-queda/",
    "tema": "boi",
    "impacto": "O contrato de dezembro na B3 abriu o mês em R$ 406,80, abaixo dos R$ 410 do início de novembro, sinal de mercado mais cauteloso."
-  },
-  {
-   "titulo": "Dólar hoje recua com evento de Durigan, Trabuco e Galípolo no radar",
-   "fonte": "Istoé Dinheiro",
-   "data": "01/12/2026",
-   "url": "https://istoedinheiro.com.br/dolar-hoje-01-12-2026-trabuco-durigan-galipolo",
-   "tema": "mercado",
-   "impacto": "O dólar abriu o mês em queda de 0,36%, perto de R$ 5,55, o que alivia o custo de insumos importados e pesa um pouco no preço em reais de soja e café."
-  },
-  {
-   "titulo": "Dólar sobe 0,95% e fecha a R$ 5,5680 após euforia com Trabuco na Fazenda",
-   "fonte": "BPMoney",
-   "data": "30/11/2026",
-   "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-r-5-5680-pressao-externa-trabuco/",
-   "tema": "mercado",
-   "impacto": "O dólar voltou a subir após a queda forte da semana passada, o que sustenta em reais os preços de soja e café, mas encarece insumos importados."
-  },
-  {
-   "titulo": "Boi gordo alcança R$ 398,20 por arroba e mercado testa força da demanda em dezembro",
-   "fonte": "Folha Agrícola",
-   "data": "30/11/2026",
-   "url": "https://folhaagricola.com.br/2026/11/30/boi-gordo-alcanca-r-39820-por-arroba-e-mercado-testa-forca-da-demanda-em-dezembro/",
-   "tema": "boi",
-   "impacto": "O indicador paulista subiu 0,76% na semana até 27/11 e a demanda de dezembro é o ponto de atenção; a matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Boi gordo acumula alta de 2,13% em novembro, aponta Cepea",
-   "fonte": "Canal Rural",
-   "data": "30/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-acumula-alta-de-213-em-novembro-aponta-cepea/",
-   "tema": "boi",
-   "impacto": "O Cepea descreve praças em geral estáveis, com atenção ao consumo de fim de ano; a matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Soja recua 0,98% em Minas, mas segue perto do topo de 12 meses",
-   "fonte": "O Tempo",
-   "data": "30/11/2026",
-   "url": "https://www.otempo.com.br/agro/2026/11/30/cotacoes-do-agro-em-minas-30-11-2026",
-   "tema": "graos",
-   "impacto": "Resumo diário de Minas: soja em queda, feijão em alta e café, milho e frango sem grandes mudanças."
-  },
-  {
-   "titulo": "Dólar despenca 4% a R$ 5,51 e Ibovespa fecha em leve alta",
-   "fonte": "Misto Brasil",
-   "data": "27/11/2026",
-   "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/",
-   "tema": "mercado",
-   "impacto": "O dólar caiu 3,97% no dia, o que costuma pesar no preço em reais de soja e café, mas alivia o custo de insumos importados."
-  },
-  {
-   "titulo": "Maior oferta global de café pressiona bolsas em novembro, mas dólar e retração dos produtores sustentam mercado brasileiro",
-   "fonte": "SAFRAS & Mercado",
-   "data": "27/11/2026",
-   "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/",
-   "tema": "cafe",
-   "impacto": "As bolsas lá fora caíram em novembro, mas o dólar e a menor venda dos produtores seguraram o preço no Brasil."
-  },
-  {
-   "titulo": "Câmbio garante preços melhores e ritmo mais intenso na comercialização de soja no Brasil em novembro",
-   "fonte": "SAFRAS & Mercado",
-   "data": "27/11/2026",
-   "url": "https://safras.com.br/cambio-garante-precos-melhores-e-ritmo-mais-intenso-na-comercializacao-de-soja-no-brasil-em-novembro/",
-   "tema": "graos",
-   "impacto": "Os negócios com soja se recuperaram em novembro, ajudados pelo dólar mais alto no mês; a matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Boi gordo: retenção de fêmeas pode mudar cenário de oferta e preços da arroba",
-   "fonte": "Canal Rural",
-   "data": "26/11/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-retencao-de-femeas-pode-mudar-cenario-de-oferta-e-precos-da-arroba/",
-   "tema": "boi",
-   "impacto": "Segundo o Cepea, menos vacas e novilhas indo ao abate devem restringir a oferta no curto prazo e podem aumentar a produção de bezerros depois."
   }
  ]
 }

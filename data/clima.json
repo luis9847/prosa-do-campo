@@ -1,6 +1,33 @@
 {
- "atualizadoEm": "2026-12-02T18:20:00-03:00",
+ "atualizadoEm": "2026-12-03T12:50:00-03:00",
  "noticias": [
+  {
+   "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
+   "fonte": "Terra do Mandu",
+   "data": "03/12/2026",
+   "url": "https://terradomandu.com.br/index.php/2026/12/03/frente-fria-reforca-zcas-e-traz-novos-temporais-granizo-e-ventos-fortes-ao-sul-de-minas/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "Alerta laranja do Inmet no Sul de Minas prevê até 100 mm no dia, ventos de até 100 km/h e granizo isolado, com o Rio Sapucaí já acima da cota de atenção em Pouso Alegre."
+  },
+  {
+   "titulo": "Chuva intensa com raios e granizo coloca mais de 700 cidades de Minas em alerta nesta quinta",
+   "fonte": "Correio de Minas",
+   "data": "03/12/2026",
+   "url": "https://correiodeminas.com.br/2026/12/03/chuva-intensa-com-raios-e-granizo-coloca-mais-de-700-cidades-de-minas-em-alerta-nesta-quinta/",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "Avisos amarelo e laranja do Inmet valem até as 23h59 de 03/12, com possibilidade de até 100 mm no dia, ventos de até 100 km/h e granizo."
+  },
+  {
+   "titulo": "Frente fria aumenta risco de tempestades em Minas e outros três estados",
+   "fonte": "O Tempo",
+   "data": "03/12/2026",
+   "url": "https://www.otempo.com.br/brasil/2026/12/3/frente-fria-aumenta-risco-de-tempestades-em-minas-e-outros-tres-estados",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "O sudeste mineiro está sob alerta laranja de tempestade, enquanto o Triângulo e a região central têm aviso amarelo."
+  },
   {
    "titulo": "Alerta amarelo: tempestade e granizo podem atingir 457 cidades de MG; veja lista",
    "fonte": "Correio de Minas",
@@ -29,58 +56,13 @@
    "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
   },
   {
-   "titulo": "ZCAS mantém risco de chuva forte no início de dezembro",
-   "fonte": "Real News",
-   "data": "30/11/2026",
-   "url": "https://realnews.com.br/zcas-chuva-forte-inicio-dezembro-2026/",
+   "titulo": "Chuvas deixam desalojados, destroem imóveis e provocam alagamentos em oito cidades",
+   "fonte": "Terra do Mandu",
+   "data": "01/12/2026",
+   "url": "https://terradomandu.com.br/index.php/2026/12/01/chuvas-deixam-desalojados-destroem-imoveis-e-provocam-alagamentos-em-oito-cidades/",
    "tema": "chuva",
    "regiao": "Sul de Minas",
-   "impacto": "A Climatempo vê a ZCAS mantendo o tempo instável no Sudeste até 5 de dezembro, com Zona da Mata e Sul de Minas sob risco de temporal e solo já saturado."
-  },
-  {
-   "titulo": "Inmet alerta para chuva de até 100 mm em SP, RJ e MG neste domingo",
-   "fonte": "IstoÉ Independente",
-   "data": "29/11/2026",
-   "url": "https://istoe.com.br/inmet-alerta-chuva-forte-sp-rj-mg-29-novembro-2026",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Aviso laranja de 29/11 cobriu Sul, Sudoeste, Triângulo e outras regiões de Minas, com 50 a 100 mm no dia."
-  },
-  {
-   "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em Minas Gerais e outros 10 estados",
-   "fonte": "Diário do Nordeste (Agência Brasil)",
-   "data": "29/11/2026",
-   "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-minas-gerais-e-outros-10-estados-1.3808924",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Juiz de Fora teve cerca de 117 mm em 3 horas em 29/11, com alagamentos, e Matias Barbosa decretou emergência."
-  },
-  {
-   "titulo": "SIMGE e INMET alertam para chuva intensa no Sul de Minas",
-   "fonte": "Revista Empreende",
-   "data": "30/11/2026",
-   "url": "https://revistaempreende.com.br/simge-inmet-alerta-chuva-intensa-sul-de-minas/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "Aviso de perigo potencial vale para 30/11 no Sul e Sudoeste, com 20 a 30 mm por hora ou até 50 mm no dia e rajadas de até 60 km/h."
-  },
-  {
-   "titulo": "Dezembro terá chuva acima da média histórica, principalmente no centro-sul",
-   "fonte": "CNN Brasil",
-   "data": "29/11/2026",
-   "url": "https://www.cnnbrasil.com.br/nacional/brasil/dezembro-tera-chuva-acima-da-media-historica-principalmente-no-centro-sul/",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "O INMET espera em dezembro chuva acima do normal em grande parte de Minas, o que pede atenção à colheita e ao escoamento em estradas rurais."
-  },
-  {
-   "titulo": "Dezembro terá calor acima da média e chuvas intensas em Minas Gerais e outras regiões do Brasil",
-   "fonte": "Plox",
-   "data": "30/11/2026",
-   "url": "https://plox.com.br/noticia/30/11/2026/dezembro-calor-acima-da-media-chuvas-intensas-minas-gerais",
-   "tema": "calor",
-   "regiao": "Minas Gerais",
-   "impacto": "A previsão do INMET combina temperaturas acima do normal com chuvas acima do padrão em áreas do Centro-Sul, incluindo boa parte de Minas."
+   "impacto": "A chuva de 30/11 destruiu pontes rurais e alagou estradas em cidades do Sul de Minas como Ipuiúna, Cristina e Consolação, o que afeta o acesso a propriedades."
   },
   {
    "titulo": "Inmet prevê dezembro de calor extremo e mais chuvas em MG",
@@ -90,6 +72,24 @@
    "tema": "calor",
    "regiao": "Sul de Minas",
    "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
+  },
+  {
+   "titulo": "ZCAS mantém risco de chuva forte no início de dezembro",
+   "fonte": "Real News",
+   "data": "30/11/2026",
+   "url": "https://realnews.com.br/zcas-chuva-forte-inicio-dezembro-2026/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "A Climatempo vê a ZCAS mantendo o tempo instável no Sudeste até 5 de dezembro, com Zona da Mata e Sul de Minas sob risco de temporal e solo já saturado."
+  },
+  {
+   "titulo": "Dezembro terá calor acima da média e chuvas intensas em Minas Gerais e outras regiões do Brasil",
+   "fonte": "Plox",
+   "data": "30/11/2026",
+   "url": "https://plox.com.br/noticia/30/11/2026/dezembro-calor-acima-da-media-chuvas-intensas-minas-gerais",
+   "tema": "calor",
+   "regiao": "Minas Gerais",
+   "impacto": "A previsão do INMET combina temperaturas acima do normal com chuvas acima do padrão em áreas do Centro-Sul, incluindo boa parte de Minas."
   }
  ],
  "links": [
