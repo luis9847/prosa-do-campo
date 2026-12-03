@@ -1,6 +1,15 @@
 {
- "atualizadoEm": "2026-12-03T12:50:00-03:00",
+ "atualizadoEm": "2026-12-03T18:21:00-03:00",
  "noticias": [
+  {
+   "titulo": "Chuva forte no fim de semana aumenta risco de aquaplanagem nas rodovias da região",
+   "fonte": "Poços Já",
+   "data": "03/12/2026",
+   "url": "https://pocosja.com.br/noticia/cidade/2026/12/03/chuva-aquaplanagem-rodovias-sul-minas/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "Concessionárias preveem chuva intensa no Sul de Minas de 03 a 07/12, com pico no domingo (06) e maiores volumes previstos em cidades como Congonhal, Pouso Alegre e Muzambinho."
+  },
   {
    "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
    "fonte": "Terra do Mandu",
@@ -36,15 +45,6 @@
    "tema": "chuva",
    "regiao": "Minas Gerais",
    "impacto": "O aviso amarelo do Inmet vale das 9h17 às 23h59 de 02/12, inclui as regiões Sul e Sudoeste e prevê granizo, até 50 mm no dia e ventos de 40 a 60 km/h."
-  },
-  {
-   "titulo": "Brasil emite alerta laranja de tempestade para o Centro-Sul do país",
-   "fonte": "CNN Brasil",
-   "data": "02/12/2026",
-   "url": "https://www.cnnbrasil.com.br/nacional/sudeste/brasil-emite-alerta-laranja-de-tempestade-para-o-centro-sul-do-pais/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "O aviso laranja vale até as 23h59 de 02/12 e cobre o Sul e Sudoeste de Minas e o Triângulo e Alto Paranaíba."
   },
   {
    "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",

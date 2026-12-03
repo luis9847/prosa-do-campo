@@ -1,17 +1,35 @@
 {
- "atualizadoEm": "2026-12-03T12:50:00-03:00",
+ "atualizadoEm": "2026-12-03T18:21:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.616,
-  "variacaoPct": 0.51,
-  "hora": "9h09",
+  "valor": 5.6864,
+  "variacaoPct": 1.77,
+  "hora": "17h57",
   "data": "03/12/2026",
-  "tipo": "Pregão (estimativa)",
-  "ptax": "R$ 5,5912 (de 02/12)",
-  "fonte": "Istoé Dinheiro (pregão de 03/12) e Piranot (PTAX de 02/12)",
-  "url": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda",
-  "nota": "Valor durante o pregão, não é fechamento: R$ 5,616 às 9h09 de 03/12, alta de 0,51% sobre o fechamento de R$ 5,5872 de 02/12 (a conta bate); o InfoMoney traz o mesmo número. O Portal do Agronegócio registrou R$ 5,620 às 9h48 e informa alta de 0,62%, mas a conta sobre R$ 5,5872 dá cerca de 0,59%. A PTAX de 03/12 ainda não tinha sido confirmada na coleta; a mostrada é a de 02/12.",
+  "tipo": "Fechamento",
+  "ptax": "R$ 5,6065 (de 03/12)",
+  "fonte": "BPMoney e O Sul (fechamento de 03/12) e Piranot (PTAX de 03/12)",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-177-r-56864-recuo-lula-ajuste-gastos/",
+  "nota": "Fechamento de 03/12: R$ 5,6864, alta de 1,77% sobre o fechamento anterior (R$ 5,5873 na BPMoney e outros portais; R$ 5,5872 na Istoé Dinheiro). O Sul traz o mesmo número e a Agrolink, R$ 5,68 (+1,76%). A Antena1 informa R$ 5,6790 (+1,64%), diferença pequena entre fontes. O horário mostrado é o da matéria da BPMoney. A PTAX de venda, apurada no início da tarde, ficou em R$ 5,6065.",
   "linhas": [
+   {
+    "hora": "17h57",
+    "sub": "03/12, fechamento",
+    "valor": "R$ 5,6864",
+    "variacao": "+1,77%",
+    "cls": "up",
+    "fonte": "BPMoney",
+    "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-177-r-56864-recuo-lula-ajuste-gastos/"
+   },
+   {
+    "hora": "13h07",
+    "sub": "PTAX de venda de 03/12",
+    "valor": "R$ 5,6065",
+    "variacao": "+0,27%",
+    "cls": "up",
+    "fonte": "Piranot (Banco Central)",
+    "url": "https://www.piranot.com.br/2026/12/03/noticias/economia/dolar-ptax-fecha-em-r-56065-nesta-quinta-feira-03-12-2026-veja-a/"
+   },
    {
     "hora": "9h48",
     "sub": "03/12, pregão (estimativa)",
@@ -22,15 +40,6 @@
     "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-hoje-sobe-a-r-5-62-com-juros-dos-eua-e-equipe-de-trabuco-no-radar"
    },
    {
-    "hora": "9h09",
-    "sub": "03/12, pregão (estimativa)",
-    "valor": "R$ 5,616",
-    "variacao": "+0,51%",
-    "cls": "up",
-    "fonte": "Istoé Dinheiro",
-    "url": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda"
-   },
-   {
     "hora": "18h03",
     "sub": "02/12, fechamento",
     "valor": "R$ 5,5872",
@@ -38,15 +47,6 @@
     "cls": "up",
     "fonte": "Istoé Dinheiro",
     "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-alta-pib-leiloes-bc"
-   },
-   {
-    "hora": "13h03",
-    "sub": "PTAX de venda de 02/12, média do dia",
-    "valor": "R$ 5,5912",
-    "variacao": "+0,41%",
-    "cls": "up",
-    "fonte": "Piranot (Banco Central)",
-    "url": "https://www.piranot.com.br/2026/12/02/noticias/economia/dolar-ptax-fecha-em-r-55912-nesta-quarta-feira-02-12-2026-veja-a/"
    }
   ]
  },
@@ -210,7 +210,7 @@
        }
       ]
      ],
-     "nota": "Preços em R$ por arroba. A coluna Data vale para o boi (24/11). A vaca gorda à vista é de 01/12 (tabela da Scot): Sul de Minas e Belo Horizonte sem mudança, Triângulo de 366,00 para 368,00 e Norte de 356,00 para 361,00. Não consegui abrir a tabela atual do boi gordo por praça. Como média do estado, e sem separar o Sul de Minas, o Canal Rural (Safras & Mercado) cita R$ 393,53 em 02/12, contra R$ 391,47 em 01/12.",
+     "nota": "Preços em R$ por arroba. A coluna Data vale para o boi (24/11). A vaca gorda à vista é de 01/12 (tabela da Scot, conferida hoje). Não consegui abrir a tabela atual do boi gordo à vista por praça. Há um dado mais novo, de outra metodologia: o Indicador do Boi Gordo da Scot (média móvel de 5 dias úteis) em 02/12 marcou Sul de Minas R$ 382,33 (de R$ 386,67), Triângulo R$ 391,09, Belo Horizonte R$ 395,63 e Norte R$ 392,18. Como média do estado em 02/12, o Canal Rural traz R$ 393,53 em matéria com dados da Safras & Mercado e R$ 390,00 na página de cotações (fonte CMA).",
      "fontes": [
       {
        "t": "Scot Consultoria, via Notícias Agrícolas",
@@ -221,8 +221,16 @@
        "u": "https://www.scotconsultoria.com.br/cotacoes/vaca-gorda/"
       },
       {
+       "t": "Scot Consultoria, Indicador do Boi Gordo (02/12)",
+       "u": "https://www.scotconsultoria.com.br/cotacoes/indicadores/"
+      },
+      {
        "t": "Canal Rural, média de Minas (02/12)",
        "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-dia-de-reacao-apos-quedas-timidas-no-inicio-da-semana/"
+      },
+      {
+       "t": "Canal Rural, página de cotações do boi (02/12)",
+       "u": "https://www.canalrural.com.br/cotacoes/boi/"
       }
      ]
     },
@@ -650,19 +658,23 @@
        }
       ]
      ],
-     "nota": "Fechamento de 01/12 (Café em Foco), variação sobre o fechamento anterior de 30/11. A edição de 02/12 não abriu, então não há fechamento de 02/12 confirmado por cooperativa. No pregão de 03/12 (estimativa, Cotação do Café, 11h) aparecem Araguari R$ 1.720, Patrocínio R$ 1.690, Guaxupé R$ 1.687, Machado R$ 1.660 e Poços de Caldas R$ 1.650; a mesma fonte mostra números de Guaxupé que não batem com as variações informadas, por isso não entram na tabela. O Tempo/BBM de 03/12 traz R$ 1.695,00 em Araguari e Patrocínio (+0,42% na média das praças), outra metodologia.",
+     "nota": "Fechamento de 01/12 (Café em Foco), variação sobre o fechamento anterior de 30/11. A edição de 02/12 não abriu e não achei a de 03/12, então não há fechamento mais novo confirmado por cooperativa. A Agrolink lista em 03/12, sem dizer se é fechamento: Araguari R$ 1.720 (+1,2%), Guaxupé R$ 1.687 (+0,9%), Campos Gerais R$ 1.665 (+1,5%) e Varginha R$ 1.660 (−2,9%, variação que não bate com os R$ 1.670 desta tabela). O Tempo/BBM de 03/12 traz R$ 1.695,00 em Araguari e Patrocínio (+0,42% na média das praças), outra metodologia. Em Nova York, o contrato de arábica de março/27 fechou 03/12 em alta de 1,95% (Safras).",
      "fontes": [
       {
        "t": "Café em Foco, Muzambinho.com (01/12)",
        "u": "https://muzambinho.com.br/2026/12/01/cafe-em-foco-01-12-26-cotacoes-e-informacoes-da-cafeicultura/"
       },
       {
-       "t": "Cotação do Café, pregão de 03/12",
-       "u": "https://cotacaodocafe.com/cotacao/cafe-arabica-minas-gerais/"
+       "t": "Agrolink, cotações de café (03/12)",
+       "u": "https://www.agrolink.com.br/cotacoes/graos/cafe"
       },
       {
        "t": "O Tempo/BBM (03/12)",
        "u": "https://www.otempo.com.br/agro/2026/12/3/cotacoes-do-agro-em-minas-03-12-2026"
+      },
+      {
+       "t": "SAFRAS & Mercado, bolsa de Nova York (03/12)",
+       "u": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta"
       }
      ]
     },

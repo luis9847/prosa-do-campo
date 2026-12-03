@@ -1,6 +1,30 @@
 {
- "atualizadoEm": "2026-12-03T12:50:00-03:00",
+ "atualizadoEm": "2026-12-03T18:21:00-03:00",
  "itens": [
+  {
+   "titulo": "Dólar sobe 1,77% e fecha a R$ 5,6864 após freio de Lula em ajuste de gastos",
+   "fonte": "BPMoney",
+   "data": "03/12/2026",
+   "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-177-r-56864-recuo-lula-ajuste-gastos/",
+   "tema": "mercado",
+   "impacto": "O dólar fechou quinta (03/12) em R$ 5,6864 em meio a dúvidas sobre o ajuste fiscal, o que tende a ajudar o preço em reais de soja e café e pode encarecer insumos importados."
+  },
+  {
+   "titulo": "Café dá continuidade à recuperação das cotações em NY, apesar dos sinais de ampla oferta",
+   "fonte": "SAFRAS & Mercado",
+   "data": "03/12/2026",
+   "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
+   "tema": "cafe",
+   "impacto": "O arábica de março/27 subiu 1,95% em Nova York na quinta, mas o aumento dos estoques certificados e a expectativa de safra grande no Brasil em 2027 limitam a alta."
+  },
+  {
+   "titulo": "Alta do dólar deflagra realização de lucros no mercado de soja em Chicago",
+   "fonte": "SAFRAS & Mercado",
+   "data": "03/12/2026",
+   "url": "https://safras.com.br/alta-do-dolar-deflagra-realizacao-de-lucros-no-mercado-de-soja-em-chicago",
+   "tema": "graos",
+   "impacto": "A soja para janeiro caiu 0,88% em Chicago na quinta, com realização de lucros e o dólar mais forte reduzindo a competitividade americana."
+  },
   {
    "titulo": "Feijão sobe 3,62% em Paracatu e lidera alta do agro em Minas",
    "fonte": "O Tempo",
@@ -8,14 +32,6 @@
    "url": "https://www.otempo.com.br/agro/2026/12/3/cotacoes-do-agro-em-minas-03-12-2026",
    "tema": "graos",
    "impacto": "Resumo diário de Minas: feijão a R$ 342,66 em Paracatu e Unaí, soja a R$ 154 em Uberlândia e Uberaba e milho estável a R$ 62,50."
-  },
-  {
-   "titulo": "Dólar hoje sobe acima de R$ 5,60 com exterior e transição na Fazenda",
-   "fonte": "Istoé Dinheiro",
-   "data": "03/12/2026",
-   "url": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda",
-   "tema": "mercado",
-   "impacto": "Na manhã de quinta (03/12), ainda com o pregão aberto, o dólar subia 0,51%, a R$ 5,616."
   },
   {
    "titulo": "Preço do boi gordo renova recorde real",
@@ -32,14 +48,6 @@
    "url": "https://farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/",
    "tema": "boi",
    "impacto": "O contrato de dezembro na B3 fechou 02/12 em R$ 404, com prêmio menor sobre o boi físico, o que indica menos expectativa de alta no curto prazo."
-  },
-  {
-   "titulo": "Fraqueza em Chicago deve manter mercado de soja esvaziado no Brasil",
-   "fonte": "SAFRAS & Mercado",
-   "data": "03/12/2026",
-   "url": "https://safras.com.br/fraqueza-em-chicago-deve-manter-mercado-de-soja-esvaziado-no-brasil",
-   "tema": "graos",
-   "impacto": "A expectativa para quinta era de poucos negócios com soja, com Chicago em queda e o dólar acima de R$ 5,60 dando algum apoio."
   },
   {
    "titulo": "Soja sobe R$ 1 por saca nos portos brasileiros com alta em Chicago",
@@ -146,20 +154,12 @@
    "impacto": "A média das praças mineiras de café caiu 2,92% no dia, com Guaxupé a R$ 1.707 a saca, enquanto o feijão subiu e a soja ficou parada."
   },
   {
-   "titulo": "Boi gordo fecha novembro com alta de 2,1%, aponta Cepea",
+   "titulo": "Preço do leite ao produtor cai 5,3% em outubro, aponta Cepea",
    "fonte": "Canal Rural",
    "data": "01/12/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-fecha-novembro-com-alta-de-21-aponta-cepea/",
-   "tema": "boi",
-   "impacto": "A arroba fechou novembro em R$ 398,10 pelo Cepea, sustentada pela oferta curta de animais e por negócios em ritmo moderado."
-  },
-  {
-   "titulo": "Futuro do boi começa dezembro mais tímido e em queda",
-   "fonte": "CNN Brasil",
-   "data": "01/12/2026",
-   "url": "https://www.cnnbrasil.com.br/agro/futuro-do-boi-comeca-dezembro-mais-timido-e-em-queda/",
-   "tema": "boi",
-   "impacto": "O contrato de dezembro na B3 abriu o mês em R$ 406,80, abaixo dos R$ 410 do início de novembro, sinal de mercado mais cauteloso."
+   "url": "https://www.canalrural.com.br/pecuaria/preco-do-leite-ao-produtor-cai-53-em-outubro-aponta-cepea/",
+   "tema": "leite",
+   "impacto": "A média Brasil do Cepea ficou em R$ 2,6227 por litro em outubro, queda de 5,28% sobre setembro; a matéria não traz o valor de Minas."
   }
  ]
 }
