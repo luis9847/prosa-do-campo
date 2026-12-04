@@ -1,6 +1,46 @@
 {
- "atualizadoEm": "2026-12-04T12:53:00-03:00",
+ "atualizadoEm": "2026-12-04T18:11:00-03:00",
  "itens": [
+  {
+   "titulo": "Dólar sobe a R$ 5,70 nesta sexta com pacote fiscal no radar",
+   "fonte": "BPMoney",
+   "data": "04/12/2026",
+   "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/",
+   "tema": "mercado",
+   "impacto": "O dólar terminou a sexta em R$ 5,7084 e acumulou alta de 3,5% na semana, o que tende a favorecer o preço em reais de soja e café e pode encarecer insumos importados."
+  },
+  {
+   "titulo": "Preço futuro do boi gordo para dezembro abaixo de R$400 por arroba",
+   "fonte": "Farmnews",
+   "data": "04/12/2026",
+   "url": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-abaixo-de-r400-por-arroba",
+   "tema": "boi",
+   "impacto": "Na tarde de sexta, ainda com o pregão aberto, o contrato de dezembro na B3 voltou a ficar abaixo de R$ 400, depois de ter chegado a R$ 414 em 23/11."
+  },
+  {
+   "titulo": "Preços do boi seguem firmes no Brasil, mas impasse entre pecuaristas e indústrias se intensifica",
+   "fonte": "SAFRAS & Mercado",
+   "data": "04/12/2026",
+   "url": "https://safras.com.br/precos-do-boi-seguem-firmes-no-brasil-mas-impasse-entre-pecuaristas-e-industrias-se-intensifica",
+   "tema": "boi",
+   "impacto": "Em Uberaba, a arroba a prazo foi citada a R$ 393 em 03/12, acima dos R$ 390 da semana anterior."
+  },
+  {
+   "titulo": "Expansão do plantio projeta safra recorde de 19,6 milhões de toneladas",
+   "fonte": "NX1",
+   "data": "04/12/2026",
+   "url": "https://nx1.com.br/2026/12/04/expansao-do-plantio-projeta-safra-recorde-de-196-milhoes-de-toneladas/",
+   "tema": "graos",
+   "impacto": "A projeção da Conab para Minas em 2026/27 é de 19,6 milhões de toneladas de grãos, alta de 2,8%, com crescimento de soja e milho."
+  },
+  {
+   "titulo": "Cooperativas fortalecem cafeicultura mineira e buscam novos mercados no exterior",
+   "fonte": "O Tempo",
+   "data": "04/12/2026",
+   "url": "https://www.otempo.com.br/agro/2026/12/4/cooperativas-fortalecem-cafeicultura-mineira-e-buscam-novos-mercados-no-exterior",
+   "tema": "cafe",
+   "impacto": "Cooxupé, Minasul e Cocatrel estão entre as 81 cooperativas mineiras homenageadas em uma premiação nacional do Sistema OCB."
+  },
   {
    "titulo": "Café sobe 2,25% em Minas e lidera alta do agro nesta sexta",
    "fonte": "O Tempo",
@@ -8,14 +48,6 @@
    "url": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026",
    "tema": "cafe",
    "impacto": "No resumo de 04/12, o café em Guaxupé aparece a R$ 1.732, a soja a R$ 155 e o milho a R$ 62,25 por saca."
-  },
-  {
-   "titulo": "Dólar hoje vira para queda após EUA perderem 6 mil vagas em novembro",
-   "fonte": "BPMoney",
-   "data": "04/12/2026",
-   "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/",
-   "tema": "mercado",
-   "impacto": "Na manhã de sexta o dólar passou a rondar a estabilidade, a R$ 5,685 às 10h33, valor ainda de pregão que influencia o preço em reais de soja e café."
   },
   {
    "titulo": "Volatilidade nos preços trava comercialização de soja no Brasil",
@@ -112,14 +144,6 @@
    "url": "https://folhaagricola.com.br/2026/12/03/preco-do-boi-gordo-renova-recorde-real/",
    "tema": "boi",
    "impacto": "Segundo o Cepea, a pouca oferta de animais prontos e as boas exportações levaram a média de novembro em São Paulo a um recorde real."
-  },
-  {
-   "titulo": "Futuro do boi gordo: expectativa de alta para dezembro diminui",
-   "fonte": "Farmnews",
-   "data": "03/12/2026",
-   "url": "https://farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/",
-   "tema": "boi",
-   "impacto": "O contrato de dezembro na B3 fechou 02/12 em R$ 404, com prêmio menor sobre o boi físico, o que indica menos expectativa de alta no curto prazo."
   },
   {
    "titulo": "Queda do suíno se confirma em novembro e passa de 10% em algumas regiões, diz Cepea",

@@ -1,52 +1,34 @@
 {
- "atualizadoEm": "2026-12-04T12:53:00-03:00",
+ "atualizadoEm": "2026-12-04T18:11:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
-  "valor": 5.685,
-  "variacaoPct": -0.01,
-  "hora": "10h33",
+  "valor": 5.7084,
+  "variacaoPct": 0.39,
+  "hora": "17h22",
   "data": "04/12/2026",
-  "tipo": "Pregão (estimativa)",
-  "ptax": "R$ 5,6065 (de 03/12)",
-  "fonte": "BPMoney (pregão de 04/12), Agência Brasil (fechamento de 03/12) e Revista Fórum (PTAX)",
-  "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/",
-  "nota": "Valor de 04/12 durante o pregão, ainda não é o fechamento: R$ 5,685 às 10h33 (BPMoney), depois de R$ 5,7013 às 9h13 e R$ 5,695 às 9h47. As fontes divergem sobre o fechamento de 03/12: a Agência Brasil informa R$ 5,6864 (+1,77%); a BPMoney de hoje e o Brasil 247 usam R$ 5,6790 (+1,64%). A variação de hoje segue a BPMoney, calculada sobre R$ 5,679. A PTAX mostrada é a de 03/12; a de abertura de 04/12 foi de R$ 5,7007 (Revista Fórum).",
+  "tipo": "Fechamento",
+  "ptax": "R$ 5,6934 (de 04/12)",
+  "fonte": "BPMoney e O Antagonista (fechamento de 04/12) e Piranot (PTAX)",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/",
+  "nota": "Fechamento de 04/12: R$ 5,7084 (+0,39%) na BPMoney (publicado às 17h22) e no O Antagonista, alta de 3,5% na semana. A variação bate com o fechamento de 03/12 informado pela Agência Brasil (R$ 5,6864). Há divergência: o Misto Brasil traz R$ 5,708 (+0,40%) e o Vanguarda do Norte, R$ 5,703 (+0,78%). PTAX de venda de 04/12: R$ 5,6934 (Piranot, com dado do Banco Central).",
   "linhas": [
    {
-    "hora": "10h33",
-    "sub": "04/12, pregão (estimativa)",
-    "valor": "R$ 5,685",
-    "variacao": "−0,01%",
-    "cls": "down",
-    "fonte": "BPMoney",
-    "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/"
-   },
-   {
-    "hora": "10h11",
-    "sub": "PTAX de abertura de 04/12 (venda)",
-    "valor": "R$ 5,7007",
-    "variacao": "+1,68%",
-    "cls": "up",
-    "fonte": "Revista Fórum (Banco Central)",
-    "url": "https://revistaforum.com.br/economia/dolar-hoje-abertura-04-12-2026"
-   },
-   {
-    "hora": "9h47",
-    "sub": "04/12, pregão (estimativa)",
-    "valor": "R$ 5,695",
-    "variacao": "+0,25%",
-    "cls": "up",
-    "fonte": "NX1",
-    "url": "https://nx1.com.br/2026/12/04/dolar-hoje-sobe-a-r-5695-com-emprego-nos-eua-e-pacote-fiscal-no-radar/"
-   },
-   {
-    "hora": "9h13",
-    "sub": "04/12, pregão (estimativa)",
-    "valor": "R$ 5,7013",
+    "hora": "17h22",
+    "sub": "04/12, fechamento",
+    "valor": "R$ 5,7084",
     "variacao": "+0,39%",
     "cls": "up",
-    "fonte": "Istoé Dinheiro",
-    "url": "https://istoedinheiro.com.br/dolar-hoje-04-dezembro-2026-payroll"
+    "fonte": "BPMoney",
+    "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/"
+   },
+   {
+    "hora": "13h09",
+    "sub": "PTAX de 04/12 (venda)",
+    "valor": "R$ 5,6934",
+    "variacao": "+1,55%",
+    "cls": "up",
+    "fonte": "Piranot (Banco Central)",
+    "url": "https://www.piranot.com.br/2026/12/04/noticias/economia/dolar-ptax-fecha-em-r-56934-nesta-sexta-feira-04-12-2026-veja-a/"
    },
    {
     "hora": "03/12",
@@ -83,17 +65,17 @@
   },
   {
    "k": "Café Guaxupé",
-   "v": "1.687,00",
+   "v": "1.732,00",
    "u": "R$/sc",
-   "d": "02/12, fech.",
+   "d": "03/12, fech.",
    "dir": 1
   },
   {
    "k": "Café Varginha",
-   "v": "1.670,00",
+   "v": "1.700,00",
    "u": "R$/sc",
-   "d": "02/12, fech.",
-   "dir": 0
+   "d": "03/12, fech.",
+   "dir": 1
   },
   {
    "k": "Café Poços",
@@ -111,9 +93,9 @@
   },
   {
    "k": "Café Araguari",
-   "v": "1.720,00",
+   "v": "1.750,00",
    "u": "R$/sc",
-   "d": "02/12, fech.",
+   "d": "03/12, fech.",
    "dir": 1
   },
   {
@@ -219,7 +201,7 @@
        }
       ]
      ],
-     "nota": "Preços em R$ por arroba. A coluna Data vale para o boi (24/11). A vaca gorda à vista é da tabela da Scot de 02/12, com os mesmos valores de 01/12. Não consegui abrir a tabela atual do boi gordo à vista por praça. Há dados mais novos, de outras metodologias: o Indicador do Boi Gordo da Scot (média móvel de 5 dias úteis) em 02/12 marcou Sul de Minas R$ 382,33 (de R$ 386,67), Triângulo R$ 391,09, Belo Horizonte R$ 395,63 e Norte R$ 392,18. Como média do estado, o Canal Rural traz R$ 393,65 em 03/12 (de R$ 393,53) e o O Tempo, com dado da Faemg, R$ 389,00 em 04/12, sem informar a praça.",
+     "nota": "Preços em R$ por arroba. A coluna Data vale para o boi (24/11). A vaca gorda à vista é da tabela da Scot de 02/12, com os mesmos valores de 01/12. Não consegui abrir a tabela atual do boi gordo à vista por praça. Há dados mais novos, de outras metodologias: o Indicador do Boi Gordo da Scot (média móvel de 5 dias úteis) em 02/12 marcou Sul de Minas R$ 382,33 (de R$ 386,67), Triângulo R$ 391,09, Belo Horizonte R$ 395,63 e Norte R$ 392,18. Como média do estado, o Canal Rural traz R$ 393,65 em 03/12 (de R$ 393,53) e o O Tempo, com dado da Faemg, R$ 389,00 em 04/12, sem informar a praça. A SAFRAS & Mercado cita Uberaba a R$ 393,00 a prazo em 03/12 (de R$ 390,00 na semana anterior), outro levantamento.",
      "fontes": [
       {
        "t": "Scot Consultoria, via Notícias Agrícolas",
@@ -240,6 +222,10 @@
       {
        "t": "O Tempo, dado da Faemg (04/12)",
        "u": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026"
+      },
+      {
+       "t": "SAFRAS & Mercado, Uberaba (03/12)",
+       "u": "https://safras.com.br/precos-do-boi-seguem-firmes-no-brasil-mas-impasse-entre-pecuaristas-e-industrias-se-intensifica"
       }
      ]
     },
@@ -330,9 +316,13 @@
       {
        "t": "Farmnews (B3, 02/12)",
        "u": "https://farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/"
+      },
+      {
+       "t": "Farmnews (B3, pregão de 04/12)",
+       "u": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-abaixo-de-r400-por-arroba"
       }
      ],
-     "nota": "Indicador Cepea/Esalq: R$ 397,80 em 02/12 para R$ 397,70 em 03/12 (−0,03%). Contrato de dezembro da B3: R$ 404,00 no fechamento de 02/12, segundo a Farmnews (variação calculada sobre os R$ 405,40 de 01/12). Não confirmei o fechamento de 03/12 do contrato."
+     "nota": "Indicador Cepea/Esalq: R$ 397,80 em 02/12 para R$ 397,70 em 03/12 (−0,03%). Contrato de dezembro da B3: R$ 404,00 no fechamento de 02/12, segundo a Farmnews (variação calculada sobre os R$ 405,40 de 01/12). Não confirmei os fechamentos de 03/12 e 04/12 do contrato; na tarde de 04/12, ainda no pregão, ele voltou a ficar abaixo de R$ 400 (Farmnews)."
     }
    ]
   },
@@ -579,7 +569,7 @@
    "duasColunas": true,
    "blocos": [
     {
-     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 02/12",
+     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamentos de 03/12 e 02/12",
      "colunas": [
       "Praça",
       "Preço",
@@ -589,21 +579,21 @@
       [
        {
         "t": "Guaxupé",
-        "s": "Cooxupé · Sul de Minas"
+        "s": "Cooxupé · Sul de Minas · 03/12"
        },
        {
-        "t": "1.687,00",
+        "t": "1.732,00",
         "cls": "val"
        },
        {
-        "t": "+0,90%",
+        "t": "+2,67%",
         "cls": "up"
        }
       ],
       [
        {
         "t": "Poços de Caldas",
-        "s": "CaféPoços · Sul de Minas"
+        "s": "CaféPoços · Sul de Minas · 02/12"
        },
        {
         "t": "1.650,00",
@@ -617,18 +607,21 @@
       [
        {
         "t": "Varginha",
-        "s": "Minasul · Sul de Minas"
+        "s": "Minasul · Sul de Minas · 03/12"
        },
        {
-        "t": "1.670,00",
+        "t": "1.700,00",
         "cls": "val"
        },
-       "estável"
+       {
+        "t": "+1,80%",
+        "cls": "up"
+       }
       ],
       [
        {
         "t": "Machado",
-        "s": "Coopama · Sul de Minas"
+        "s": "Coopama · Sul de Minas · 02/12"
        },
        {
         "t": "1.660,00",
@@ -642,7 +635,7 @@
       [
        {
         "t": "Campos Gerais",
-        "s": "Coopercam · Sul de Minas"
+        "s": "Coopercam · Sul de Minas · 02/12"
        },
        {
         "t": "1.655,00",
@@ -656,21 +649,21 @@
       [
        {
         "t": "Araguari",
-        "s": "Coocacer · Cerrado Mineiro"
+        "s": "Coocacer · Cerrado Mineiro · 03/12"
        },
        {
-        "t": "1.720,00",
+        "t": "1.750,00",
         "cls": "val"
        },
        {
-        "t": "+1,18%",
+        "t": "+1,74%",
         "cls": "up"
        }
       ],
       [
        {
         "t": "Patrocínio",
-        "s": "Expocaccer · Cerrado Mineiro"
+        "s": "Expocaccer · Cerrado Mineiro · 02/12"
        },
        {
         "t": "1.690,00",
@@ -682,8 +675,12 @@
        }
       ]
      ],
-     "nota": "Fechamento de 02/12 (Café em Foco), variação sobre o fechamento anterior de 01/12. A edição de 03/12 não abriu, então não há fechamento mais novo confirmado por cooperativa. O O Tempo/BBM de 04/12 traz R$ 1.732,00 em Guaxupé (+2,25% na média das praças), outra fonte e outra metodologia. Em Nova York, o arábica de março/27 subiu 1,95% em 03/12 e recuava cerca de 0,57% na manhã de 04/12, ainda durante o pregão (NX1).",
+     "nota": "A data de cada fechamento aparece abaixo da praça. 03/12: Encontra Araguari, com variações que batem com os preços de 02/12; o O Tempo/BBM de 04/12 traz o mesmo valor em Guaxupé (R$ 1.732,00), com +2,25% na média das praças. 02/12: Café em Foco, variação sobre 01/12; para esse dia, o Três Pontas Studio Live traz valores diferentes (por exemplo, Guaxupé R$ 1.672,00 e Poços de Caldas R$ 1.660,00). A edição de 03/12 do Café em Foco não abriu, e não há fechamento de 04/12 confirmado por cooperativa. Em Nova York, o arábica de março/27 subiu 1,95% em 03/12; o fechamento de 04/12 não foi confirmado.",
      "fontes": [
+      {
+       "t": "Encontra Araguari (fechamento de 03/12)",
+       "u": "https://www.encontraaraguari.com.br/cafe-arabica-sobe-em-ny-e-dolar-impulsiona-precos-no-brasil/"
+      },
       {
        "t": "Café em Foco, Muzambinho.com (02/12)",
        "u": "https://muzambinho.com.br/2026/12/02/cafe-em-foco-02-12-26-cotacoes-e-informacoes-da-cafeicultura/"
@@ -693,13 +690,13 @@
        "u": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026"
       },
       {
-       "t": "NX1, bolsa de Nova York (04/12)",
-       "u": "https://nx1.com.br/2026/12/04/cafe-cai-em-nova-york-e-londres-com-alta-dos-estoques-na-ice-e-avanco-das-exportacoes-do-vietna/"
+       "t": "Três Pontas Studio Live (preços de 02/12)",
+       "u": "https://www.trespontasstudiolive.com.br/cotacao-do-cafe-segue-no-radar-dos-produtores-nesta-quinta-feira-3-de-dezembro/"
       }
      ]
     },
     {
-     "titulo": "Cereja descascado · fechamento de 02/12",
+     "titulo": "Cereja descascado · fechamentos de 03/12 e 02/12",
      "colunas": [
       "Praça",
       "Preço",
@@ -709,35 +706,35 @@
       [
        {
         "t": "Poços de Caldas",
-        "s": "CaféPoços"
+        "s": "CaféPoços · 03/12"
        },
        {
-        "t": "1.780,00",
+        "t": "1.810,00",
         "cls": "val"
        },
        {
-        "t": "−0,56%",
-        "cls": "down"
+        "t": "+1,69%",
+        "cls": "up"
        }
       ],
       [
        {
         "t": "Guaxupé",
-        "s": "Cooxupé"
+        "s": "Cooxupé · 03/12"
        },
        {
-        "t": "1.750,00",
+        "t": "1.795,00",
         "cls": "val"
        },
        {
-        "t": "+0,86%",
+        "t": "+2,57%",
         "cls": "up"
        }
       ],
       [
        {
         "t": "Varginha",
-        "s": "Minasul"
+        "s": "Minasul · 02/12"
        },
        {
         "t": "1.750,00",
@@ -748,7 +745,7 @@
       [
        {
         "t": "Patrocínio",
-        "s": "Expocaccer"
+        "s": "Expocaccer · 02/12"
        },
        {
         "t": "1.725,00",
@@ -761,6 +758,10 @@
       ]
      ],
      "fontes": [
+      {
+       "t": "Encontra Araguari (fechamento de 03/12)",
+       "u": "https://www.encontraaraguari.com.br/cafe-arabica-sobe-em-ny-e-dolar-impulsiona-precos-no-brasil/"
+      },
       {
        "t": "Café em Foco, Muzambinho.com (02/12)",
        "u": "https://muzambinho.com.br/2026/12/02/cafe-em-foco-02-12-26-cotacoes-e-informacoes-da-cafeicultura/"
@@ -821,7 +822,7 @@
   {
    "icone": "folha",
    "titulo": "Hortifrúti na Ceasa Minas",
-   "sub": "média semanal, 2 a 6 de novembro",
+   "sub": "média semanal, 16 a 20 de novembro",
    "wide": true,
    "blocos": [
     {
@@ -833,101 +834,101 @@
      ],
      "linhas": [
       [
-       "Tomate italiano extra AA",
+       "Tomate longa vida extra AA",
        {
-        "t": "13,50",
+        "t": "14,17",
         "cls": "val"
        },
-       "11,67",
+       "12,00",
        {
-        "t": "+15,71%",
+        "t": "+18,06%",
         "cls": "up"
        }
       ],
       [
        "Batata lisa Ágata especial",
        {
-        "t": "3,47",
+        "t": "4,00",
         "cls": "val"
        },
-       "3,47",
-       "estável"
+       "5,20",
+       {
+        "t": "−23,08%",
+        "cls": "down"
+       }
       ],
       [
        "Cebola amarela mineira",
        {
-        "t": "6,33",
+        "t": "7,83",
         "cls": "val"
        },
-       "5,83",
+       "8,00",
        {
-        "t": "+8,57%",
-        "cls": "up"
+        "t": "−2,08%",
+        "cls": "down"
        }
       ],
       [
        "Cenoura extra A",
        {
-        "t": "2,08",
+        "t": "2,17",
         "cls": "val"
        },
        "2,17",
-       {
-        "t": "−3,85%",
-        "cls": "down"
-       }
+       "estável"
       ],
       [
        "Alho brasileiro nº 5/6",
        {
-        "t": "17,33",
+        "t": "18,00",
         "cls": "val"
        },
-       "17,00",
-       {
-        "t": "+1,96%",
-        "cls": "up"
-       }
+       "18,00",
+       "estável"
       ],
       [
        "Chuchu extra",
        {
-        "t": "0,86",
+        "t": "1,98",
         "cls": "val"
        },
-       "1,92",
+       "1,97",
        {
-        "t": "−55,46%",
-        "cls": "down"
+        "t": "+0,34%",
+        "cls": "up"
        }
       ],
       [
        "Pimentão verde extra",
        {
-        "t": "2,22",
+        "t": "2,03",
         "cls": "val"
        },
-       "2,22",
-       "estável"
+       "3,70",
+       {
+        "t": "−45,05%",
+        "cls": "down"
+       }
       ],
       [
        "Quiabo extra",
        {
-        "t": "5,27",
+        "t": "5,41",
         "cls": "val"
        },
-       "6,25",
+       "7,22",
        {
-        "t": "−15,58%",
+        "t": "−25,02%",
         "cls": "down"
        }
       ]
      ],
-     "nota": "Boletim semanal de preços de hortaliças da Seapa-MG, com dados da Ceasa Minas. É o boletim mais recente que consegui abrir, então os valores de hoje podem ser diferentes.",
+     "nota": "Boletim semanal de preços de hortaliças da Seapa-MG, com dados da Ceasa Minas; a semana anterior é a de 9 a 13/11. O tomate deste boletim é o longa vida (o quadro anterior mostrava o italiano). É o boletim mais recente que consegui abrir, então os valores de hoje podem ser diferentes.",
      "fontes": [
       {
        "t": "Abrir o boletim",
-       "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-26-10-26-1.pdf"
+       "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-09-11-26-2.pdf"
       }
      ]
     }

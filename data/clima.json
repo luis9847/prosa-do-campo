@@ -1,6 +1,24 @@
 {
- "atualizadoEm": "2026-12-04T12:53:00-03:00",
+ "atualizadoEm": "2026-12-04T18:11:00-03:00",
  "noticias": [
+  {
+   "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
+   "fonte": "Terra do Mandu",
+   "data": "04/12/2026",
+   "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
+  },
+  {
+   "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
+   "fonte": "Climatempo",
+   "data": "04/12/2026",
+   "url": "https://www.climatempo.com.br/noticia/sudeste/sao-paulo-e-minas-gerais-em-alerta-de-perigo-para-os-proximos-dias",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "A previsão aponta o domingo (06) como o dia mais crítico, com possibilidade de mais de 100 mm no sul de Minas e risco de alagamentos e deslizamentos."
+  },
   {
    "titulo": "Alerta amarelo: tempestade e granizo podem atingir 657 cidades de MG; Muzambinho está na lista",
    "fonte": "Muzambinho.com",
@@ -29,15 +47,6 @@
    "impacto": "O alerta amarelo de 04/12 abrange 14 regiões mineiras, com risco de chuva forte, rajadas de vento e granizo."
   },
   {
-   "titulo": "Oeste de Minas e norte de SP têm risco alto de chuva excessiva na sexta (4/12)",
-   "fonte": "Agrolink",
-   "data": "03/12/2026",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/oeste-de-minas-e-norte-de-sp-tem-risco-alto-de-chuva-excessiva-na-sexta--4-12-_521889.html",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "A previsão indica risco alto de chuva em excesso no oeste mineiro, enquanto o norte do estado fica seco e quente."
-  },
-  {
    "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
    "fonte": "Terra do Mandu",
    "data": "03/12/2026",
@@ -45,24 +54,6 @@
    "tema": "chuva",
    "regiao": "Sul de Minas",
    "impacto": "Alerta laranja do Inmet no Sul de Minas prevê até 100 mm no dia, ventos de até 100 km/h e granizo isolado, com o Rio Sapucaí já acima da cota de atenção em Pouso Alegre."
-  },
-  {
-   "titulo": "Chuva intensa com raios e granizo coloca mais de 700 cidades de Minas em alerta nesta quinta",
-   "fonte": "Correio de Minas",
-   "data": "03/12/2026",
-   "url": "https://correiodeminas.com.br/2026/12/03/chuva-intensa-com-raios-e-granizo-coloca-mais-de-700-cidades-de-minas-em-alerta-nesta-quinta/",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "Avisos amarelo e laranja do Inmet valem até as 23h59 de 03/12, com possibilidade de até 100 mm no dia, ventos de até 100 km/h e granizo."
-  },
-  {
-   "titulo": "Frente fria aumenta risco de tempestades em Minas e outros três estados",
-   "fonte": "O Tempo",
-   "data": "03/12/2026",
-   "url": "https://www.otempo.com.br/brasil/2026/12/3/frente-fria-aumenta-risco-de-tempestades-em-minas-e-outros-tres-estados",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "O sudeste mineiro está sob alerta laranja de tempestade, enquanto o Triângulo e a região central têm aviso amarelo."
   },
   {
    "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
