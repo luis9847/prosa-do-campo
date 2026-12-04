@@ -1,6 +1,86 @@
 {
- "atualizadoEm": "2026-12-03T18:21:00-03:00",
+ "atualizadoEm": "2026-12-04T12:53:00-03:00",
  "itens": [
+  {
+   "titulo": "Café sobe 2,25% em Minas e lidera alta do agro nesta sexta",
+   "fonte": "O Tempo",
+   "data": "04/12/2026",
+   "url": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026",
+   "tema": "cafe",
+   "impacto": "No resumo de 04/12, o café em Guaxupé aparece a R$ 1.732, a soja a R$ 155 e o milho a R$ 62,25 por saca."
+  },
+  {
+   "titulo": "Dólar hoje vira para queda após EUA perderem 6 mil vagas em novembro",
+   "fonte": "BPMoney",
+   "data": "04/12/2026",
+   "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/",
+   "tema": "mercado",
+   "impacto": "Na manhã de sexta o dólar passou a rondar a estabilidade, a R$ 5,685 às 10h33, valor ainda de pregão que influencia o preço em reais de soja e café."
+  },
+  {
+   "titulo": "Volatilidade nos preços trava comercialização de soja no Brasil",
+   "fonte": "SAFRAS & Mercado",
+   "data": "04/12/2026",
+   "url": "https://safras.com.br/volatilidade-nos-precos-trava-comercializacao-de-soja-no-brasil",
+   "tema": "graos",
+   "impacto": "Com Chicago e câmbio em direções opostas, a semana teve poucos negócios de soja e produtores à espera de preços melhores."
+  },
+  {
+   "titulo": "Brasil deve encerrar semana com lentidão nas negociações de milho",
+   "fonte": "SAFRAS & Mercado",
+   "data": "04/12/2026",
+   "url": "https://safras.com.br/brasil-deve-encerrar-semana-com-lentidao-nas-negociacoes-de-milho",
+   "tema": "graos",
+   "impacto": "Compradores se dizem abastecidos para a virada do ano e esperam preços menores, com Uberlândia citada entre R$ 60 e R$ 61 a saca."
+  },
+  {
+   "titulo": "Boi gordo supera R$ 400 por arroba e mercado registra novo recorde histórico",
+   "fonte": "Folha Agrícola",
+   "data": "04/12/2026",
+   "url": "https://folhaagricola.com.br/2026/12/04/boi-gordo-supera-r-400-por-arroba-e-mercado-registra-novo-recorde-historico/",
+   "tema": "boi",
+   "impacto": "A média em São Paulo passou de R$ 400 por arroba, e o boi-China em Minas é citado a R$ 397 no fim de novembro."
+  },
+  {
+   "titulo": "StoneX estima safra 27/28 de café do Brasil em 71,3 mi sacas, queda de 7,6%",
+   "fonte": "Investing.com (Reuters)",
+   "data": "04/12/2026",
+   "url": "https://br.investing.com/news/commodities-news/stonex-estima-safra-2728-de-cafe-do-brasil-em-713-mi-sacas-queda-de-76-2145380",
+   "tema": "cafe",
+   "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação."
+  },
+  {
+   "titulo": "Café cai em Nova York e Londres com alta dos estoques na ICE e avanço das exportações do Vietnã",
+   "fonte": "NX1 (Portal do Agronegócio)",
+   "data": "04/12/2026",
+   "url": "https://nx1.com.br/2026/12/04/cafe-cai-em-nova-york-e-londres-com-alta-dos-estoques-na-ice-e-avanco-das-exportacoes-do-vietna/",
+   "tema": "cafe",
+   "impacto": "Na manhã de sexta o arábica recuava em Nova York, com estoques certificados maiores e expectativa de safra volumosa no Brasil em 2027."
+  },
+  {
+   "titulo": "Preço do leite ao produtor cai 9,15% em dois meses e chega a R$ 2,62 por litro",
+   "fonte": "Portal do Agronegócio",
+   "data": "04/12/2026",
+   "url": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro",
+   "tema": "leite",
+   "impacto": "O valor de R$ 2,62 é a média nacional; em Minas, o leite negociado entre indústrias caiu para R$ 2,75 por litro em outubro."
+  },
+  {
+   "titulo": "Preços do boi gordo continuam em alta por conta do encurtamento das escalas de abate",
+   "fonte": "Canal Rural",
+   "data": "03/12/2026",
+   "url": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-continuam-em-alta-por-conta-do-encurtamento-das-escalas-de-abate/",
+   "tema": "boi",
+   "impacto": "A média da arroba em Minas aparece a R$ 393,65 em 03/12, pouco acima do dia anterior."
+  },
+  {
+   "titulo": "Boi gordo e suíno recuam, enquanto frango fecha estável no país",
+   "fonte": "Brasil 61",
+   "data": "03/12/2026",
+   "url": "https://brasil61.com/n/boi-gordo-e-suino-recuam-enquanto-frango-fecha-estavel-no-pais-pagr266688",
+   "tema": "mercado",
+   "impacto": "Pelo Cepea, o suíno vivo em Minas ficou estável em R$ 5,02 por quilo em 03/12 e o boi gordo em São Paulo recuou 0,03%."
+  },
   {
    "titulo": "Dólar sobe 1,77% e fecha a R$ 5,6864 após freio de Lula em ajuste de gastos",
    "fonte": "BPMoney",
@@ -26,14 +106,6 @@
    "impacto": "A soja para janeiro caiu 0,88% em Chicago na quinta, com realização de lucros e o dólar mais forte reduzindo a competitividade americana."
   },
   {
-   "titulo": "Feijão sobe 3,62% em Paracatu e lidera alta do agro em Minas",
-   "fonte": "O Tempo",
-   "data": "03/12/2026",
-   "url": "https://www.otempo.com.br/agro/2026/12/3/cotacoes-do-agro-em-minas-03-12-2026",
-   "tema": "graos",
-   "impacto": "Resumo diário de Minas: feijão a R$ 342,66 em Paracatu e Unaí, soja a R$ 154 em Uberlândia e Uberaba e milho estável a R$ 62,50."
-  },
-  {
    "titulo": "Preço do boi gordo renova recorde real",
    "fonte": "Folha Agrícola",
    "data": "03/12/2026",
@@ -50,28 +122,12 @@
    "impacto": "O contrato de dezembro na B3 fechou 02/12 em R$ 404, com prêmio menor sobre o boi físico, o que indica menos expectativa de alta no curto prazo."
   },
   {
-   "titulo": "Soja sobe R$ 1 por saca nos portos brasileiros com alta em Chicago",
-   "fonte": "Folha Agrícola",
-   "data": "03/12/2026",
-   "url": "https://folhaagricola.com.br/2026/12/03/soja-sobe-r-1-por-saca-nos-portos-brasileiros-com-alta-em-chicago/",
-   "tema": "graos",
-   "impacto": "Na quarta (02/12) a soja nos portos ganhou cerca de R$ 1 por saca, acompanhando Chicago; são preços de porto, não de praças mineiras."
-  },
-  {
    "titulo": "Queda do suíno se confirma em novembro e passa de 10% em algumas regiões, diz Cepea",
    "fonte": "Agrimídia",
    "data": "03/12/2026",
    "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/03/queda-do-suino-se-confirma-em-novembro-e-passa-de-10-em-algumas-regioes-diz-cepea/",
    "tema": "mercado",
    "impacto": "O Cepea aponta recuo do suíno vivo em novembro frente a outubro, o que reduz a receita do suinocultor."
-  },
-  {
-   "titulo": "Café arábica cai pelo segundo dia, açúcar sobe em São Paulo e milho reage",
-   "fonte": "Brasil 61",
-   "data": "02/12/2026",
-   "url": "https://brasil61.com/n/cafe-arabica-cai-pelo-segundo-dia-acucar-sobe-em-sao-paulo-e-milho-reage-pagr266685",
-   "tema": "cafe",
-   "impacto": "O indicador Cepea do arábica fechou 02/12 em R$ 1.626,26 a saca, queda de 0,62% no dia."
   },
   {
    "titulo": "MDA avança na construção do Plano Inova Leite 2035 com participação da indústria",
@@ -82,44 +138,12 @@
    "impacto": "O ministério discute com empresas um plano para a cadeia do leite, com foco na agricultura familiar, em meio à queda do preço ao produtor e à alta de custos."
   },
   {
-   "titulo": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
-   "fonte": "Istoé Dinheiro",
-   "data": "02/12/2026",
-   "url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-alta-pib-leiloes-bc",
-   "tema": "mercado",
-   "impacto": "O dólar fechou quarta (02/12) em R$ 5,5872, praticamente igual ao dia anterior, o que mantém sem grande mudança o preço em reais de soja e café."
-  },
-  {
    "titulo": "Café Arábica avança com suporte do dólar; robusta atinge menor valor real desde 2024",
    "fonte": "Folha Agrícola",
    "data": "02/12/2026",
    "url": "https://folhaagricola.com.br/2026/12/02/cafe-arabica-avanca-com-suporte-do-dolar-robusta-atinge-menor-valor-real-desde-2024/",
    "tema": "cafe",
    "impacto": "Segundo o Cepea, o arábica subiu em novembro com o dólar mais alto e os estoques baixos na bolsa de Nova York, enquanto o robusta chegou ao menor nível real desde janeiro de 2024."
-  },
-  {
-   "titulo": "Arroba do boi gordo recua em SP e apresenta estabilidade na maioria das regiões; veja as cotações",
-   "fonte": "Canal Rural",
-   "data": "02/12/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-sp-e-apresenta-estabilidade-na-maioria-das-regioes-veja-as-cotacoes/",
-   "tema": "boi",
-   "impacto": "O indicador Cepea/Esalq fechou terça (01/12) a R$ 397,50 e o contrato de dezembro da B3 a R$ 405,40, ambos em queda; a matéria não traz preço de Minas."
-  },
-  {
-   "titulo": "Soja recua 3,09% em Minas e puxa queda do agro nesta quarta",
-   "fonte": "O Tempo",
-   "data": "02/12/2026",
-   "url": "https://www.otempo.com.br/agro/2026/12/2/cotacoes-do-agro-em-minas-02-12-2026",
-   "tema": "graos",
-   "impacto": "Resumo diário de Minas: soja em Uberlândia e Uberaba a R$ 152,50, feijão em alta de 0,86% e café a R$ 1.675 em Araguari e Patrocínio."
-  },
-  {
-   "titulo": "Preço em dólares do boi gordo caiu em novembro. Soja e milho subiram!",
-   "fonte": "Farmnews",
-   "data": "02/12/2026",
-   "url": "https://farmnews.com.br/mercado/preco-em-dolares-do-boi-gordo-caiu-em-novembro-soja-e-milho-subiram/",
-   "tema": "mercado",
-   "impacto": "Em novembro a arroba subiu 2,1% em reais, para R$ 398,10, mas recuou 0,3% em dólares, enquanto soja e milho avançaram em dólares no mês."
   },
   {
    "titulo": "Boi gordo fecha novembro em alta e 13º salário deve aquecer demanda por carne bovina em dezembro",
@@ -136,30 +160,6 @@
    "url": "https://br.edairynews.com/queda-293-preco-leite-pago-em-dezembro-26",
    "tema": "leite",
    "impacto": "O Conseleite-MG apontou queda de 2,93% no valor de referência do leite entregue em novembro; o texto traz a tabela só como imagem, sem o valor em reais."
-  },
-  {
-   "titulo": "Dólar fecha a R$ 5,58 após alta por reflexo global e expectativa interna",
-   "fonte": "Metrópoles",
-   "data": "01/12/2026",
-   "url": "https://www.metropoles.com/brasil/dolar-fecha-a-r-559-apos-alta-por-reflexo-global-e-expectativa-interna",
-   "tema": "mercado",
-   "impacto": "O dólar encerrou o dia em alta de 0,33%, perto de R$ 5,58, o que ajuda um pouco o preço em reais de soja e café vendidos para fora."
-  },
-  {
-   "titulo": "Café recua 2,92% em Minas e feijão sobe 1,92%; veja cotações do agro",
-   "fonte": "O Tempo",
-   "data": "01/12/2026",
-   "url": "https://www.otempo.com.br/agro/2026/12/1/cotacoes-do-agro-em-minas-01-12-2026",
-   "tema": "cafe",
-   "impacto": "A média das praças mineiras de café caiu 2,92% no dia, com Guaxupé a R$ 1.707 a saca, enquanto o feijão subiu e a soja ficou parada."
-  },
-  {
-   "titulo": "Preço do leite ao produtor cai 5,3% em outubro, aponta Cepea",
-   "fonte": "Canal Rural",
-   "data": "01/12/2026",
-   "url": "https://www.canalrural.com.br/pecuaria/preco-do-leite-ao-produtor-cai-53-em-outubro-aponta-cepea/",
-   "tema": "leite",
-   "impacto": "A média Brasil do Cepea ficou em R$ 2,6227 por litro em outubro, queda de 5,28% sobre setembro; a matéria não traz o valor de Minas."
   }
  ]
 }

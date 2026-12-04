@@ -1,14 +1,41 @@
 {
- "atualizadoEm": "2026-12-03T18:21:00-03:00",
+ "atualizadoEm": "2026-12-04T12:53:00-03:00",
  "noticias": [
   {
-   "titulo": "Chuva forte no fim de semana aumenta risco de aquaplanagem nas rodovias da região",
-   "fonte": "Poços Já",
-   "data": "03/12/2026",
-   "url": "https://pocosja.com.br/noticia/cidade/2026/12/03/chuva-aquaplanagem-rodovias-sul-minas/",
+   "titulo": "Alerta amarelo: tempestade e granizo podem atingir 657 cidades de MG; Muzambinho está na lista",
+   "fonte": "Muzambinho.com",
+   "data": "04/12/2026",
+   "url": "https://muzambinho.com.br/2026/12/04/alerta-amarelo-tempestade-e-granizo-podem-atingir-657-cidades-de-mg-muzambinho-esta-na-lista/",
    "tema": "chuva",
    "regiao": "Sul de Minas",
-   "impacto": "Concessionárias preveem chuva intensa no Sul de Minas de 03 a 07/12, com pico no domingo (06) e maiores volumes previstos em cidades como Congonhal, Pouso Alegre e Muzambinho."
+   "impacto": "O aviso do Inmet vale até as 23h59 de 04/12, inclui o Sul e Sudoeste de Minas e prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo."
+  },
+  {
+   "titulo": "Chuva pode atingir rodovias do Sul de Minas com acumulados de até 86 mm no domingo, alerta EPR",
+   "fonte": "Sul de Minas Online",
+   "data": "04/12/2026",
+   "url": "https://www.suldeminasonline.com.br/noticia/19974/cidades/chuva-pode-atingir-rodovias-do-sul-de-minas-com-acumulados-de-ate-86-mm-no-domingo-alerta-epr.html",
+   "tema": "chuva",
+   "regiao": "Sul de Minas",
+   "impacto": "A previsão das concessionárias aponta os maiores volumes no domingo (06), com destaque para Congonhal, Pouso Alegre e Muzambinho."
+  },
+  {
+   "titulo": "Inmet emite alerta de tempestade para 657 cidades de Minas nesta sexta; veja regiões",
+   "fonte": "O Tempo",
+   "data": "04/12/2026",
+   "url": "https://www.otempo.com.br/brasil/2026/12/4/inmet-emite-alerta-de-tempestade-para-657-cidades-de-minas-nesta-sexta-4-veja-regioes",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "O alerta amarelo de 04/12 abrange 14 regiões mineiras, com risco de chuva forte, rajadas de vento e granizo."
+  },
+  {
+   "titulo": "Oeste de Minas e norte de SP têm risco alto de chuva excessiva na sexta (4/12)",
+   "fonte": "Agrolink",
+   "data": "03/12/2026",
+   "url": "https://www.agrolink.com.br/agrotempo/noticia/oeste-de-minas-e-norte-de-sp-tem-risco-alto-de-chuva-excessiva-na-sexta--4-12-_521889.html",
+   "tema": "chuva",
+   "regiao": "Minas Gerais",
+   "impacto": "A previsão indica risco alto de chuva em excesso no oeste mineiro, enquanto o norte do estado fica seco e quente."
   },
   {
    "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
@@ -38,15 +65,6 @@
    "impacto": "O sudeste mineiro está sob alerta laranja de tempestade, enquanto o Triângulo e a região central têm aviso amarelo."
   },
   {
-   "titulo": "Alerta amarelo: tempestade e granizo podem atingir 457 cidades de MG; veja lista",
-   "fonte": "Correio de Minas",
-   "data": "02/12/2026",
-   "url": "https://correiodeminas.com.br/2026/12/02/alerta-amarelo-tempestade-e-granizo-podem-atingir-457-cidades-de-mg-veja-lista/",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "O aviso amarelo do Inmet vale das 9h17 às 23h59 de 02/12, inclui as regiões Sul e Sudoeste e prevê granizo, até 50 mm no dia e ventos de 40 a 60 km/h."
-  },
-  {
    "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
    "fonte": "Metrópoles",
    "data": "02/12/2026",
@@ -72,24 +90,6 @@
    "tema": "calor",
    "regiao": "Sul de Minas",
    "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
-  },
-  {
-   "titulo": "ZCAS mantém risco de chuva forte no início de dezembro",
-   "fonte": "Real News",
-   "data": "30/11/2026",
-   "url": "https://realnews.com.br/zcas-chuva-forte-inicio-dezembro-2026/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "A Climatempo vê a ZCAS mantendo o tempo instável no Sudeste até 5 de dezembro, com Zona da Mata e Sul de Minas sob risco de temporal e solo já saturado."
-  },
-  {
-   "titulo": "Dezembro terá calor acima da média e chuvas intensas em Minas Gerais e outras regiões do Brasil",
-   "fonte": "Plox",
-   "data": "30/11/2026",
-   "url": "https://plox.com.br/noticia/30/11/2026/dezembro-calor-acima-da-media-chuvas-intensas-minas-gerais",
-   "tema": "calor",
-   "regiao": "Minas Gerais",
-   "impacto": "A previsão do INMET combina temperaturas acima do normal com chuvas acima do padrão em áreas do Centro-Sul, incluindo boa parte de Minas."
   }
  ],
  "links": [
