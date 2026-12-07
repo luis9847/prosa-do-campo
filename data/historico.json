@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T18:11:00-03:00",
+ "atualizadoEm": "2026-12-07T12:35:00-03:00",
  "series": {
   "boi-gordo-boi-a-vista-sul-de-minas": {
    "nome": "Boi à vista · Sul de Minas",
@@ -184,6 +184,10 @@
     [
      "2026-12-03",
      397.7
+    ],
+    [
+     "2026-12-04",
+     397.5
     ]
    ]
   },

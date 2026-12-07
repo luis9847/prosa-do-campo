@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T18:11:00-03:00",
+ "atualizadoEm": "2026-12-07T12:35:00-03:00",
  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
  "dolar": {
   "valor": 5.7084,
@@ -317,15 +317,15 @@
         "s": "R$ por arroba, à vista"
        },
        {
-        "t": "397,70",
+        "t": "397,50",
         "cls": "val"
        },
        {
-        "t": "−0,03%",
+        "t": "−0,05%",
         "cls": "down"
        },
        {
-        "t": "03/12",
+        "t": "04/12",
         "cls": "dt"
        }
       ],
@@ -354,6 +354,10 @@
        "u": "https://brasil61.com/n/boi-gordo-e-suino-recuam-enquanto-frango-fecha-estavel-no-pais-pagr266688"
       },
       {
+       "t": "Canal Rural (Cepea, fechamento de 04/12)",
+       "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-alta-de-064-na-primeira-semana-de-dezembro-aponta-cepea/"
+      },
+      {
        "t": "Farmnews (B3, 02/12)",
        "u": "https://farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/"
       },
@@ -362,7 +366,7 @@
        "u": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-abaixo-de-r400-por-arroba"
       }
      ],
-     "nota": "Indicador Cepea/Esalq: R$ 397,80 em 02/12 para R$ 397,70 em 03/12 (−0,03%). Contrato de dezembro da B3: R$ 404,00 no fechamento de 02/12, segundo a Farmnews (variação calculada sobre os R$ 405,40 de 01/12). Não confirmei os fechamentos de 03/12 e 04/12 do contrato; na tarde de 04/12, ainda no pregão, ele voltou a ficar abaixo de R$ 400 (Farmnews)."
+     "nota": "Indicador Cepea/Esalq: R$ 397,70 em 03/12 para R$ 397,50 em 04/12 (−0,05%), fechamento da sexta (Canal Rural, 07/12); em 02/12 era R$ 397,80. Contrato de dezembro da B3: R$ 404,00 no fechamento de 02/12, segundo a Farmnews (variação calculada sobre os R$ 405,40 de 01/12). Não confirmei os fechamentos de 03/12 e 04/12 do contrato; na tarde de 04/12, ainda no pregão, ele voltou a ficar abaixo de R$ 400 (Farmnews)."
     }
    ]
   },

@@ -1,6 +1,33 @@
 {
-  "atualizadoEm": "2026-12-04T18:11:00-03:00",
+  "atualizadoEm": "2026-12-07T12:35:00-03:00",
   "itens": [
+    {
+      "titulo": "Arroba do boi gordo tem alta de 0,64% na primeira semana de dezembro, aponta Cepea",
+      "fonte": "Canal Rural",
+      "data": "07/12/2026",
+      "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-alta-de-064-na-primeira-semana-de-dezembro-aponta-cepea/",
+      "tema": "boi",
+      "impacto": "O indicador Cepea/Esalq fechou a sexta (04/12) em R$ 397,50 por arroba, com alta média de 0,64% na semana, e 20 das 28 regiões acompanhadas subiram.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Preço do boi gordo renova recorde real",
+      "fonte": "Portal Campo Vivo",
+      "data": "07/12/2026",
+      "url": "https://campovivo.com.br/pecuaria/2026/12/07/preco-do-boi-gordo-renova-recorde-real/",
+      "tema": "boi",
+      "impacto": "Segundo o Cepea, a média mensal de novembro renovou o recorde real da série iniciada em 1994, com o indicador perto de R$ 400 no fim do mês.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Preço do milho recua no Brasil mesmo com exportações no maior nível de 2026",
+      "fonte": "Portal do Agronegócio",
+      "data": "07/12/2026",
+      "url": "https://portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/preco-do-milho-recua-no-brasil-mesmo-com-exportacoes-no-maior-nivel-de-2026",
+      "tema": "graos",
+      "impacto": "Compradores abastecidos reduziram as compras e os preços voltaram a cair em dezembro, apesar de embarques recordes no ano (6,9 milhões de toneladas em novembro).",
+      "regiao": "Brasil"
+    },
     {
       "titulo": "Dólar sobe a R$ 5,70 nesta sexta com pacote fiscal no radar",
       "fonte": "BPMoney",
