@@ -35,3 +35,7 @@ O site precisa de um servidor local por causa da leitura do arquivo de dados. Na
 - Confirme os termos de uso das fontes (Cepea, BBM, portais de notícias). Pode ser preciso licença ou mostrar só um resumo com link.
 - O dólar ao vivo e o clima ao vivo foram programados com as regras das duas APIs, mas **não puderam ser testados com a internet real** no ambiente em que o site foi montado. Teste no site publicado e me avise se algum não aparecer.
 - Os preços e as variações são de fontes de terceiros. O site orienta o visitante a confirmar na fonte antes de fechar negócio.
+
+## Anúncios do Meu Gado
+
+Os anúncios da página Dicas do campo ficam em `data/anuncios.json` (textos, botões e endereços). As atualizações diárias não mexem nesse arquivo. Todo anúncio aparece com o rótulo "Anúncio".

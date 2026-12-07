@@ -248,6 +248,20 @@ function loadDicas() {
   });
 }
 
+/* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
+function loadAnuncios() {
+  getJson("data/anuncios.json").then(function (d) {
+    var cards = (d.cards || []).filter(function (c) { return safeUrl(c.url); });
+    if (!cards.length || !$("meu-gado")) return;
+    setHtml("ads-cards", cards.map(function (c) {
+      return '<article class="tip-card ad-card"><div class="meta">Anúncio · ' + esc(c.tag) + "</div><h3>" + esc(c.titulo) + "</h3><p>" + esc(c.texto) + '</p><a class="btn" href="' + esc(safeUrl(c.url)) + '" target="_blank" rel="sponsored noopener">' + esc(c.botao) + "</a></article>";
+    }).join(""));
+    var x = d.destaque;
+    if (x && safeUrl(x.url)) setHtml("ads-destaque", '<div class="ad-wide"><div><div class="meta">Anúncio · ' + esc(d.marca || "Meu Gado") + "</div><h3>" + esc(x.titulo) + "</h3><p>" + esc(x.texto) + '</p></div><a class="btn" href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="sponsored noopener">' + esc(x.botao) + "</a></div>");
+    $("meu-gado").hidden = false;
+  }).catch(function () {});
+}
+
 /* Clima */
 var CITIES = [
   { n: "Alfenas", lat: -21.43, lon: -45.95, g: "Sul de Minas" },
@@ -456,6 +470,7 @@ function initTabs() {
   if (PAGE === "inicio" || PAGE === "noticias" || PAGE === "cotacoes") loadNoticias();
   if (PAGE === "inicio" || PAGE === "clima") loadClimaDados();
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
+  if (PAGE === "dicas") loadAnuncios();
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
 })();

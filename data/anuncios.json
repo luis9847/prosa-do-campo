@@ -1,0 +1,10 @@
+{
+  "marca": "Meu Gado",
+  "url": "https://www.sistemameugado.com.br/",
+  "cards": [
+    { "tag": "Pesagem e desempenho", "titulo": "Quanto cada animal ganhou de peso?", "texto": "Anote as pesagens e acompanhe o ganho por dia (GMD) e as metas de cada animal e de cada lote.", "botao": "Conhecer o Meu Gado", "url": "https://www.sistemameugado.com.br/" },
+    { "tag": "Saúde em dia", "titulo": "Vacina e tratamento sem esquecer", "texto": "Registre vacinas, medicamentos e tratamentos de cada animal e tenha o histórico à mão, no celular.", "botao": "Conhecer o Meu Gado", "url": "https://www.sistemameugado.com.br/" },
+    { "tag": "Gastos da fazenda", "titulo": "Saiba quanto custa produzir", "texto": "Lance os gastos da propriedade e entenda os custos para decidir melhor na hora de vender.", "botao": "Conhecer o Meu Gado", "url": "https://www.sistemameugado.com.br/" }
+  ],
+  "destaque": { "titulo": "Teste o Meu Gado por 30 dias", "texto": "Novas fazendas ganham 30 dias grátis do plano Completo, sem cartão. Controle de rebanho, saúde, pesagem, reprodução, alimentação e gastos em um só lugar.", "botao": "Criar minha conta grátis", "url": "https://www.sistemameugado.com.br/" }
+}

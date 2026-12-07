@@ -241,3 +241,16 @@ nav.sections .links a[aria-current="page"] { color: var(--accent); font-weight: 
 
 
 .hero.hero-page img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Anúncios do Meu Gado */
+.tag.ad { background: var(--warn-bg); color: var(--warn); }
+.ad-card { border-left: 4px solid var(--accent); display: flex; flex-direction: column; }
+.ad-card p { flex: 1; }
+.btn { display: inline-block; align-self: flex-start; padding: 8px 14px; border-radius: 6px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.btn:hover { filter: brightness(1.1); }
+.ad-wide { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 16px 18px; }
+.ad-wide > div { flex: 1 1 320px; min-width: 0; }
+.ad-wide .meta { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; }
+.ad-wide h3 { font-size: 1.15rem; margin: 4px 0 6px; }
+.ad-wide p { margin: 0; }
+@media (min-width: 761px) { .cardgrid.ads { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
