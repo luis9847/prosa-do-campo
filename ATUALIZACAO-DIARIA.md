@@ -62,3 +62,7 @@ Em 27/11 as atualizações rodaram, mas deixaram soja, milho, feijão e frango c
 
 ## Validade de alertas (noticias.json)
 Notícia de alerta (tempestade, granizo, geada) leva o campo opcional `"validade"` (ISO com fuso, ex. "2026-12-04T23:59:00-03:00"). Depois desse horário o site esconde a notícia sozinho e mostra "válido até dd/mm hh:mm" enquanto vale. Sem `validade`, a notícia aparece normalmente.
+
+## Decisões do dono do site
+- Logo: fica a atual (07/12/2026). Não trocar logo, ícones do app nem favicon.
+- Chat: descartado. Não propor nem criar botão ou convite de chat.
