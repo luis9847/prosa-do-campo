@@ -46,7 +46,7 @@ Este documento descreve como atualizar os arquivos de dados do site: `data/cotac
 
 ## Texto para a tarefa agendada do Claude
 
-> Atualize `data/cotacoes.json` do site Prosa do Campo seguindo `ATUALIZACAO-DIARIA.md`. Busque os preços de hoje de Minas Gerais (soja, milho, feijão, café por cooperativa, leite, boi, hortifrúti, frango, dólar) . Não invente valores, confira o ano e as datas, mantenha a data de cada preço, atualize `atualizadoEm`, valide o JSON e publique com a mensagem "Atualiza cotações DD/MM". No fim, liste o que não foi possível confirmar.
+> Atualize `data/cotacoes.json` do site Prosa do Campo seguindo `ATUALIZACAO-DIARIA.md`. Busque os preços de hoje de Minas Gerais (soja, milho, feijão, café por cooperativa, leite, boi, hortifrúti, frango, dólar) . Não invente valores, confira o ano e as datas, mantenha a data de cada preço, atualize `atualizadoEm`, valide o JSON e publique com a mensagem "Atualiza cotações DD/MM". Aplique as orientações deste manual sobre fontes dos destaques e validade dos alertas nas duas listas de notícias. No fim, liste o que não foi possível confirmar.
 
 ## Como achar os preços do dia (regra obrigatória, acrescentada em 30/11/2026)
 
@@ -60,8 +60,13 @@ Em 27/11 as atualizações rodaram, mas deixaram soja, milho, feijão e frango c
 6. Se o valor da página for diferente do que está no arquivo, ele deve ser atualizado, mesmo que a diferença seja pequena. Só deixe como está se a página realmente trouxer a mesma data e os mesmos números.
 7. No resumo final, diga quais itens ficaram com data antiga e por quê.
 
-## Validade de alertas (noticias.json)
-Notícia de alerta (tempestade, granizo, geada) leva o campo opcional `"validade"` (ISO com fuso, ex. "2026-12-04T23:59:00-03:00"). Depois desse horário o site esconde a notícia sozinho e mostra "válido até dd/mm hh:mm" enquanto vale. Sem `validade`, a notícia aparece normalmente.
+## Validade dos alertas nas duas rotinas diárias
+
+Na execução do meio-dia e na do fim do dia, confira os alertas em `data/clima.json` (lista `noticias`) e em `data/noticias.json` (lista `itens`). Registre em `validade` o fim da vigência informado pela fonte oficial, com data, hora e fuso em ISO 8601. Se o prazo não estiver confirmado, deixe o alerta para revisão antes de destacá-lo. Reportagens sobre fatos ocorridos podem continuar sem esse campo.
+
+## Fontes das cotações em destaque
+
+Nos quatro itens do ticker exibidos na capa, mantenha `fonte.t` (nome) e `fonte.u` (link HTTPS da publicação) junto ao valor e à data. Ao trocar a cotação, confira que a fonte corresponde ao produto, praça, período e valor. Para o leite, mantenha o mês de referência em `d` (por exemplo, `out/26`). A capa apresenta o mês por extenso.
 
 ## Decisões do dono do site
 - Logo: fica a atual (07/12/2026). Não trocar logo, ícones do app nem favicon.
