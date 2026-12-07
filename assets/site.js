@@ -111,7 +111,7 @@ function chipFilter(chipsId, listId, items, keyFn, labels, renderFn) {
 
 /* Dicas e artigos */
 function dicaCard(d) {
-  var meta = [AREAS[d.area || d.cultura] || d.area || d.cultura, d.epoca].filter(Boolean).map(esc).join(" · ");
+  var meta = [AREAS[d.area || d.cultura] || d.area || d.cultura, d.regiao, d.epoca].filter(Boolean).map(esc).join(" · ");
   return '<article class="tip-card"><div class="meta">' + meta + "</div><h3>" + esc(d.titulo) + "</h3><p>" + esc(d.texto) + '</p><div class="src">Fonte: ' + link(d.fonte, d.url) + (d.data ? ", " + esc(d.data) : "") + "</div></article>";
 }
 function artigoLi(a) {
@@ -200,11 +200,49 @@ function loadNoticias() {
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
     if (PAGE === "inicio") setHtml("home-news", newsList(itens.slice(0, 6)));
-    if (PAGE === "noticias") chipFilter("news-chips", "news-list", itens, function (n) { return n.tema; }, TEMAS, newsList);
+    if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
     ["home-news", "news-list", "cot-news"].forEach(function (id) { if ($(id)) setHtml(id, '<li class="sub">Notícias indisponíveis agora. Atualize a página em instantes.</li>'); });
   });
+}
+
+/* Notícias: filtro por tema e por região ao mesmo tempo */
+function dualFilter(temaId, regId, listId, items) {
+  var bt = $(temaId), br = $(regId), list = $(listId);
+  if (!bt || !list) return;
+  var sel = { t: "todas", r: "todas" };
+  function chaves(fn) { var out = [], seen = {}; items.forEach(function (n) { var k = fn(n); if (k && !seen[k]) { seen[k] = 1; out.push(k); } }); return out; }
+  function monta(box, tipo, keys, labels, rotuloTodas) {
+    if (!box) return;
+    if (keys.length < 2) { box.hidden = true; return; }
+    box.innerHTML = ["todas"].concat(keys).map(function (k) { return '<button type="button" data-k="' + esc(k) + '" aria-pressed="false">' + esc(k === "todas" ? rotuloTodas : (labels[k] || k)) + "</button>"; }).join("");
+    Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { sel[tipo] = b.getAttribute("data-k"); draw(); }); });
+  }
+  function marca(box, tipo) { if (box) Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel[tipo] ? "true" : "false"); }); }
+  function draw() {
+    list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }));
+    marca(bt, "t"); marca(br, "r");
+  }
+  var regs = chaves(function (n) { return n.regiao; }).sort(function (a, b) { return a === "Brasil" ? 1 : b === "Brasil" ? -1 : a === "Minas Gerais" ? -1 : b === "Minas Gerais" ? 1 : a.localeCompare(b); });
+  monta(bt, "t", chaves(function (n) { return n.tema; }), TEMAS, "Todos os temas");
+  monta(br, "r", regs, {}, "Todas as regiões");
+  draw();
+}
+
+/* Minas por região (data/regioes.json) */
+function loadRegioes() {
+  if (PAGE !== "inicio" || !$("regioes")) return;
+  getJson("data/regioes.json").then(function (d) {
+    if (!d || !d.linhas || !d.colunas) return;
+    var h = '<h3>' + esc(d.titulo) + '</h3><div class="scroll"><table class="regt"><thead><tr>' + d.colunas.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      d.linhas.map(function (l) { return "<tr>" + l.map(function (c, i) { return "<td" + (i ? ' class="val"' : "") + ">" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") +
+      (d.total ? '<tr class="tot">' + d.total.map(function (c, i) { return "<td" + (i ? ' class="val"' : "") + ">" + esc(c) + "</td>"; }).join("") + "</tr>" : "") + "</tbody></table></div>";
+    h += '<p class="sub" style="margin:10px 0 0">' + esc(d.nota || "") + (d.fonte ? " Fonte: " + link(d.fonte.t, d.fonte.u) + "." : "") + "</p>";
+    setHtml("reg-panel", h);
+    if (d.subtitulo) setText("reg-sub", d.subtitulo);
+    $("regioes").hidden = false;
+  }).catch(function () {});
 }
 
 /* Notícias do clima e links oficiais */
@@ -498,6 +536,7 @@ function initTabs() {
   if (PAGE === "inicio" || PAGE === "clima") loadClimaDados();
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
   loadAnuncios();
+  loadRegioes();
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
 })();

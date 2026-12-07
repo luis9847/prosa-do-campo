@@ -356,3 +356,12 @@ table.cot td.c-ver, table.cot th.ver { text-align: right; }
 .cb-mais button { width: 100%; font: inherit; font-weight: 700; color: var(--good); background: none; border: 0; padding: 8px; cursor: pointer; }
 .cb-vazio { padding: 14px; color: var(--muted); }
 .cot-filters fieldset { overflow: visible; }
+
+/* Minas por região */
+table.regt { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.regt th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); padding: 8px 8px; border-bottom: 2px solid var(--line); }
+table.regt th.num, table.regt td.val { text-align: right; white-space: nowrap; }
+table.regt td { padding: 9px 8px; border-bottom: 1px solid var(--line); white-space: normal; text-align: left; }
+table.regt td.val { font-weight: 600; text-align: right; }
+table.regt tr.tot td { font-weight: 800; border-bottom: 0; background: var(--bg); }
+table.regt td:first-child, table.regt th:first-child { min-width: 150px; }

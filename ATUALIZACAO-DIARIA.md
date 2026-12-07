@@ -83,3 +83,8 @@ O site cobre o estado inteiro, não só o Sul de Minas. Em cada atualização:
 - Notícias: de 15 a 25 itens em `noticias.json` e de 8 a 12 em `clima.json`. Use `regiao` com o nome da região da notícia, ou `Minas Gerais` quando valer para o estado todo.
 - Boi gordo: mantenha as praças da tabela e, quando achar, a linha "Média de Minas (Safras & Mercado)" (primeira posição da faixa rolante: "Boi Minas (média)"). Não chame de "à vista" um valor cuja fonte não diga a modalidade.
 - Café, grãos e leite: acrescente praças de outras regiões (por exemplo Triângulo e Alto Paranaíba, Zona da Mata e Cerrado Mineiro) quando a fonte trouxer preço de Minas com data.
+
+## Regiões (notícias e dicas)
+- Em `data/noticias.json`, cada item deve ter `regiao`: "Minas Gerais" (estado todo), uma região específica (ex.: "Triângulo Mineiro", "Norte de Minas", "Zona da Mata", "Sul de Minas", "Noroeste de Minas") ou "Brasil". O site cria os filtros sozinho.
+- Em `data/dicas.json`, o campo `regiao` é opcional e aparece na legenda do cartão.
+- `data/regioes.json` alimenta o painel "Minas por região" no Início (café por região, Conab/Seapa). Atualize só quando sair novo levantamento.

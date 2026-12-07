@@ -7,7 +7,8 @@
    "data": "04/12/2026",
    "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/",
    "tema": "mercado",
-   "impacto": "O dólar terminou a sexta em R$ 5,7084 e acumulou alta de 3,5% na semana, o que tende a favorecer o preço em reais de soja e café e pode encarecer insumos importados."
+   "impacto": "O dólar terminou a sexta em R$ 5,7084 e acumulou alta de 3,5% na semana, o que tende a favorecer o preço em reais de soja e café e pode encarecer insumos importados.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Preço futuro do boi gordo para dezembro abaixo de R$400 por arroba",
@@ -15,7 +16,8 @@
    "data": "04/12/2026",
    "url": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-abaixo-de-r400-por-arroba",
    "tema": "boi",
-   "impacto": "Na tarde de sexta, ainda com o pregão aberto, o contrato de dezembro na B3 voltou a ficar abaixo de R$ 400, depois de ter chegado a R$ 414 em 23/11."
+   "impacto": "Na tarde de sexta, ainda com o pregão aberto, o contrato de dezembro na B3 voltou a ficar abaixo de R$ 400, depois de ter chegado a R$ 414 em 23/11.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Preços do boi seguem firmes no Brasil, mas impasse entre pecuaristas e indústrias se intensifica",
@@ -23,7 +25,8 @@
    "data": "04/12/2026",
    "url": "https://safras.com.br/precos-do-boi-seguem-firmes-no-brasil-mas-impasse-entre-pecuaristas-e-industrias-se-intensifica",
    "tema": "boi",
-   "impacto": "Em Uberaba, a arroba a prazo foi citada a R$ 393 em 03/12, acima dos R$ 390 da semana anterior."
+   "impacto": "Em Uberaba, a arroba a prazo foi citada a R$ 393 em 03/12, acima dos R$ 390 da semana anterior.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Expansão do plantio projeta safra recorde de 19,6 milhões de toneladas",
@@ -31,7 +34,8 @@
    "data": "04/12/2026",
    "url": "https://nx1.com.br/2026/12/04/expansao-do-plantio-projeta-safra-recorde-de-196-milhoes-de-toneladas/",
    "tema": "graos",
-   "impacto": "A projeção da Conab para Minas em 2026/27 é de 19,6 milhões de toneladas de grãos, alta de 2,8%, com crescimento de soja e milho."
+   "impacto": "A projeção da Conab para Minas em 2026/27 é de 19,6 milhões de toneladas de grãos, alta de 2,8%, com crescimento de soja e milho.",
+   "regiao": "Minas Gerais"
   },
   {
    "titulo": "Cooperativas fortalecem cafeicultura mineira e buscam novos mercados no exterior",
@@ -39,7 +43,8 @@
    "data": "04/12/2026",
    "url": "https://www.otempo.com.br/agro/2026/12/4/cooperativas-fortalecem-cafeicultura-mineira-e-buscam-novos-mercados-no-exterior",
    "tema": "cafe",
-   "impacto": "Cooxupé, Minasul e Cocatrel estão entre as 81 cooperativas mineiras homenageadas em uma premiação nacional do Sistema OCB."
+   "impacto": "Cooxupé, Minasul e Cocatrel estão entre as 81 cooperativas mineiras homenageadas em uma premiação nacional do Sistema OCB.",
+   "regiao": "Minas Gerais"
   },
   {
    "titulo": "Café sobe 2,25% em Minas e lidera alta do agro nesta sexta",
@@ -47,7 +52,8 @@
    "data": "04/12/2026",
    "url": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026",
    "tema": "cafe",
-   "impacto": "No resumo de 04/12, o café em Guaxupé aparece a R$ 1.732, a soja a R$ 155 e o milho a R$ 62,25 por saca."
+   "impacto": "No resumo de 04/12, o café em Guaxupé aparece a R$ 1.732, a soja a R$ 155 e o milho a R$ 62,25 por saca.",
+   "regiao": "Minas Gerais"
   },
   {
    "titulo": "Volatilidade nos preços trava comercialização de soja no Brasil",
@@ -55,7 +61,8 @@
    "data": "04/12/2026",
    "url": "https://safras.com.br/volatilidade-nos-precos-trava-comercializacao-de-soja-no-brasil",
    "tema": "graos",
-   "impacto": "Com Chicago e câmbio em direções opostas, a semana teve poucos negócios de soja e produtores à espera de preços melhores."
+   "impacto": "Com Chicago e câmbio em direções opostas, a semana teve poucos negócios de soja e produtores à espera de preços melhores.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Brasil deve encerrar semana com lentidão nas negociações de milho",
@@ -63,7 +70,8 @@
    "data": "04/12/2026",
    "url": "https://safras.com.br/brasil-deve-encerrar-semana-com-lentidao-nas-negociacoes-de-milho",
    "tema": "graos",
-   "impacto": "Compradores se dizem abastecidos para a virada do ano e esperam preços menores, com Uberlândia citada entre R$ 60 e R$ 61 a saca."
+   "impacto": "Compradores se dizem abastecidos para a virada do ano e esperam preços menores, com Uberlândia citada entre R$ 60 e R$ 61 a saca.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Boi gordo supera R$ 400 por arroba e mercado registra novo recorde histórico",
@@ -71,7 +79,8 @@
    "data": "04/12/2026",
    "url": "https://folhaagricola.com.br/2026/12/04/boi-gordo-supera-r-400-por-arroba-e-mercado-registra-novo-recorde-historico/",
    "tema": "boi",
-   "impacto": "A média em São Paulo passou de R$ 400 por arroba, e o boi-China em Minas é citado a R$ 397 no fim de novembro."
+   "impacto": "A média em São Paulo passou de R$ 400 por arroba, e o boi-China em Minas é citado a R$ 397 no fim de novembro.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "StoneX estima safra 27/28 de café do Brasil em 71,3 mi sacas, queda de 7,6%",
@@ -79,7 +88,8 @@
    "data": "04/12/2026",
    "url": "https://br.investing.com/news/commodities-news/stonex-estima-safra-2728-de-cafe-do-brasil-em-713-mi-sacas-queda-de-76-2145380",
    "tema": "cafe",
-   "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação."
+   "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Café cai em Nova York e Londres com alta dos estoques na ICE e avanço das exportações do Vietnã",
@@ -87,7 +97,8 @@
    "data": "04/12/2026",
    "url": "https://nx1.com.br/2026/12/04/cafe-cai-em-nova-york-e-londres-com-alta-dos-estoques-na-ice-e-avanco-das-exportacoes-do-vietna/",
    "tema": "cafe",
-   "impacto": "Na manhã de sexta o arábica recuava em Nova York, com estoques certificados maiores e expectativa de safra volumosa no Brasil em 2027."
+   "impacto": "Na manhã de sexta o arábica recuava em Nova York, com estoques certificados maiores e expectativa de safra volumosa no Brasil em 2027.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Preço do leite ao produtor cai 9,15% em dois meses e chega a R$ 2,62 por litro",
@@ -95,7 +106,8 @@
    "data": "04/12/2026",
    "url": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro",
    "tema": "leite",
-   "impacto": "O valor de R$ 2,62 é a média nacional; em Minas, o leite negociado entre indústrias caiu para R$ 2,75 por litro em outubro."
+   "impacto": "O valor de R$ 2,62 é a média nacional; em Minas, o leite negociado entre indústrias caiu para R$ 2,75 por litro em outubro.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Preços do boi gordo continuam em alta por conta do encurtamento das escalas de abate",
@@ -103,7 +115,8 @@
    "data": "03/12/2026",
    "url": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-continuam-em-alta-por-conta-do-encurtamento-das-escalas-de-abate/",
    "tema": "boi",
-   "impacto": "A média da arroba em Minas aparece a R$ 393,65 em 03/12, pouco acima do dia anterior."
+   "impacto": "A média da arroba em Minas aparece a R$ 393,65 em 03/12, pouco acima do dia anterior.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Boi gordo e suíno recuam, enquanto frango fecha estável no país",
@@ -111,7 +124,8 @@
    "data": "03/12/2026",
    "url": "https://brasil61.com/n/boi-gordo-e-suino-recuam-enquanto-frango-fecha-estavel-no-pais-pagr266688",
    "tema": "mercado",
-   "impacto": "Pelo Cepea, o suíno vivo em Minas ficou estável em R$ 5,02 por quilo em 03/12 e o boi gordo em São Paulo recuou 0,03%."
+   "impacto": "Pelo Cepea, o suíno vivo em Minas ficou estável em R$ 5,02 por quilo em 03/12 e o boi gordo em São Paulo recuou 0,03%.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Café dá continuidade à recuperação das cotações em NY, apesar dos sinais de ampla oferta",
@@ -119,7 +133,8 @@
    "data": "03/12/2026",
    "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
    "tema": "cafe",
-   "impacto": "O arábica de março/27 subiu 1,95% em Nova York na quinta, mas o aumento dos estoques certificados e a expectativa de safra grande no Brasil em 2027 limitam a alta."
+   "impacto": "O arábica de março/27 subiu 1,95% em Nova York na quinta, mas o aumento dos estoques certificados e a expectativa de safra grande no Brasil em 2027 limitam a alta.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Alta do dólar deflagra realização de lucros no mercado de soja em Chicago",
@@ -127,7 +142,8 @@
    "data": "03/12/2026",
    "url": "https://safras.com.br/alta-do-dolar-deflagra-realizacao-de-lucros-no-mercado-de-soja-em-chicago",
    "tema": "graos",
-   "impacto": "A soja para janeiro caiu 0,88% em Chicago na quinta, com realização de lucros e o dólar mais forte reduzindo a competitividade americana."
+   "impacto": "A soja para janeiro caiu 0,88% em Chicago na quinta, com realização de lucros e o dólar mais forte reduzindo a competitividade americana.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Queda do suíno se confirma em novembro e passa de 10% em algumas regiões, diz Cepea",
@@ -135,7 +151,8 @@
    "data": "03/12/2026",
    "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/03/queda-do-suino-se-confirma-em-novembro-e-passa-de-10-em-algumas-regioes-diz-cepea/",
    "tema": "mercado",
-   "impacto": "O Cepea aponta recuo do suíno vivo em novembro frente a outubro, o que reduz a receita do suinocultor."
+   "impacto": "O Cepea aponta recuo do suíno vivo em novembro frente a outubro, o que reduz a receita do suinocultor.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "MDA avança na construção do Plano Inova Leite 2035 com participação da indústria",
@@ -143,7 +160,8 @@
    "data": "02/12/2026",
    "url": "https://canalrural.com.br/pecuaria/mda-avanca-na-construcao-do-plano-inova-leite-2035-com-participacao-da-industria",
    "tema": "leite",
-   "impacto": "O ministério discute com empresas um plano para a cadeia do leite, com foco na agricultura familiar, em meio à queda do preço ao produtor e à alta de custos."
+   "impacto": "O ministério discute com empresas um plano para a cadeia do leite, com foco na agricultura familiar, em meio à queda do preço ao produtor e à alta de custos.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Café Arábica avança com suporte do dólar; robusta atinge menor valor real desde 2024",
@@ -151,7 +169,8 @@
    "data": "02/12/2026",
    "url": "https://folhaagricola.com.br/2026/12/02/cafe-arabica-avanca-com-suporte-do-dolar-robusta-atinge-menor-valor-real-desde-2024/",
    "tema": "cafe",
-   "impacto": "Segundo o Cepea, o arábica subiu em novembro com o dólar mais alto e os estoques baixos na bolsa de Nova York, enquanto o robusta chegou ao menor nível real desde janeiro de 2024."
+   "impacto": "Segundo o Cepea, o arábica subiu em novembro com o dólar mais alto e os estoques baixos na bolsa de Nova York, enquanto o robusta chegou ao menor nível real desde janeiro de 2024.",
+   "regiao": "Brasil"
   },
   {
    "titulo": "Queda de 2,93% no preço do leite a ser pago em dezembro/26",
@@ -159,7 +178,8 @@
    "data": "01/12/2026",
    "url": "https://br.edairynews.com/queda-293-preco-leite-pago-em-dezembro-26",
    "tema": "leite",
-   "impacto": "O Conseleite-MG apontou queda de 2,93% no valor de referência do leite entregue em novembro; o texto traz a tabela só como imagem, sem o valor em reais."
+   "impacto": "O Conseleite-MG apontou queda de 2,93% no valor de referência do leite entregue em novembro; o texto traz a tabela só como imagem, sem o valor em reais.",
+   "regiao": "Brasil"
   }
  ]
 }

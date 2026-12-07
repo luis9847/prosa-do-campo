@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-25T18:00:00-03:00",
+ "atualizadoEm": "2026-12-07T09:00:00-03:00",
  "dicas": [
   {
    "area": "cafe",
@@ -153,6 +153,36 @@
    "fonte": "Epamig, via Secretaria de Agricultura de MG",
    "url": "https://www.mg.gov.br/agricultura/noticias/epamig-lanca-aplicativo-gratuito-para-gerenciamento-de-custos-na-atividade-leiteira",
    "data": "sem data"
+  },
+  {
+   "area": "feijao",
+   "regiao": "Noroeste de Minas",
+   "titulo": "Respeite o vazio sanitário do feijão",
+   "texto": "Nos municípios obrigados pela portaria (Buritis, Cabeceira Grande, Formoso, Guarda-Mor, Paracatu e Unaí), não pode haver feijão vivo na propriedade entre 20 de setembro e 20 de outubro. O objetivo é quebrar o ciclo da mosca-branca, que transmite o vírus do mosaico dourado. Elimine os restos culturais em até 15 dias após a colheita. Confira a portaria vigente, porque as datas e os municípios podem mudar.",
+   "epoca": "Todo ano, de 20 de setembro a 20 de outubro",
+   "fonte": "Agência Minas",
+   "url": "https://www.agenciaminas.mg.gov.br/news/pdf/127902.pdf",
+   "data": "15/10/2025"
+  },
+  {
+   "area": "corte",
+   "regiao": "Norte de Minas",
+   "titulo": "Prepare a silagem antes da seca",
+   "texto": "A Emater-MG lembra que, no Norte de Minas, a silagem é o alimento do gado na estiagem. Dá para ensilar capim-capiaçu, cana-de-açúcar, milho, sorgo e ramas de mandioca. Pique o material para o tamanho ideal de fermentação, compacte bem e faça vários silos pequenos, abertos conforme a demanda. Para pequenas propriedades, o silo cincho custa menos que o trincheira.",
+   "epoca": "Antes e durante a estação seca",
+   "fonte": "Agência Minas, com orientações da Emater-MG",
+   "url": "https://agenciaminas.mg.gov.br/news/pdf/121923.pdf",
+   "data": "03/05/2024"
+  },
+  {
+   "area": "corte",
+   "regiao": "Norte de Minas",
+   "titulo": "Capins que se adaptam ao semiárido mineiro",
+   "texto": "Em testes em Montes Claros, o projeto Forrageiras para o Semiárido (CNA, Embrapa, Faemg Senar e Epamig) viu bom desempenho de Massai, Buffel e Paiaguás: adaptação ao clima, rápida rebrota depois do pastejo e bom ganho de peso diário dos animais. Os resultados ainda são preliminares, então vale conversar com a assistência técnica antes de formar pasto novo.",
+   "epoca": "Planejamento do pasto, antes das águas",
+   "fonte": "CNA Brasil",
+   "url": "https://cnabrasil.org.br/noticias/forrageiras-mostram-alto-desempenho-no-semiarido",
+   "data": "22/01/2026"
   }
  ],
  "artigos": [
@@ -218,6 +248,20 @@
    "fonte": "Embrapa Gado de Leite, Circular Técnica 125",
    "data": "10/2020",
    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1126990/1/CT-125-Adubacao-nitrog-pastagens.pdf"
+  },
+  {
+   "area": "corte",
+   "titulo": "Forrageiras mostram alto desempenho no semiárido",
+   "fonte": "CNA Brasil",
+   "data": "22/01/2026",
+   "url": "https://cnabrasil.org.br/noticias/forrageiras-mostram-alto-desempenho-no-semiarido"
+  },
+  {
+   "area": "feijao",
+   "titulo": "Feijão mineiro: medida sanitária protege lavouras e impulsiona a economia do setor em Minas",
+   "fonte": "Agência Minas",
+   "data": "15/10/2025",
+   "url": "https://www.agenciaminas.mg.gov.br/news/pdf/127902.pdf"
   }
  ]
 }

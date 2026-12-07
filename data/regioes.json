@@ -1,0 +1,53 @@
+{
+ "titulo": "Café nas regiões de Minas",
+ "subtitulo": "Safra 2026, estimativa de setembro",
+ "colunas": [
+  "Região",
+  "Área colhida (ha)",
+  "Produção (mil sacas)",
+  "Parte do estado",
+  "Sacas por hectare"
+ ],
+ "linhas": [
+  [
+   "Sul e Centro-Oeste",
+   "555.472",
+   "15.932,6",
+   "44,76%",
+   "28,7"
+  ],
+  [
+   "Triângulo, Alto Paranaíba e Noroeste (Cerrado Mineiro)",
+   "219.501",
+   "8.899,6",
+   "25,00%",
+   "40,5"
+  ],
+  [
+   "Zona da Mata, Rio Doce e Central",
+   "341.403",
+   "9.673,9",
+   "27,18%",
+   "28,3"
+  ],
+  [
+   "Norte, Jequitinhonha e Mucuri",
+   "31.153",
+   "1.088,5",
+   "3,06%",
+   "34,9"
+  ]
+ ],
+ "total": [
+  "Minas Gerais",
+  "1.147.529",
+  "35.595",
+  "100%",
+  "31,0"
+ ],
+ "nota": "Estimativa da Conab no 3º Levantamento de Café da safra 2026, reproduzida pela Seapa-MG em setembro de 2026. Os valores mudam a cada levantamento.",
+ "fonte": {
+  "t": "Seapa-MG, perfil do café (set/2026), com dados da Conab",
+  "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/agricultura/cafe/perfil_cafe_set_2026_09_28.pdf"
+ }
+}
