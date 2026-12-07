@@ -91,7 +91,8 @@ function noticia(n) {
   var tema = TEMAS[n.tema] || n.categoria || "";
   var meta = [tema, n.regiao, n.fonte, n.data].filter(Boolean).map(esc).join(" · ");
   var why = n.impacto || n.impacto_mg;
-  return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + "</li>";
+  var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
+  return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
 }
 function newsList(items) { return items.length ? items.map(noticia).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 /* Filtros em botões (chips) sobre uma lista */
@@ -412,14 +413,7 @@ function renderWeather(c, w) {
   setText("wx-cond", WMO(w.now.code));
   var st = $("wx-status");
   if (st) { st.textContent = w.live ? "Previsão ao vivo" : "Exemplo da pré-visualização"; st.className = "tag" + (w.live ? " live" : ""); }
-  var al = [];
-  w.days.forEach(function (d, i) {
-    var when = i === 0 ? "Hoje" : (i === 1 ? "Amanhã" : fmtDay.format(d.date));
-    if (d.min <= 1) al.push({ k: "crit", t: "Geada provável · " + when, m: "Mínima prevista de " + Math.round(d.min) + " °C." });
-    else if (d.min <= 3) al.push({ k: "warn", t: "Risco de geada · " + when, m: "Mínima prevista de " + Math.round(d.min) + " °C." });
-    if (d.rain >= 50) al.push({ k: "crit", t: "Chuva muito forte · " + when, m: "Cerca de " + Math.round(d.rain) + " mm previstos." });
-    else if (d.rain >= 30) al.push({ k: "warn", t: "Chuva forte · " + when, m: "Cerca de " + Math.round(d.rain) + " mm previstos." });
-  });
+  var al = computeAlerts(w.days);
   setHtml("alerts", al.length
     ? al.map(function (a) { return '<div class="alert ' + a.k + '"><strong>' + esc(a.t) + "</strong>" + esc(a.m) + "</div>"; }).join("")
     : '<div class="alert ok"><strong>Sem alertas nos próximos 5 dias</strong>Nenhuma geada nem chuva forte prevista.</div>');
@@ -438,6 +432,49 @@ function weatherUnavailable(c) {
   setHtml("alerts", '<div class="alert warn"><strong>Não foi possível obter a previsão</strong>Atualize a página em instantes e consulte o INMET e a Defesa Civil.</div>');
   setHtml("days", "");
 }
+function computeAlerts(days) {
+  var al = [];
+  days.forEach(function (d, i) {
+    var when = i === 0 ? "Hoje" : (i === 1 ? "Amanhã" : fmtDay.format(d.date));
+    if (d.min <= 1) al.push({ k: "crit", t: "Geada provável · " + when, m: "Mínima prevista de " + Math.round(d.min) + " °C." });
+    else if (d.min <= 3) al.push({ k: "warn", t: "Risco de geada · " + when, m: "Mínima prevista de " + Math.round(d.min) + " °C." });
+    if (d.rain >= 50) al.push({ k: "crit", t: "Chuva muito forte · " + when, m: "Cerca de " + Math.round(d.rain) + " mm previstos." });
+    else if (d.rain >= 30) al.push({ k: "warn", t: "Chuva forte · " + when, m: "Cerca de " + Math.round(d.rain) + " mm previstos." });
+  });
+  return al;
+}
+/* Faixa de alerta de clima no topo das páginas (cidade salva; some quando não há alerta) */
+function loadBanner() {
+  var box = $("wx-banner");
+  if (!box || PAGE === "clima") return;
+  var c = current;
+  fetchWeather(c).then(function (w) {
+    var al = computeAlerts(w.days);
+    if (!al.length) { box.hidden = true; return; }
+    al.sort(function (a, b) { return (a.k === "crit" ? 0 : 1) - (b.k === "crit" ? 0 : 1); });
+    var top = al[0], mais = al.length - 1;
+    box.className = "wx-banner " + top.k;
+    box.innerHTML = '<div class="wrap"><span><strong>' + esc(top.t) + " em " + esc(c.n) + ".</strong> " + esc(top.m) + (mais > 0 ? " Mais " + mais + (mais === 1 ? " alerta" : " alertas") + "." : "") + ' <a href="clima.html">Ver previsão</a> · Confirme no INMET e na Defesa Civil.</span></div>';
+    box.hidden = false;
+  }).catch(function () { box.hidden = true; });
+}
+/* Instalar no celular */
+var instalar = null;
+function initInstall() {
+  var box = $("install-box");
+  try { if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
+  if (!box) return;
+  var standalone = window.matchMedia && window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  if (standalone) return;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); instalar = e;
+    box.innerHTML = '<button type="button" class="btn" id="bt-install">Instalar o Prosa do Campo no celular</button>';
+    box.hidden = false;
+    $("bt-install").addEventListener("click", function () { if (!instalar) return; instalar.prompt(); instalar.userChoice.then(function () { instalar = null; box.hidden = true; }); });
+  });
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) { box.innerHTML = 'Para instalar no iPhone: toque em Compartilhar e depois em “Adicionar à Tela de Início”.'; box.hidden = false; }
+}
+
 function saveCity() { try { localStorage.setItem("prosa-cidade", JSON.stringify(current)); } catch (e) {} }
 function loadWeather() {
   var c = current;
@@ -558,6 +595,7 @@ function loadCeasa() {
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
   loadAnuncios();
   loadRegioes();
+  restoreCity(); loadBanner(); initInstall();
   loadCeasa();
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
