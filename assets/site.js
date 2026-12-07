@@ -176,7 +176,8 @@ function loadCotacoes() {
     }
     if (PAGE === "cotacoes") {
       setText("aviso", data.aviso || "");
-      setHtml("panel-agro", data.paineis.map(painel).join(""));
+      setHtml("panel-quadros", data.paineis.map(painel).join(""));
+      if (window.initCotTool) window.initCotTool(data);
       renderDollarTable(data.dolar);
     }
     if (PAGE === "inicio") {
@@ -185,7 +186,7 @@ function loadCotacoes() {
   }).catch(function () {
     setHtml("ticker", "");
     if ($("aviso")) setText("aviso", "Não foi possível carregar as cotações agora. Atualize a página em instantes.");
-    if ($("panel-agro")) setHtml("panel-agro", "");
+    if ($("panel-agro")) setHtml("cot-tool", '<p class="empty">Cotações indisponíveis agora.</p>');
     if ($("cot-tag")) { setText("cot-tag", "Indisponível"); $("cot-tag").className = "tag"; }
     if ($("home-stats")) fail("home-stats", "Preços indisponíveis agora.");
   });

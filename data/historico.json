@@ -1,0 +1,585 @@
+{
+ "atualizadoEm": "2026-12-04T18:11:00-03:00",
+ "series": {
+  "boi-gordo-boi-a-vista-sul-de-minas": {
+   "nome": "Boi à vista · Sul de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     383
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-prazo-30-dias-sul-de-minas": {
+   "nome": "Boi a prazo (30 dias) · Sul de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     387
+    ]
+   ]
+  },
+  "boi-gordo-vaca-gorda-a-vista-sul-de-minas": {
+   "nome": "Vaca gorda à vista · Sul de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     356
+    ],
+    [
+     "2026-12-01",
+     356
+    ],
+    [
+     "2026-12-02",
+     356
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-vista-triangulo": {
+   "nome": "Boi à vista · Triângulo",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     386
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-prazo-30-dias-triangulo": {
+   "nome": "Boi a prazo (30 dias) · Triângulo",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     390
+    ]
+   ]
+  },
+  "boi-gordo-vaca-gorda-a-vista-triangulo": {
+   "nome": "Vaca gorda à vista · Triângulo",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     366
+    ],
+    [
+     "2026-12-01",
+     368
+    ],
+    [
+     "2026-12-02",
+     368
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-vista-belo-horizonte": {
+   "nome": "Boi à vista · Belo Horizonte",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     386
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-prazo-30-dias-belo-horizonte": {
+   "nome": "Boi a prazo (30 dias) · Belo Horizonte",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     390
+    ]
+   ]
+  },
+  "boi-gordo-vaca-gorda-a-vista-belo-horizonte": {
+   "nome": "Vaca gorda à vista · Belo Horizonte",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     371
+    ],
+    [
+     "2026-12-01",
+     371
+    ],
+    [
+     "2026-12-02",
+     371
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-vista-norte-de-minas": {
+   "nome": "Boi à vista · Norte de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     383
+    ]
+   ]
+  },
+  "boi-gordo-boi-a-prazo-30-dias-norte-de-minas": {
+   "nome": "Boi a prazo (30 dias) · Norte de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     387
+    ]
+   ]
+  },
+  "boi-gordo-vaca-gorda-a-vista-norte-de-minas": {
+   "nome": "Vaca gorda à vista · Norte de Minas",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     356
+    ],
+    [
+     "2026-12-01",
+     361
+    ],
+    [
+     "2026-12-02",
+     361
+    ]
+   ]
+  },
+  "boi-gordo-boi-gordo-esalq-b3-sao-paulo-referencia-nacional": {
+   "nome": "Boi gordo Esalq/B3, São Paulo · Referência nacional",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-24",
+     395.45
+    ],
+    [
+     "2026-11-26",
+     396.7
+    ],
+    [
+     "2026-11-27",
+     398.2
+    ],
+    [
+     "2026-11-30",
+     398.1
+    ],
+    [
+     "2026-12-01",
+     397.5
+    ],
+    [
+     "2026-12-02",
+     397.8
+    ],
+    [
+     "2026-12-03",
+     397.7
+    ]
+   ]
+  },
+  "boi-gordo-boi-gordo-contrato-b3-dez-26-referencia-nacional": {
+   "nome": "Boi gordo, contrato B3 dez/26 · Referência nacional",
+   "un": "R$/@",
+   "p": [
+    [
+     "2026-11-25",
+     410
+    ],
+    [
+     "2026-12-01",
+     405.4
+    ],
+    [
+     "2026-12-02",
+     404
+    ]
+   ]
+  },
+  "soja-soja-uberlandia-e-uberaba": {
+   "nome": "Soja · Uberlândia e Uberaba",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-11-25",
+     160
+    ],
+    [
+     "2026-11-26",
+     160
+    ],
+    [
+     "2026-11-27",
+     159
+    ],
+    [
+     "2026-11-30",
+     158
+    ],
+    [
+     "2026-12-01",
+     158
+    ],
+    [
+     "2026-12-02",
+     152.5
+    ],
+    [
+     "2026-12-03",
+     154
+    ],
+    [
+     "2026-12-04",
+     155
+    ]
+   ]
+  },
+  "milho-milho-uberlandia-e-uberaba": {
+   "nome": "Milho · Uberlândia e Uberaba",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-11-25",
+     63
+    ],
+    [
+     "2026-11-26",
+     63
+    ],
+    [
+     "2026-11-27",
+     62.75
+    ],
+    [
+     "2026-11-30",
+     62.75
+    ],
+    [
+     "2026-12-01",
+     62.75
+    ],
+    [
+     "2026-12-02",
+     62.5
+    ],
+    [
+     "2026-12-03",
+     62.5
+    ],
+    [
+     "2026-12-04",
+     62.25
+    ]
+   ]
+  },
+  "feijao-feijao-paracatu-e-unai": {
+   "nome": "Feijão · Paracatu e Unaí",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-11-25",
+     314.74
+    ],
+    [
+     "2026-11-26",
+     316.88
+    ],
+    [
+     "2026-11-27",
+     318.57
+    ],
+    [
+     "2026-11-30",
+     321.67
+    ],
+    [
+     "2026-12-01",
+     327.85
+    ],
+    [
+     "2026-12-02",
+     330.68
+    ],
+    [
+     "2026-12-03",
+     342.66
+    ],
+    [
+     "2026-12-04",
+     340.96
+    ]
+   ]
+  },
+  "frango-frango-minas-gerais": {
+   "nome": "Frango · Minas Gerais",
+   "un": "R$/kg",
+   "p": [
+    [
+     "2026-11-25",
+     5.5
+    ],
+    [
+     "2026-11-26",
+     5.5
+    ],
+    [
+     "2026-11-27",
+     5.5
+    ],
+    [
+     "2026-11-30",
+     5.5
+    ],
+    [
+     "2026-12-01",
+     5.5
+    ],
+    [
+     "2026-12-02",
+     5.5
+    ]
+   ]
+  },
+  "suino-vivo-suino-vivo-minas-gerais": {
+   "nome": "Suíno vivo · Minas Gerais",
+   "un": "R$/kg",
+   "p": [
+    [
+     "2026-11-18",
+     5.77
+    ],
+    [
+     "2026-12-02",
+     5.02
+    ],
+    [
+     "2026-12-03",
+     5.02
+    ]
+   ]
+  },
+  "algodao-em-pluma-algodao-em-pluma-minas-gerais": {
+   "nome": "Algodão em pluma · Minas Gerais",
+   "un": "R$/kg",
+   "p": [
+    [
+     "2026-11-30",
+     9.43
+    ],
+    [
+     "2026-12-01",
+     9.43
+    ],
+    [
+     "2026-12-02",
+     9.43
+    ],
+    [
+     "2026-12-03",
+     9.43
+    ],
+    [
+     "2026-12-04",
+     9.43
+    ]
+   ]
+  },
+  "banana-prata-banana-prata-minas-gerais": {
+   "nome": "Banana prata · Minas Gerais",
+   "un": "R$/kg",
+   "p": [
+    [
+     "2026-11-25",
+     3.5
+    ],
+    [
+     "2026-11-26",
+     4
+    ],
+    [
+     "2026-11-30",
+     4
+    ],
+    [
+     "2026-12-01",
+     4
+    ],
+    [
+     "2026-12-02",
+     4
+    ],
+    [
+     "2026-12-03",
+     4.5
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-guaxupe-cooxupe": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Guaxupé (Cooxupé)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-03",
+     1732
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-pocos-de-caldas-cafepocos": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Poços de Caldas (CaféPoços)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1650
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-varginha-minasul": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Varginha (Minasul)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-03",
+     1700
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-machado-coopama": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Machado (Coopama)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1660
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-campos-gerais-coopercam": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Campos Gerais (Coopercam)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1655
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-araguari-coocacer": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Araguari (Coocacer)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-03",
+     1750
+    ]
+   ]
+  },
+  "cafe-arabica-tipo-6-bebida-dura-bica-corrida-patrocinio-expocaccer": {
+   "nome": "Arábica tipo 6, bebida dura (bica corrida) · Patrocínio (Expocaccer)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1690
+    ]
+   ]
+  },
+  "cafe-cereja-descascado-pocos-de-caldas-cafepocos": {
+   "nome": "Cereja descascado · Poços de Caldas (CaféPoços)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-03",
+     1810
+    ]
+   ]
+  },
+  "cafe-cereja-descascado-guaxupe-cooxupe": {
+   "nome": "Cereja descascado · Guaxupé (Cooxupé)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-03",
+     1795
+    ]
+   ]
+  },
+  "cafe-cereja-descascado-varginha-minasul": {
+   "nome": "Cereja descascado · Varginha (Minasul)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1750
+    ]
+   ]
+  },
+  "cafe-cereja-descascado-patrocinio-expocaccer": {
+   "nome": "Cereja descascado · Patrocínio (Expocaccer)",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-12-02",
+     1725
+    ]
+   ]
+  },
+  "cafe-arabica-cepea-esalq-referencia-nacional": {
+   "nome": "Arábica Cepea/Esalq · Referência nacional",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-11-23",
+     1692.77
+    ],
+    [
+     "2026-11-26",
+     1665.87
+    ],
+    [
+     "2026-11-27",
+     1668.99
+    ],
+    [
+     "2026-12-01",
+     1636.34
+    ],
+    [
+     "2026-12-02",
+     1626.26
+    ],
+    [
+     "2026-12-03",
+     1625.26
+    ]
+   ]
+  },
+  "cafe-robusta-conilon-cepea-referencia-nacional": {
+   "nome": "Robusta (conilon) Cepea · Referência nacional",
+   "un": "R$/saca",
+   "p": [
+    [
+     "2026-11-18",
+     957.74
+    ],
+    [
+     "2026-12-02",
+     871.97
+    ],
+    [
+     "2026-12-03",
+     874.66
+    ]
+   ]
+  }
+ }
+}

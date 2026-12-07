@@ -59,3 +59,19 @@ Em 27/11 as atualizações rodaram, mas deixaram soja, milho, feijão e frango c
 5. Na execução do meio-dia, se a página de hoje ainda não saiu, use a do último dia útil. Na do fim do dia, procure de novo a de hoje antes de desistir.
 6. Se o valor da página for diferente do que está no arquivo, ele deve ser atualizado, mesmo que a diferença seja pequena. Só deixe como está se a página realmente trouxer a mesma data e os mesmos números.
 7. No resumo final, diga quais itens ficaram com data antiga e por quê.
+
+## Histórico de preços (página Cotações)
+
+A página Cotações monta a tabela de preços direto de `data/cotacoes.json` (arquivo `assets/flatten.js`) e mostra o histórico a partir de `data/historico.json`.
+
+Depois de editar `data/cotacoes.json`, e antes do commit, rode na pasta do repositório:
+
+    node tools/gerar-historico.js
+
+O comando acrescenta ao `data/historico.json` os preços que têm data (nunca apaga pontos antigos). Esse é o único outro arquivo, além dos três de dados, que deve entrar no commit. Não edite o `historico.json` à mão.
+
+Para a tabela e o histórico funcionarem, mantenha em `cotacoes.json`:
+- os títulos dos quadros começando com Boi, Leite, Grãos, Outros, Café e Hortifrúti;
+- a ordem e as colunas dos blocos de cada quadro, como estão hoje;
+- as datas de cada preço no formato dd/mm (na coluna Data, no texto "em dd/mm" ou no fim da legenda "cooperativa · dd/mm" do café);
+- o texto do preço só com o número em formato brasileiro (por exemplo 1.732,00), sem "R$".

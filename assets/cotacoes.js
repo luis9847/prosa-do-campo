@@ -1,0 +1,236 @@
+/* Página Cotações: filtros, tabela por data, agrupar por produto, histórico, favoritos e tutorial. */
+(function () {
+  var rows = [], hist = { series: {} }, aba = "lista", favs = [];
+  var CUL_ORDEM = ["Boi gordo", "Café", "Soja", "Milho", "Feijão", "Leite", "Frango", "Suíno vivo", "Algodão em pluma", "Banana prata", "Hortifrúti"];
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function safe(u) { return typeof u === "string" && u.indexOf("https://") === 0 ? u : ""; }
+  function br(isoStr) { var m = String(isoStr || "").match(/^(\d{4})-(\d{2})-(\d{2})$/); return m ? m[3] + "/" + m[2] + "/" + m[1] : ""; }
+  function brCurto(isoStr) { var m = String(isoStr || "").match(/^\d{4}-(\d{2})-(\d{2})$/); return m ? m[2] + "/" + m[1] : ""; }
+  function money(v) { return v == null ? "" : v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 3 }); }
+  function load() { try { favs = JSON.parse(localStorage.getItem("prosa-favs") || "[]"); if (!Array.isArray(favs)) favs = []; } catch (e) { favs = []; } }
+  function save() { try { localStorage.setItem("prosa-favs", JSON.stringify(favs)); } catch (e) {} }
+  function culOrder(c) { var i = CUL_ORDEM.indexOf(c); return i < 0 ? 99 : i; }
+  function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+
+  function shell() {
+    $("cot-tool").innerHTML =
+      '<div class="cot-bar"><div class="cot-tabs" role="tablist" aria-label="Lista ou favoritos">' +
+      '<button type="button" id="cab-lista" role="tab" aria-selected="true">Lista</button>' +
+      '<button type="button" id="cab-favs" role="tab" aria-selected="false">★ Favoritos <span id="favs-n"></span></button></div>' +
+      '<div class="cot-acts"><button type="button" class="ghost" id="bt-como">? Como usar</button>' +
+      '<a class="ghost" id="bt-wa" target="_blank" rel="noopener">WhatsApp</a>' +
+      '<button type="button" class="ghost" id="bt-share">Compartilhar</button></div></div>' +
+      '<div class="cot-filters" id="cot-filters">' +
+      '<fieldset id="f-prod"><legend>Cultura e produto</legend><select id="f-cultura" aria-label="Cultura"></select><select id="f-produto" aria-label="Produto"></select></fieldset>' +
+      '<fieldset id="f-local"><legend>Estado e cidade</legend><select id="f-estado" aria-label="Estado"></select><select id="f-praca" aria-label="Cidade ou praça"></select></fieldset>' +
+      '<fieldset id="f-per"><legend>Período</legend><label>De <input type="date" id="f-de"></label><label>Até <input type="date" id="f-ate"></label></fieldset>' +
+      '<label class="switch" id="f-group"><input type="checkbox" id="f-agrupar"><span class="sw"></span> Agrupar por produto</label></div>' +
+      '<div id="cot-table"></div><p class="sub cot-fontes" id="cot-fontes"></p>';
+  }
+
+  function opts(sel, list, first, cur) {
+    sel.innerHTML = '<option value="">' + esc(first) + "</option>" + list.map(function (x) { return '<option value="' + esc(x[0]) + '"' + (x[0] === cur ? " selected" : "") + ">" + esc(x[1]) + "</option>"; }).join("");
+  }
+  function fill() {
+    var cul = $("f-cultura").value, prod = $("f-produto").value, est = $("f-estado").value, pr = $("f-praca").value;
+    var culs = uniq(rows.map(function (r) { return r.cultura; })).sort(function (a, b) { return culOrder(a) - culOrder(b) || a.localeCompare(b); });
+    opts($("f-cultura"), culs.map(function (c) { return [c, c]; }), "Todas as culturas", cul);
+    var rc = rows.filter(function (r) { return !cul || r.cultura === cul; });
+    var prods = uniq(rc.map(function (r) { return r.produto; }));
+    opts($("f-produto"), prods.map(function (c) { return [c, c]; }), cul ? "Todos de " + cul : "Todos os produtos", prods.indexOf(prod) >= 0 ? prod : "");
+    opts($("f-estado"), [["MG", "Minas Gerais"], ["BR", "Referências de fora de Minas"]], "Todos os estados", est);
+    var rp = rc.filter(function (r) { return (!est || r.uf === est) && (!$("f-produto").value || r.produto === $("f-produto").value); });
+    var pracas = uniq(rp.map(function (r) { return r.praca; })).sort();
+    opts($("f-praca"), pracas.map(function (c) { return [c, c]; }), "Todas as praças", pracas.indexOf(pr) >= 0 ? pr : "");
+  }
+  function filtered() {
+    var cul = $("f-cultura").value, prod = $("f-produto").value, est = $("f-estado").value, pr = $("f-praca").value, de = $("f-de").value, ate = $("f-ate").value;
+    return rows.filter(function (r) {
+      if (aba === "favs") return favs.indexOf(r.id) >= 0;
+      if (cul && r.cultura !== cul) return false;
+      if (prod && r.produto !== prod) return false;
+      if (est && r.uf !== est) return false;
+      if (pr && r.praca !== pr) return false;
+      if (r.iso) { if (de && r.iso < de) return false; if (ate && r.iso > ate) return false; }
+      return true;
+    }).sort(function (a, b) {
+      return (b.iso || "0") < (a.iso || "0") ? -1 : (b.iso || "0") > (a.iso || "0") ? 1 : culOrder(a.cultura) - culOrder(b.cultura) || a.produto.localeCompare(b.produto) || a.praca.localeCompare(b.praca);
+    });
+  }
+  function varHtml(v) { return v && v.t ? '<span class="' + (v.k === "up" ? "up" : v.k === "down" ? "down" : "") + '">' + esc(v.t) + "</span>" : '<span class="dt">—</span>'; }
+  function precoHtml(r) { return '<strong>' + esc(r.precoTxt || "—") + "</strong>"; }
+  function btns(r) {
+    var on = favs.indexOf(r.id) >= 0, ver = hist.series[r.id] && hist.series[r.id].p.length;
+    return '<td class="c-star"><button type="button" class="star' + (on ? " on" : "") + '" data-fav="' + esc(r.id) + '" aria-pressed="' + on + '" aria-label="' + (on ? "Tirar dos favoritos: " : "Marcar como favorito: ") + esc(r.produto + ", " + r.praca) + '">' + (on ? "★" : "☆") + "</button></td>";
+  }
+  function verBtn(r) { return '<td class="c-ver"><button type="button" class="hbtn" data-hist="' + esc(r.id) + '">Histórico</button></td>'; }
+  function lista(rs) {
+    if (!rs.length) return '<p class="empty">' + (aba === "favs" ? "Você ainda não marcou nenhum favorito. Toque na estrela de uma cotação para guardá-la aqui." : "Nenhuma cotação com esses filtros. Tente ampliar o período ou limpar a cultura.") + "</p>";
+    var h = '<div class="scroll"><table class="cot"><thead><tr><th class="c-star"></th><th>Produto</th><th>Praça</th><th class="num">Preço</th><th class="num">Variação</th><th>Atualização</th><th class="ver">Ver</th></tr></thead><tbody>', last = "__";
+    rs.forEach(function (r) {
+      var g = r.iso ? br(r.iso) : "Referências mensais e semanais";
+      if (g !== last) { h += '<tr class="grp"><td colspan="7">' + esc(g) + "</td></tr>"; last = g; }
+      h += "<tr>" + btns(r) + '<td class="c-prod">' + esc(r.produto) + '<span class="unit">' + esc(r.unidade) + "</span></td><td>" + esc(r.praca) + "</td><td class=\"val\">" + precoHtml(r) + "</td><td class=\"vr\">" + varHtml(r.vari) + "</td><td class=\"dt\">" + esc(r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>" + verBtn(r) + "</tr>";
+    });
+    return h + "</tbody></table></div>";
+  }
+  function agrupado(rs) {
+    if (!rs.length) return lista(rs);
+    var porProd = {}, ordem = [];
+    rs.forEach(function (r) { var k = r.cultura + "|" + r.produto; if (!porProd[k]) { porProd[k] = []; ordem.push(k); } porProd[k].push(r); });
+    return ordem.map(function (k) {
+      var lst = porProd[k].slice().sort(function (a, b) { return a.praca.localeCompare(b.praca); });
+      var datas = [];
+      lst.forEach(function (r) { var s = hist.series[r.id]; if (s) s.p.forEach(function (x) { if (datas.indexOf(x[0]) < 0) datas.push(x[0]); }); });
+      datas.sort().reverse(); datas = datas.slice(0, 5);
+      var semHist = !datas.length;
+      var h = '<h3 class="grp-t">' + esc(lst[0].produto) + (lst[0].cultura !== lst[0].produto ? ' <span class="sub">' + esc(lst[0].cultura) + "</span>" : "") + '<span class="unit"> ' + esc(lst[0].unidade) + '</span></h3><div class="scroll"><table class="cot"><thead><tr><th class="c-star"></th><th>Praça</th>';
+      h += semHist ? "<th class=\"num\">Preço</th><th>Atualização</th>" : datas.map(function (d) { return "<th class=\"num\">" + esc(brCurto(d)) + "</th>"; }).join("");
+      h += "<th class=\"ver\">Ver</th></tr></thead><tbody>";
+      lst.forEach(function (r) {
+        var s = hist.series[r.id], mapa = {}; if (s) s.p.forEach(function (x) { mapa[x[0]] = x[1]; });
+        h += "<tr>" + btns(r) + "<td>" + esc(r.praca) + "</td>";
+        if (semHist) h += '<td class="val"><strong>' + esc(r.precoTxt) + '</strong></td><td class="dt">' + esc(r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>";
+        else h += datas.map(function (d) { return '<td class="val">' + (mapa[d] != null ? esc(money(mapa[d])) : '<span class="dt">—</span>') + "</td>"; }).join("");
+        h += verBtn(r) + "</tr>";
+      });
+      return h + "</tbody></table></div>";
+    }).join("");
+  }
+  function render() {
+    fill();
+    var rs = filtered();
+    $("cot-table").innerHTML = $("f-agrupar").checked && aba === "lista" ? agrupado(rs) : lista(rs);
+    var fs = [], seen = {};
+    rs.forEach(function (r) { r.fontes.forEach(function (f) { var u = safe(f.u); if (u && !seen[u]) { seen[u] = 1; fs.push('<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(f.t) + "</a>"); } }); });
+    $("cot-fontes").innerHTML = fs.join(" · ");
+    $("favs-n").textContent = favs.length ? "(" + favs.length + ")" : "";
+    $("cab-lista").setAttribute("aria-selected", aba === "lista"); $("cab-favs").setAttribute("aria-selected", aba === "favs");
+    $("cot-filters").hidden = aba === "favs";
+  }
+
+  /* Histórico */
+  function fechar() { var m = $("hist-modal"); if (m) m.remove(); document.removeEventListener("keydown", escKey); }
+  function escKey(e) { if (e.key === "Escape") fechar(); }
+  function grafico(p) {
+    var W = 560, H = 200, L = 52, R = 12, T = 14, B = 28;
+    var vs = p.map(function (x) { return x[1]; }), mn = Math.min.apply(null, vs), mx = Math.max.apply(null, vs);
+    if (mn === mx) { mn -= 1; mx += 1; }
+    var pad = (mx - mn) * 0.15; mn -= pad; mx += pad;
+    function X(i) { return L + (p.length === 1 ? (W - L - R) / 2 : i * (W - L - R) / (p.length - 1)); }
+    function Y(v) { return T + (mx - v) / (mx - mn) * (H - T - B); }
+    var pts = p.map(function (x, i) { return X(i).toFixed(1) + "," + Y(x[1]).toFixed(1); }).join(" ");
+    var s = '<svg viewBox="0 0 ' + W + " " + H + '" class="hchart" role="img" aria-label="Gráfico do histórico de preços">';
+    [0, 0.5, 1].forEach(function (f) { var v = mn + (mx - mn) * f, y = Y(v); s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '" class="gl"/><text x="' + (L - 6) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end" class="gt">' + esc(money(Math.round(v * 100) / 100)) + "</text>"; });
+    if (p.length > 1) s += '<polyline points="' + pts + '" class="gline"/>';
+    p.forEach(function (x, i) { s += '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(x[1]).toFixed(1) + '" r="3.5" class="gdot"/>'; });
+    s += '<text x="' + L + '" y="' + (H - 8) + '" class="gt">' + esc(brCurto(p[0][0])) + '</text><text x="' + (W - R) + '" y="' + (H - 8) + '" text-anchor="end" class="gt">' + esc(brCurto(p[p.length - 1][0])) + "</text></svg>";
+    return s;
+  }
+  function abrirHist(id) {
+    fechar();
+    var r = rows.filter(function (x) { return x.id === id; })[0], s = hist.series[id];
+    if (!r) return;
+    var p = s ? s.p : [], desde = null;
+    Object.keys(hist.series).forEach(function (k) { hist.series[k].p.forEach(function (x) { if (!desde || x[0] < desde) desde = x[0]; }); });
+    var corpo = p.length ? grafico(p) + '<div class="scroll"><table class="cot"><thead><tr><th>Data</th><th>Preço (' + esc(r.unidade) + ')</th></tr></thead><tbody>' + p.slice().reverse().map(function (x) { return "<tr><td>" + esc(br(x[0])) + '</td><td class="val"><strong>' + esc(money(x[1])) + "</strong></td></tr>"; }).join("") + "</tbody></table></div>"
+      : '<p class="empty">Este preço ainda não tem data exata, como os valores mensais ou semanais. Quando houver registros diários, o histórico aparece aqui.</p>';
+    var d = document.createElement("div");
+    d.id = "hist-modal"; d.className = "modal-ov"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Histórico de preços");
+    d.innerHTML = '<div class="modal"><button type="button" class="x" aria-label="Fechar">×</button><h3>' + esc(r.produto) + '</h3><p class="sub">' + esc(r.praca) + " · " + esc(r.unidade) + "</p>" + corpo + '<p class="sub">Histórico guardado pelo Prosa do Campo a cada atualização' + (desde ? ', desde ' + esc(br(desde)) : '') + '. Não é uma série oficial.</p></div>';
+    d.addEventListener("click", function (e) { if (e.target === d || e.target.className === "x") fechar(); });
+    document.body.appendChild(d); document.addEventListener("keydown", escKey);
+    d.querySelector(".x").focus();
+  }
+
+  /* Tutorial */
+  var PASSOS = [
+    { sel: ".cot-bar", t: "Passeio pelas cotações", x: "Um guia rápido dos filtros e da tabela. Dá para pular a qualquer momento e rever depois em “Como usar”." },
+    { sel: "#f-prod", t: "Cultura e produto", x: "Escolha a cultura, como café ou boi gordo, e depois o produto. A tabela muda na hora, sem botão." },
+    { sel: "#f-local", t: "Estado e cidade", x: "Veja só Minas Gerais ou as referências de fora do estado, e escolha a cidade ou região que você acompanha." },
+    { sel: "#f-per", t: "Período", x: "Limite as cotações pela data do preço. Valores mensais e semanais, como leite e hortifrúti, aparecem sempre." },
+    { sel: "#f-group", t: "Agrupar por produto", x: "Ligado, cada produto ganha a própria tabela, com os últimos dias lado a lado. Desligado, os preços vêm em uma lista única." },
+    { sel: "#cot-table thead", t: "Preços por dia", x: "As linhas são separadas pela data da cotação. A coluna Atualização repete o dia de cada preço." },
+    { sel: "#cot-table .hbtn", t: "Histórico", x: "Abre um gráfico com os preços que o Prosa do Campo foi registrando a cada atualização." },
+    { sel: "#cot-table .star", t: "Favoritos", x: "Toque na estrela para guardar a praça. Ela fica salva neste aparelho e aparece na aba Favoritos." },
+    { sel: ".cot-tabs", t: "Lista e favoritos", x: "Alterne entre todas as cotações e as que você marcou. Para rever este passeio, toque em “Como usar”." }
+  ];
+  var tour = null;
+  function fimTour() { if (tour) { tour.remove(); tour = null; } window.removeEventListener("resize", posTour); document.removeEventListener("keydown", tourKey); try { localStorage.setItem("prosa-cot-tour", "1"); } catch (e) {} }
+  function tourKey(e) { if (e.key === "Escape") fimTour(); }
+  var passo = 0;
+  function posTour() {
+    if (!tour) return;
+    var alvo = document.querySelector(PASSOS[passo].sel) || $("cot-tool"), r = alvo.getBoundingClientRect();
+    var hl = tour.querySelector(".tour-hl"), pop = tour.querySelector(".tour-pop");
+    hl.style.cssText = "top:" + (r.top - 6) + "px;left:" + (r.left - 6) + "px;width:" + (r.width + 12) + "px;height:" + (r.height + 12) + "px";
+    var pw = Math.min(340, window.innerWidth - 24), ph = pop.offsetHeight;
+    var abaixo = r.bottom + 14 + ph < window.innerHeight;
+    var top = abaixo ? r.bottom + 14 : Math.max(12, r.top - ph - 14);
+    var left = Math.min(Math.max(12, r.left), window.innerWidth - pw - 12);
+    pop.style.cssText = "width:" + pw + "px;top:" + top + "px;left:" + left + "px";
+  }
+  function mostraPasso() {
+    var P = PASSOS[passo], alvo = document.querySelector(P.sel) || $("cot-tool");
+    alvo.scrollIntoView({ block: "center", behavior: "auto" });
+    var pop = tour.querySelector(".tour-pop");
+    pop.innerHTML = "<h4>" + esc(P.t) + "</h4><p>" + esc(P.x) + '</p><div class="tour-n">' + (passo + 1) + " de " + PASSOS.length + '</div><div class="tour-b"><button type="button" class="lnk" data-t="pular">Pular tutorial</button><button type="button" class="ghost" data-t="voltar"' + (passo === 0 ? " disabled" : "") + '>Voltar</button><button type="button" class="btn" data-t="prox">' + (passo === PASSOS.length - 1 ? "Entendi" : "Próximo") + "</button></div>";
+    posTour();
+    pop.querySelector('[data-t="prox"]').focus({ preventScroll: true });
+  }
+  function iniciarTour() {
+    if (tour) fimTour();
+    $("f-agrupar").checked = false; aba = "lista"; render();
+    passo = 0;
+    tour = document.createElement("div"); tour.className = "tour";
+    tour.innerHTML = '<div class="tour-hl"></div><div class="tour-pop" role="dialog" aria-label="Tutorial das cotações"></div>';
+    tour.addEventListener("click", function (e) {
+      var a = e.target.getAttribute && e.target.getAttribute("data-t");
+      if (a === "pular") fimTour();
+      else if (a === "voltar") { passo = Math.max(0, passo - 1); mostraPasso(); }
+      else if (a === "prox") { if (passo >= PASSOS.length - 1) fimTour(); else { passo++; mostraPasso(); } }
+    });
+    document.body.appendChild(tour);
+    window.addEventListener("resize", posTour); document.addEventListener("keydown", tourKey);
+    mostraPasso();
+  }
+
+  function ligar() {
+    var ids = ["f-cultura", "f-produto", "f-estado", "f-praca", "f-de", "f-ate", "f-agrupar"];
+    ids.forEach(function (i) { $(i).addEventListener("change", function () {
+      if (i === "f-cultura") { $("f-produto").value = ""; $("f-praca").value = ""; }
+      if (i === "f-produto" || i === "f-estado") $("f-praca").value = "";
+      render();
+    }); });
+    $("cab-lista").addEventListener("click", function () { aba = "lista"; render(); });
+    $("cab-favs").addEventListener("click", function () { aba = "favs"; render(); });
+    $("bt-como").addEventListener("click", iniciarTour);
+    var url = location.href.split("#")[0];
+    $("bt-wa").href = "https://wa.me/?text=" + encodeURIComponent("Cotações do campo em Minas Gerais, no Prosa do Campo: " + url);
+    $("bt-share").addEventListener("click", function () {
+      var b = $("bt-share");
+      if (navigator.share) { navigator.share({ title: "Prosa do Campo · Cotações", url: url }).catch(function () {}); return; }
+      try { navigator.clipboard.writeText(url).then(function () { b.textContent = "Link copiado"; setTimeout(function () { b.textContent = "Compartilhar"; }, 2000); }, function () {}); } catch (e) {}
+    });
+    $("cot-table").addEventListener("click", function (e) {
+      var f = e.target.closest && e.target.closest("[data-fav]"), h = e.target.closest && e.target.closest("[data-hist]");
+      if (f) { var id = f.getAttribute("data-fav"), i = favs.indexOf(id); if (i >= 0) favs.splice(i, 1); else favs.push(id); save(); render(); }
+      if (h) abrirHist(h.getAttribute("data-hist"));
+    });
+  }
+
+  window.initCotTool = function (data) {
+    if (!$("cot-tool") || typeof window.flattenCotacoes !== "function") return;
+    load();
+    rows = window.flattenCotacoes(data);
+    shell();
+    var hoje = new Date(), ini = new Date(hoje.getTime() - 60 * 86400000);
+    function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+    $("f-de").value = iso(ini); $("f-ate").value = iso(hoje);
+    ligar(); render();
+    fetch("data/historico.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (h) { hist = h && h.series ? h : { series: {} }; render(); }).catch(function () {});
+    var visto = false; try { visto = localStorage.getItem("prosa-cot-tour") === "1"; } catch (e) {}
+    if (!visto && !location.hash) setTimeout(iniciarTour, 800);
+  };
+})();
