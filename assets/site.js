@@ -292,16 +292,15 @@ function loadDicas() {
 
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
 var adTopPronto = false, adSecaoPronta = false, adGadoOk = false;
-/* Em Dicas do campo, os anúncios do Meu Gado só aparecem nas áreas de gado (corte, recria e leite) */
+/* Em Dicas do campo, a seção de anúncios do Meu Gado só aparece nas áreas de gado (corte, recria e leite) */
 function anuncioDicas(area) {
   adGadoOk = area === "corte" || area === "recria" || area === "leite";
   aplicaAnuncios();
 }
 function aplicaAnuncios() {
-  var libera = PAGE === "dicas" ? adGadoOk : true;
   var a = $("ad-top"), s = $("meu-gado");
-  if (a && adTopPronto) a.hidden = !libera;
-  if (s && adSecaoPronta) s.hidden = !libera;
+  if (a && adTopPronto) a.hidden = false; /* a faixa do cabeçalho fica em todas as páginas */
+  if (s && adSecaoPronta) s.hidden = !adGadoOk;
 }
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
