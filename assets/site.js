@@ -96,13 +96,14 @@ function noticia(n) {
 }
 function newsList(items) { return items.length ? items.map(noticia).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 /* Filtros em botões (chips) sobre uma lista */
-function chipFilter(chipsId, listId, items, keyFn, labels, renderFn) {
+function chipFilter(chipsId, listId, items, keyFn, labels, renderFn, onSel) {
   var box = $(chipsId), list = $(listId);
   if (!box || !list) return;
   var keys = [], seen = {};
   items.forEach(function (n) { var k = keyFn(n); if (k && !seen[k]) { seen[k] = 1; keys.push(k); } });
   function draw(sel) {
     list.innerHTML = renderFn(sel === "todas" ? items : items.filter(function (n) { return keyFn(n) === sel; }));
+    if (onSel) onSel(sel);
     Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel ? "true" : "false"); });
   }
   box.innerHTML = ['todas'].concat(keys).map(function (k) { return '<button type="button" data-k="' + esc(k) + '" aria-pressed="false">' + esc(k === "todas" ? "Todas" : (labels[k] || k)) + "</button>"; }).join("");
@@ -223,7 +224,7 @@ function dualFilter(temaId, regId, listId, items) {
   function marca(box, tipo) { if (box) Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel[tipo] ? "true" : "false"); }); }
   function draw() {
     list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }));
-    marca(bt, "t"); marca(br, "r"); anuncioNoticias(sel.t);
+    marca(bt, "t"); marca(br, "r");
   }
   var regs = chaves(function (n) { return n.regiao; }).sort(function (a, b) { return a === "Brasil" ? 1 : b === "Brasil" ? -1 : a === "Minas Gerais" ? -1 : b === "Minas Gerais" ? 1 : a.localeCompare(b); });
   monta(bt, "t", chaves(function (n) { return n.tema; }), TEMAS, "Todos os temas");
@@ -276,7 +277,7 @@ function loadDicas() {
     if (PAGE === "dicas") {
       var st = stampText(d.atualizadoEm);
       if (st) setText("dicas-stamp", "Atualizado em " + st.text);
-      chipFilter("dicas-chips", "dicas-list", dicas, function (x) { return x.area || x.cultura; }, AREAS, function (l) { return l.length ? l.map(dicaCard).join("") : '<p class="sub">Nenhuma dica neste filtro.</p>'; });
+      chipFilter("dicas-chips", "dicas-list", dicas, function (x) { return x.area || x.cultura; }, AREAS, function (l) { return l.length ? l.map(dicaCard).join("") : '<p class="sub">Nenhuma dica neste filtro.</p>'; }, anuncioDicas);
       setHtml("artigos-lav", artigos.filter(function (a) { return AREA_GRUPOS.lavoura.indexOf(a.area || a.cultura) >= 0; }).map(artigoLi).join("") || '<li class="sub">Sem leituras no momento.</li>');
       setHtml("artigos-pec", artigos.filter(function (a) { return AREA_GRUPOS.pecuaria.indexOf(a.area || a.cultura) >= 0; }).map(artigoLi).join("") || '<li class="sub">Sem leituras no momento.</li>');
     }
@@ -290,11 +291,17 @@ function loadDicas() {
 }
 
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
-var adTopPronto = false, adNoticiasOk = false;
-function anuncioNoticias(tema) {
-  adNoticiasOk = tema === "boi" || tema === "leite";
-  var a = $("ad-top");
-  if (a && adTopPronto) a.hidden = !adNoticiasOk;
+var adTopPronto = false, adSecaoPronta = false, adGadoOk = false;
+/* Em Dicas do campo, os anúncios do Meu Gado só aparecem nas áreas de gado (corte, recria e leite) */
+function anuncioDicas(area) {
+  adGadoOk = area === "corte" || area === "recria" || area === "leite";
+  aplicaAnuncios();
+}
+function aplicaAnuncios() {
+  var libera = PAGE === "dicas" ? adGadoOk : true;
+  var a = $("ad-top"), s = $("meu-gado");
+  if (a && adTopPronto) a.hidden = !libera;
+  if (s && adSecaoPronta) s.hidden = !libera;
 }
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
@@ -302,8 +309,7 @@ function loadAnuncios() {
     if (t && safeUrl(t.url) && $("ad-top")) {
       setHtml("ad-top", '<a class="ad-banner wrap" href="' + esc(safeUrl(t.url)) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
       adTopPronto = true;
-      /* Na página de Notícias o anúncio só aparece nos temas de gado (boi e leite) */
-      $("ad-top").hidden = PAGE === "noticias" ? !adNoticiasOk : false;
+      aplicaAnuncios();
     }
     var cards = (d.cards || []).filter(function (c) { return safeUrl(c.url); });
     if (!cards.length || !$("meu-gado")) return;
@@ -312,7 +318,8 @@ function loadAnuncios() {
     }).join(""));
     var x = d.destaque;
     if (x && safeUrl(x.url)) setHtml("ads-destaque", '<div class="ad-wide"><div><div class="meta">Anúncio · ' + esc(d.marca || "Meu Gado") + "</div><h3>" + esc(x.titulo) + "</h3><p>" + esc(x.texto) + '</p></div><a class="btn" href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="sponsored noopener">' + esc(x.botao) + "</a></div>");
-    $("meu-gado").hidden = false;
+    adSecaoPronta = true;
+    aplicaAnuncios();
   }).catch(function () {});
 }
 
