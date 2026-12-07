@@ -108,6 +108,12 @@ section > header h2 { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.0
 /* Clima */
 .weather { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; min-width: 0; }
+.giro-apresentacao { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px; }
+.giro-apresentacao video { display: block; width: 100%; max-width: 270px; height: auto; aspect-ratio: 9 / 16; border-radius: 8px; background: #111; }
+.giro-texto { flex: 1 1 260px; min-width: 0; }
+.giro-texto h3 { margin-top: 16px; font-size: 1.4rem; }
+.giro-texto p { margin: 12px 0; }
+.giro-texto summary { cursor: pointer; font-weight: 600; }
 .now .temp { font-family: var(--font-display); font-size: 3.4rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
 .now .cond { color: var(--muted); margin-top: 4px; }
 .now .place { font-weight: 600; margin-bottom: 8px; }
