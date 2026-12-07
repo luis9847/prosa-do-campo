@@ -382,3 +382,6 @@ svg.spark { display: block; color: var(--accent); }
 .share { margin-top: 6px; font-size: 0.85rem; }
 .share a.wa { color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
 .share a.wa:hover { color: var(--accent); border-color: var(--accent); }
+
+.h-logo { display: flex; align-items: center; gap: 10px; }
+.h-logo img { width: 44px; height: 44px; border-radius: 50%; flex: none; }
