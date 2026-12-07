@@ -59,7 +59,8 @@ function bloco(b) {
 /* Cartão de preço da página inicial: o quê, onde, quanto e de quando */
 var UNIDADES = { "R$/@": "por arroba", "R$/sc": "por saca", "R$/litro": "por litro", "R$/kg": "por kg" };
 function statLabel(k) {
-  return /^Boi\b/.test(k) && !/à vista/i.test(k) ? k.replace(/^Boi\s*/, "Boi à vista · ") : k;
+  if (/^Boi Minas/i.test(k)) return "Boi gordo · média de Minas";
+  return /^Boi Sul de Minas/i.test(k) ? "Boi à vista · Sul de Minas" : k;
 }
 function statData(d) {
   d = String(d || "");
@@ -313,9 +314,29 @@ var CITIES = [
   { n: "Governador Valadares", lat: -18.85, lon: -41.95, g: "Vale do Rio Doce" },
   { n: "Juiz de Fora", lat: -21.76, lon: -43.35, g: "Zona da Mata" },
   { n: "Manhuaçu", lat: -20.26, lon: -42.03, g: "Zona da Mata" },
+  { n: "Araxá", lat: -19.59, lon: -46.94, g: "Alto Paranaíba" },
+  { n: "Ituiutaba", lat: -18.97, lon: -49.46, g: "Triângulo" },
+  { n: "Frutal", lat: -20.03, lon: -48.94, g: "Triângulo" },
+  { n: "Formiga", lat: -20.46, lon: -45.43, g: "Centro-Oeste" },
+  { n: "Oliveira", lat: -20.70, lon: -44.83, g: "Centro-Oeste" },
+  { n: "Pará de Minas", lat: -19.86, lon: -44.61, g: "Centro-Oeste" },
+  { n: "Sete Lagoas", lat: -19.46, lon: -44.25, g: "Região Central" },
+  { n: "Curvelo", lat: -18.76, lon: -44.43, g: "Região Central" },
+  { n: "Itabira", lat: -19.62, lon: -43.23, g: "Região Central" },
+  { n: "Conselheiro Lafaiete", lat: -20.66, lon: -43.79, g: "Região Central" },
+  { n: "Barbacena", lat: -21.23, lon: -43.77, g: "Campo das Vertentes" },
+  { n: "Viçosa", lat: -20.75, lon: -42.88, g: "Zona da Mata" },
+  { n: "Muriaé", lat: -21.13, lon: -42.37, g: "Zona da Mata" },
+  { n: "Ponte Nova", lat: -20.41, lon: -42.91, g: "Zona da Mata" },
+  { n: "Ipatinga", lat: -19.47, lon: -42.54, g: "Vale do Aço" },
+  { n: "Pirapora", lat: -17.35, lon: -44.94, g: "Norte de Minas" },
+  { n: "Janaúba", lat: -15.80, lon: -43.31, g: "Norte de Minas" },
+  { n: "Diamantina", lat: -18.24, lon: -43.60, g: "Jequitinhonha e Mucuri" },
+  { n: "Teófilo Otoni", lat: -17.86, lon: -41.51, g: "Jequitinhonha e Mucuri" },
+  { n: "Almenara", lat: -16.18, lon: -40.69, g: "Jequitinhonha e Mucuri" },
   { n: "Belo Horizonte", lat: -19.92, lon: -43.94, g: "Região Central" }
 ];
-var current = CITIES.filter(function (c) { return c.n === "Varginha"; })[0];
+var current = CITIES.filter(function (c) { return c.n === "Belo Horizonte"; })[0];
 var WMO = function (c) {
   if (c === 0) return "Céu limpo";
   if (c <= 2) return "Poucas nuvens";

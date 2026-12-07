@@ -39,11 +39,12 @@
           if (t.indexOf("boi") === 0) {
             if (bi === 0) {
               var base = txt(l[4]);
-              [[1, "Boi à vista"], [2, "Boi a prazo (30 dias)"], [3, "Vaca gorda à vista"]].forEach(function (x) {
+              var media = /^Média de Minas/.test(txt(l[0]));
+              [[1, media ? "Boi gordo (média de Minas)" : "Boi à vista"], [2, "Boi a prazo (30 dias)"], [3, "Vaca gorda à vista"]].forEach(function (x) {
                 var c = l[x[0]], v = num(txt(c));
                 if (v == null) return;
                 var dt = sub(c) || base;
-                add({ cultura: "Boi gordo", produto: x[1], praca: txt(l[0]), unidade: "R$/@", preco: v, precoTxt: txt(c), vari: { t: "", k: "" }, dataTxt: (dt.match(/\d{2}\/\d{2}/) || [""])[0], iso: iso(dt, ref), fontes: fontes });
+                add({ cultura: "Boi gordo", produto: x[1], praca: media ? "Minas Gerais" : txt(l[0]), unidade: "R$/@", preco: v, precoTxt: txt(c), vari: { t: "", k: "" }, dataTxt: (dt.match(/\d{2}\/\d{2}/) || [""])[0], iso: iso(dt, ref), fontes: fontes });
               });
             } else if (bi === 1) {
               add({ cultura: "Boi gordo", produto: "Boi à vista (faixa de negócios)", praca: txt(l[0]).replace(/ \(faixa de negócios\)/, ""), unidade: "R$/@", preco: null, precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]), iso: iso(txt(l[3]), ref), fontes: fontes });

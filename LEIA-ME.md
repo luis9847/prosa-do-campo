@@ -1,6 +1,6 @@
 # Prosa do Campo
 
-Site de notícias, clima e cotações do campo para Minas Gerais, com foco no Sul de Minas.
+Site de notícias, clima e cotações do campo para Minas Gerais, para todo o estado de Minas Gerais.
 
 ## O que tem na pasta
 

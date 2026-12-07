@@ -13,6 +13,59 @@
   function culOrder(c) { var i = CUL_ORDEM.indexOf(c); return i < 0 ? 99 : i; }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
 
+
+  /* Caixa de seleção com busca (cultura, produto, estado e praça) */
+  var abertos = [];
+  function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function fechaTodos(exc) { abertos.forEach(function (c) { if (c !== exc) c.close(); }); }
+  document.addEventListener("click", function (e) { abertos.forEach(function (c) { if (!c.root.contains(e.target)) c.close(); }); });
+  function Combo(id, rotulo, busca, onChange) {
+    var root = $(id), self = this, opts = [], first = "", value = "", q = "", limite = 8, ativo = -1;
+    self.root = root;
+    root.classList.add("cb");
+    root.innerHTML = '<button type="button" class="cb-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="' + esc(rotulo) + '"><span class="cb-val"></span><span class="cb-chev" aria-hidden="true">⌄</span></button>' +
+      '<div class="cb-pop" hidden><div class="cb-search"><input type="search" autocomplete="off" placeholder="' + esc(busca) + '" aria-label="' + esc(busca) + '"></div><ul class="cb-list" role="listbox"></ul></div>';
+    var btn = root.querySelector(".cb-btn"), pop = root.querySelector(".cb-pop"), inp = root.querySelector("input"), ul = root.querySelector(".cb-list");
+    function rotuloAtual() { var o = opts.filter(function (x) { return x.v === value; })[0]; return o ? o.t : first; }
+    function pinta() { root.querySelector(".cb-val").textContent = rotuloAtual(); }
+    function item(o, v) { return '<li role="option" class="cb-op' + (o.v === value ? " sel" : "") + '" data-v="' + esc(o.v) + '" aria-selected="' + (o.v === value) + '"><span>' + esc(o.t) + (o.s ? ' <em>(' + esc(o.s) + ")</em>" : "") + "</span>" + (o.v === value ? '<b aria-hidden="true">✓</b>' : "") + "</li>"; }
+    function lista() {
+      var todos = [{ v: "", t: first }], h = "", mais = 0;
+      var nq = norm(q.trim());
+      var base = opts.filter(function (o) { return !nq || norm(o.t + " " + (o.s || "")).indexOf(nq) >= 0; });
+      if (!nq) h += item(todos[0]);
+      if (!nq && base.some(function (o) { return o.pop; })) h += '<li class="cb-gr" role="presentation">Mais procurados</li>' + base.filter(function (o) { return o.pop; }).map(item).join("") + '<li class="cb-gr" role="presentation">Todos</li>';
+      var rest = base;
+      var mostrar = rest.slice(0, limite); mais = rest.length - mostrar.length;
+      h += mostrar.map(item).join("");
+      if (mais > 0) h += '<li class="cb-mais" role="presentation"><button type="button">Ver mais (' + mais + " restantes)</button></li>";
+      if (!base.length) h += '<li class="cb-vazio" role="presentation">Nenhum resultado para “' + esc(q) + "”</li>";
+      ul.innerHTML = h; ativo = -1;
+    }
+    function ops() { return ul.querySelectorAll(".cb-op"); }
+    function foco(i) { var o = ops(); if (!o.length) return; ativo = (i + o.length) % o.length; for (var k = 0; k < o.length; k++) o[k].classList.toggle("on", k === ativo); o[ativo].scrollIntoView({ block: "nearest" }); }
+    self.open = function () { fechaTodos(self); q = ""; inp.value = ""; limite = 8; lista(); pop.hidden = false; btn.setAttribute("aria-expanded", "true"); if (opts.length > 6) inp.focus({ preventScroll: true }); abertos.indexOf(self) < 0 && abertos.push(self); };
+    self.close = function () { if (pop.hidden) return; pop.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+    self.get = function () { return value; };
+    self.set = function (v) { value = v; pinta(); };
+    self.setOptions = function (list, firstLabel, cur) { opts = list; first = firstLabel; value = list.some(function (o) { return o.v === cur; }) ? cur : ""; pinta(); root.classList.toggle("sem-busca", list.length <= 6); };
+    function escolhe(v) { value = v; pinta(); self.close(); btn.focus(); onChange(v); }
+    btn.addEventListener("click", function () { if (pop.hidden) self.open(); else self.close(); });
+    inp.addEventListener("input", function () { q = inp.value; limite = q ? 30 : 8; lista(); });
+    ul.addEventListener("click", function (e) {
+      var li = e.target.closest && e.target.closest(".cb-op"), m = e.target.closest && e.target.closest(".cb-mais button");
+      if (li) escolhe(li.getAttribute("data-v"));
+      else if (m) { limite = 9999; lista(); }
+    });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { if (!pop.hidden) { self.close(); btn.focus(); e.stopPropagation(); } }
+      else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (pop.hidden) self.open(); foco(ativo + (e.key === "ArrowDown" ? 1 : -1)); }
+      else if (e.key === "Enter" && !pop.hidden && ativo >= 0) { e.preventDefault(); escolhe(ops()[ativo].getAttribute("data-v")); }
+    });
+    pinta();
+  }
+  var C = {};
+
   function shell() {
     $("cot-tool").innerHTML =
       '<div class="cot-bar"><div class="cot-tabs" role="tablist" aria-label="Lista ou favoritos">' +
@@ -22,30 +75,30 @@
       '<a class="ghost" id="bt-wa" target="_blank" rel="noopener">WhatsApp</a>' +
       '<button type="button" class="ghost" id="bt-share">Compartilhar</button></div></div>' +
       '<div class="cot-filters" id="cot-filters">' +
-      '<fieldset id="f-prod"><legend>Cultura e produto</legend><select id="f-cultura" aria-label="Cultura"></select><select id="f-produto" aria-label="Produto"></select></fieldset>' +
-      '<fieldset id="f-local"><legend>Estado e cidade</legend><select id="f-estado" aria-label="Estado"></select><select id="f-praca" aria-label="Cidade ou praça"></select></fieldset>' +
+      '<fieldset id="f-prod"><legend>Cultura e produto</legend><div id="f-cultura"></div><div id="f-produto"></div></fieldset>' +
+      '<fieldset id="f-local"><legend>Estado e cidade</legend><div id="f-estado"></div><div id="f-praca"></div></fieldset>' +
       '<fieldset id="f-per"><legend>Período</legend><label>De <input type="date" id="f-de"></label><label>Até <input type="date" id="f-ate"></label></fieldset>' +
       '<label class="switch" id="f-group"><input type="checkbox" id="f-agrupar"><span class="sw"></span> Agrupar por produto</label></div>' +
       '<div id="cot-table"></div><p class="sub cot-fontes" id="cot-fontes"></p>';
   }
 
-  function opts(sel, list, first, cur) {
-    sel.innerHTML = '<option value="">' + esc(first) + "</option>" + list.map(function (x) { return '<option value="' + esc(x[0]) + '"' + (x[0] === cur ? " selected" : "") + ">" + esc(x[1]) + "</option>"; }).join("");
-  }
+  var CUL_POP = ["Boi gordo", "Café", "Soja", "Milho", "Feijão", "Leite"];
+  var PROD_POP = ["Soja", "Milho", "Boi à vista", "Arábica tipo 6, bebida dura (bica corrida)", "Feijão", "Boi gordo (média de Minas)", "Frango"];
   function fill() {
-    var cul = $("f-cultura").value, prod = $("f-produto").value, est = $("f-estado").value, pr = $("f-praca").value;
+    var cul = C.cultura.get(), prod = C.produto.get(), est = C.estado.get(), pr = C.praca.get();
     var culs = uniq(rows.map(function (r) { return r.cultura; })).sort(function (a, b) { return culOrder(a) - culOrder(b) || a.localeCompare(b); });
-    opts($("f-cultura"), culs.map(function (c) { return [c, c]; }), "Todas as culturas", cul);
+    C.cultura.setOptions(culs.map(function (c) { return { v: c, t: c, pop: CUL_POP.indexOf(c) >= 0 }; }), "Todas as culturas", cul);
     var rc = rows.filter(function (r) { return !cul || r.cultura === cul; });
     var prods = uniq(rc.map(function (r) { return r.produto; }));
-    opts($("f-produto"), prods.map(function (c) { return [c, c]; }), cul ? "Todos de " + cul : "Todos os produtos", prods.indexOf(prod) >= 0 ? prod : "");
-    opts($("f-estado"), [["MG", "Minas Gerais"], ["BR", "Referências de fora de Minas"]], "Todos os estados", est);
-    var rp = rc.filter(function (r) { return (!est || r.uf === est) && (!$("f-produto").value || r.produto === $("f-produto").value); });
+    var info = {}; rc.forEach(function (r) { info[r.produto] = r.cultura; });
+    C.produto.setOptions(prods.map(function (p) { return { v: p, t: p, s: !cul && info[p] !== p ? info[p] : "", pop: !cul && PROD_POP.indexOf(p) >= 0 }; }), cul ? "Todos de " + cul : "Todos os produtos", prod);
+    C.estado.setOptions([{ v: "MG", t: "Minas Gerais" }, { v: "BR", t: "Referências de fora de Minas" }], "Todos os estados", est);
+    var rp = rc.filter(function (r) { return (!C.estado.get() || r.uf === C.estado.get()) && (!C.produto.get() || r.produto === C.produto.get()); });
     var pracas = uniq(rp.map(function (r) { return r.praca; })).sort();
-    opts($("f-praca"), pracas.map(function (c) { return [c, c]; }), "Todas as praças", pracas.indexOf(pr) >= 0 ? pr : "");
+    C.praca.setOptions(pracas.map(function (p) { return { v: p, t: p }; }), "Todas as praças", pr);
   }
   function filtered() {
-    var cul = $("f-cultura").value, prod = $("f-produto").value, est = $("f-estado").value, pr = $("f-praca").value, de = $("f-de").value, ate = $("f-ate").value;
+    var cul = C.cultura.get(), prod = C.produto.get(), est = C.estado.get(), pr = C.praca.get(), de = $("f-de").value, ate = $("f-ate").value;
     return rows.filter(function (r) {
       if (aba === "favs") return favs.indexOf(r.id) >= 0;
       if (cul && r.cultura !== cul) return false;
@@ -197,12 +250,11 @@
   }
 
   function ligar() {
-    var ids = ["f-cultura", "f-produto", "f-estado", "f-praca", "f-de", "f-ate", "f-agrupar"];
-    ids.forEach(function (i) { $(i).addEventListener("change", function () {
-      if (i === "f-cultura") { $("f-produto").value = ""; $("f-praca").value = ""; }
-      if (i === "f-produto" || i === "f-estado") $("f-praca").value = "";
-      render();
-    }); });
+    C.cultura = new Combo("f-cultura", "Cultura", "Buscar cultura…", function () { C.produto.set(""); C.praca.set(""); render(); });
+    C.produto = new Combo("f-produto", "Produto", "Buscar produto…", function () { C.praca.set(""); render(); });
+    C.estado = new Combo("f-estado", "Estado", "Buscar estado…", function () { C.praca.set(""); render(); });
+    C.praca = new Combo("f-praca", "Cidade ou praça", "Buscar cidade ou praça…", function () { render(); });
+    ["f-de", "f-ate", "f-agrupar"].forEach(function (i) { $(i).addEventListener("change", render); });
     $("cab-lista").addEventListener("click", function () { aba = "lista"; render(); });
     $("cab-favs").addEventListener("click", function () { aba = "favs"; render(); });
     $("bt-como").addEventListener("click", iniciarTour);

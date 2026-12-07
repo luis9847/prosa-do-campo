@@ -75,3 +75,11 @@ Para a tabela e o histórico funcionarem, mantenha em `cotacoes.json`:
 - a ordem e as colunas dos blocos de cada quadro, como estão hoje;
 - as datas de cada preço no formato dd/mm (na coluna Data, no texto "em dd/mm" ou no fim da legenda "cooperativa · dd/mm" do café);
 - o texto do preço só com o número em formato brasileiro (por exemplo 1.732,00), sem "R$".
+
+## Cobertura: todo o estado de Minas Gerais (desde 07/12/2026)
+
+O site cobre o estado inteiro, não só o Sul de Minas. Em cada atualização:
+- Procure preços, notícias e alertas de todas as regiões (Sul de Minas, Triângulo, Alto Paranaíba, Noroeste, Norte de Minas, Zona da Mata, Vale do Rio Doce, Centro-Oeste e Região Central), sem dar preferência a uma delas.
+- Notícias: de 15 a 25 itens em `noticias.json` e de 8 a 12 em `clima.json`. Use `regiao` com o nome da região da notícia, ou `Minas Gerais` quando valer para o estado todo.
+- Boi gordo: mantenha as praças da tabela e, quando achar, a linha "Média de Minas (Safras & Mercado)" (primeira posição da faixa rolante: "Boi Minas (média)"). Não chame de "à vista" um valor cuja fonte não diga a modalidade.
+- Café, grãos e leite: acrescente praças de outras regiões (por exemplo Triângulo e Alto Paranaíba, Zona da Mata e Cerrado Mineiro) quando a fonte trouxer preço de Minas com data.
