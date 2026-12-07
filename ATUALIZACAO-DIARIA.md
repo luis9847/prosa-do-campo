@@ -73,4 +73,4 @@ Para mostrar a diferença em reais, preencha também `comparacao` no item do tic
 ## Decisões do dono do site
 - Logo: fica a atual (07/12/2026). Não trocar logo, ícones do app nem favicon.
 - Chat: descartado. Não propor nem criar botão ou convite de chat.
-- Giro do Campo (07/12/2026): seção removida da capa por decisão do dono. O vídeo do Davi foi preservado nos ativos para possível retomada futura com vídeos reais de fazendeiros. A publicação semanal continua pausada.
+- Giro do Campo (07/12/2026): seção removida da capa por decisão do dono. O vídeo do Davi foi preservado nos ativos para possível retomada futura com vídeos reais de fazendeiros. A publicação semanal continua pausada.\n- Fonte de notícias diárias: priorizar a editoria Agro do O TEMPO (`https://www.otempo.com.br/agro`) e complementar com notícias oficiais da Seapa-MG (`https://www.mg.gov.br/agricultura`).
