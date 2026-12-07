@@ -254,3 +254,23 @@ nav.sections .links a[aria-current="page"] { color: var(--accent); font-weight: 
 .ad-wide h3 { font-size: 1.15rem; margin: 4px 0 6px; }
 .ad-wide p { margin: 0; }
 @media (min-width: 761px) { .cardgrid.ads { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Banner do Meu Gado no topo de todas as páginas */
+.ad-top { background: var(--surface); border-bottom: 1px solid var(--line); }
+.ad-banner { display: flex; align-items: center; gap: 16px; padding-block: 0; height: 128px; color: var(--ink); text-decoration: none; overflow: hidden; }
+.ad-banner:hover { color: var(--ink); }
+.ad-logo { flex: none; width: 96px; height: 96px; margin-block: 8px; }
+.ad-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding-block: 10px; }
+.ad-lab { font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.ad-txt strong { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.1; }
+.ad-sub { font-size: 0.9rem; color: var(--muted); }
+.ad-txt .btn { margin-top: 4px; }
+.ad-photo { flex: none; align-self: stretch; height: 100%; width: 38%; max-width: 420px; object-fit: cover; object-position: center 55%; margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px))); -webkit-mask-image: linear-gradient(to right, transparent, #000 22%); mask-image: linear-gradient(to right, transparent, #000 22%); }
+@media (max-width: 640px) {
+  .ad-banner { gap: 10px; height: 92px; }
+  .ad-logo { width: 56px; height: 56px; margin-block: 6px; }
+  .ad-txt strong { font-size: 1rem; }
+  .ad-sub { display: none; }
+  .ad-txt .btn { padding: 5px 10px; font-size: 0.8rem; }
+  .ad-photo { width: 34%; }
+}

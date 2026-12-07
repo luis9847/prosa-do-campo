@@ -251,6 +251,11 @@ function loadDicas() {
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
+    var t = d.topo;
+    if (t && safeUrl(t.url) && $("ad-top")) {
+      setHtml("ad-top", '<a class="ad-banner wrap" href="' + esc(safeUrl(t.url)) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
+      $("ad-top").hidden = false;
+    }
     var cards = (d.cards || []).filter(function (c) { return safeUrl(c.url); });
     if (!cards.length || !$("meu-gado")) return;
     setHtml("ads-cards", cards.map(function (c) {
@@ -470,7 +475,7 @@ function initTabs() {
   if (PAGE === "inicio" || PAGE === "noticias" || PAGE === "cotacoes") loadNoticias();
   if (PAGE === "inicio" || PAGE === "clima") loadClimaDados();
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
-  if (PAGE === "dicas") loadAnuncios();
+  loadAnuncios();
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
 })();
