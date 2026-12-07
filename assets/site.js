@@ -60,6 +60,7 @@ function bloco(b) {
 var UNIDADES = { "R$/@": "por arroba", "R$/sc": "por saca", "R$/litro": "por litro", "R$/kg": "por kg" };
 function statLabel(k) {
   if (/^Boi Minas/i.test(k)) return "Boi gordo · média de Minas";
+  if (/^Caf. Guaxup/i.test(k)) return "Café arábica · Guaxupé";
   return /^Boi Sul de Minas/i.test(k) ? "Boi à vista · Sul de Minas" : k;
 }
 function statData(d) {
@@ -71,10 +72,21 @@ function statData(d) {
   var data = m[1] + "/" + m[2];
   return { txt: (/fech/.test(d) ? "Fechamento em " : "Última cotação em ") + data, old: dias >= 4 };
 }
+/* Início: só quatro destaques (boi, leite, soja e café); as demais praças ficam em Cotações */
+var ICONES = { boi: "🐂", leite: "🥛", soja: "🌱", milho: "🌽", cafe: "☕", feijao: "🫘", frango: "🍗" };
+function iconeDe(k) {
+  if (/^Boi/i.test(k)) return ICONES.boi; if (/^Leite/i.test(k)) return ICONES.leite; if (/^Soja/i.test(k)) return ICONES.soja;
+  if (/^Milho/i.test(k)) return ICONES.milho; if (/^Caf/i.test(k)) return ICONES.cafe; if (/^Feij/i.test(k)) return ICONES.feijao; if (/^Frango/i.test(k)) return ICONES.frango; return "";
+}
+function destaquesHome(t) {
+  var pick = [/^Boi Minas/i, /^Leite/i, /^Soja/i, /^Caf/i], out = [];
+  pick.forEach(function (re) { var x = t.filter(function (y) { return re.test(y.k); })[0]; if (x && out.indexOf(x) < 0) out.push(x); });
+  return out.length >= 2 ? out : t.slice(0, 4);
+}
 function statCard(t) {
   var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
   var dd = statData(t.d), un = UNIDADES[t.u] || t.u;
-  return '<div class="stat"><div class="k">' + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div></div>";
+  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div></div>";
 }
 function painel(p) {
   var h = '<div class="panel q' + (p.wide ? " wide" : "") + '"><h3><span class="ttl"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true">' + (ICONS[p.icone] || "") + "</svg>" + esc(p.titulo) + "</span>" + (p.sub ? ' <span class="sub">' + esc(p.sub) + "</span>" : "") + "</h3>";
@@ -94,7 +106,7 @@ function noticia(n) {
   var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
   return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
 }
-function newsList(items) { return items.length ? items.map(noticia).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
+function newsList(items, lead) { return items.length ? items.map(function (n, i) { var h = noticia(n); return lead && i === 0 ? h.replace("<li>", '<li class="lead">') : h; }).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 /* Filtros em botões (chips) sobre uma lista */
 function chipFilter(chipsId, listId, items, keyFn, labels, renderFn, onSel) {
   var box = $(chipsId), list = $(listId);
@@ -184,7 +196,7 @@ function loadCotacoes() {
       renderDollarTable(data.dolar);
     }
     if (PAGE === "inicio") {
-      setHtml("home-stats", data.ticker.map(statCard).join(""));
+      setHtml("home-stats", destaquesHome(data.ticker).map(statCard).join(""));
     }
   }).catch(function () {
     setHtml("ticker", "");
@@ -201,7 +213,7 @@ function loadNoticias() {
     var itens = (d.itens || []).slice().sort(byDateDesc);
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
-    if (PAGE === "inicio") setHtml("home-news", newsList(itens.slice(0, 6)));
+    if (PAGE === "inicio") setHtml("home-news", newsList(itens.slice(0, 6), true));
     if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
@@ -223,7 +235,7 @@ function dualFilter(temaId, regId, listId, items) {
   }
   function marca(box, tipo) { if (box) Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel[tipo] ? "true" : "false"); }); }
   function draw() {
-    list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }));
+    list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }), sel.t === "todas" && sel.r === "todas");
     marca(bt, "t"); marca(br, "r");
   }
   var regs = chaves(function (n) { return n.regiao; }).sort(function (a, b) { return a === "Brasil" ? 1 : b === "Brasil" ? -1 : a === "Minas Gerais" ? -1 : b === "Minas Gerais" ? 1 : a.localeCompare(b); });
@@ -237,7 +249,8 @@ function loadRegioes() {
   if (PAGE !== "inicio" || !$("regioes")) return;
   getJson("data/regioes.json").then(function (d) {
     if (!d || !d.linhas || !d.colunas) return;
-    var h = '<h3>' + esc(d.titulo) + '</h3><div class="scroll"><table class="regt"><thead><tr>' + d.colunas.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+    var barras = d.linhas.slice().sort(function (a, b) { return parseFloat(String(b[3]).replace(",", ".")) - parseFloat(String(a[3]).replace(",", ".")); }).map(function (l) { var pc = parseFloat(String(l[3]).replace("%", "").replace(",", ".")); return isFinite(pc) ? '<div class="bar-row"><span class="bar-l">' + esc(l[0]) + '</span><span class="bar-t"><span class="bar-f" style="width:' + Math.max(2, pc) + '%"></span></span><span class="bar-v">' + esc(l[3]) + "</span></div>" : ""; }).join("");
+    var h = '<h3>' + esc(d.titulo) + '</h3><div class="bars" role="img" aria-label="Participação de cada região na produção de café de Minas">' + barras + '</div><div class="scroll"><table class="regt"><thead><tr>' + d.colunas.map(function (c, i) { return "<th" + (i ? ' class="num"' : "") + ">" + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       d.linhas.map(function (l) { return "<tr>" + l.map(function (c, i) { return "<td" + (i ? ' class="val"' : "") + ">" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") +
       (d.total ? '<tr class="tot">' + d.total.map(function (c, i) { return "<td" + (i ? ' class="val"' : "") + ">" + esc(c) + "</td>"; }).join("") + "</tr>" : "") + "</tbody></table></div>";
     h += '<p class="sub" style="margin:10px 0 0">' + esc(d.nota || "") + (d.fonte ? " Fonte: " + link(d.fonte.t, d.fonte.u) + "." : "") + "</p>";
@@ -390,6 +403,10 @@ var CITIES = [
   { n: "Belo Horizonte", lat: -19.92, lon: -43.94, g: "Região Central" }
 ];
 var current = CITIES.filter(function (c) { return c.n === "Belo Horizonte"; })[0];
+function wmoIcon(c) {
+  if (c === 0) return "☀️"; if (c <= 2) return "⛅"; if (c === 3) return "☁️"; if (c === 45 || c === 48) return "🌫️";
+  if (c >= 51 && c <= 57) return "🌦️"; if (c >= 61 && c <= 67) return "🌧️"; if (c >= 80 && c <= 82) return "🌦️"; if (c >= 95) return "⛈️"; return "🌤️";
+}
 var WMO = function (c) {
   if (c === 0) return "Céu limpo";
   if (c <= 2) return "Poucas nuvens";
@@ -408,11 +425,11 @@ function sampleWeather() {
 }
 function fetchWeather(c) {
   var url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
-    "&current=temperature_2m,weather_code&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,weather_code&timezone=America%2FSao_Paulo&forecast_days=5";
+    "&current=temperature_2m,weather_code&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,precipitation_probability_max,weather_code&timezone=America%2FSao_Paulo&forecast_days=5";
   return fetch(url).then(function (r) { if (!r.ok) throw new Error("http"); return r.json(); }).then(function (j) {
     var days = j.daily.time.map(function (s, i) {
       var p = s.split("-");
-      return { date: new Date(+p[0], +p[1] - 1, +p[2]), min: j.daily.temperature_2m_min[i], max: j.daily.temperature_2m_max[i], rain: j.daily.precipitation_sum[i], code: j.daily.weather_code[i] };
+      return { date: new Date(+p[0], +p[1] - 1, +p[2]), min: j.daily.temperature_2m_min[i], max: j.daily.temperature_2m_max[i], rain: j.daily.precipitation_sum[i], prob: j.daily.precipitation_probability_max ? j.daily.precipitation_probability_max[i] : null, code: j.daily.weather_code[i] };
     });
     return { now: { temp: j.current.temperature_2m, code: j.current.weather_code }, days: days, live: true };
   });
@@ -424,7 +441,8 @@ function placeHtml(c) {
 function renderWeather(c, w) {
   setHtml("wx-place", placeHtml(c));
   setText("wx-temp", Math.round(w.now.temp) + " °C");
-  setText("wx-cond", WMO(w.now.code));
+  var p0 = w.days[0] && w.days[0].prob != null ? " · chance de chuva hoje: " + Math.round(w.days[0].prob) + "%" : "";
+  setHtml("wx-cond", '<span class="wx-ic" aria-hidden="true">' + wmoIcon(w.now.code) + "</span> " + esc(WMO(w.now.code) + p0));
   var st = $("wx-status");
   if (st) { st.textContent = w.live ? "Previsão ao vivo" : "Exemplo da pré-visualização"; st.className = "tag" + (w.live ? " live" : ""); }
   var al = computeAlerts(w.days);
@@ -434,8 +452,8 @@ function renderWeather(c, w) {
   setHtml("days", w.days.map(function (d, i) {
     var cls = "day" + (d.min <= 3 ? " frost" : "") + (d.rain >= 30 ? " heavy" : "");
     var name = i === 0 ? "Hoje" : fmtDay.format(d.date).replace(".", "");
-    return '<div class="' + cls + '"><div class="dn">' + esc(name) + '</div><div class="dc">' + esc(WMO(d.code)) +
-      '</div><div class="mm"><span>' + Math.round(d.min) + "°</span> / " + Math.round(d.max) + '°</div><div class="rain">' + Math.round(d.rain) + " mm</div></div>";
+    return '<div class="' + cls + '"><div class="dn">' + esc(name) + '</div><div class="wx-ic" aria-hidden="true">' + wmoIcon(d.code) + '</div><div class="dc">' + esc(WMO(d.code)) +
+      '</div><div class="mm"><span>' + Math.round(d.min) + "°</span> / " + Math.round(d.max) + '°</div><div class="rain">' + Math.round(d.rain) + " mm" + (d.prob != null ? " · " + Math.round(d.prob) + "%" : "") + "</div></div>";
   }).join(""));
 }
 function weatherUnavailable(c) {
