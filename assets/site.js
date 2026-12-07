@@ -101,7 +101,8 @@ function painel(p) {
 /* Notícias: item com tema, fonte, data e por que importa */
 function noticia(n) {
   var tema = TEMAS[n.tema] || n.categoria || "";
-  var meta = [tema, n.regiao, n.fonte, n.data].filter(Boolean).map(esc).join(" · ");
+  var val = n.validade && !isNaN(Date.parse(n.validade)) ? "válido até " + new Date(n.validade).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }).replace(",", "") : "";
+  var meta = [tema, n.regiao, n.fonte, n.data, val].filter(Boolean).map(esc).join(" · ");
   var why = n.impacto || n.impacto_mg;
   var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
   return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
@@ -210,7 +211,8 @@ function loadCotacoes() {
 /* Notícias do mercado */
 function loadNoticias() {
   getJson("data/noticias.json").then(function (d) {
-    var itens = (d.itens || []).slice().sort(byDateDesc);
+    var agora = Date.now();
+    var itens = (d.itens || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
     if (PAGE === "inicio") setHtml("home-news", newsList(itens.slice(0, 6), true));
@@ -263,7 +265,8 @@ function loadRegioes() {
 /* Notícias do clima e links oficiais */
 function loadClimaDados() {
   getJson("data/clima.json").then(function (d) {
-    var itens = (d.noticias || []).slice().sort(byDateDesc);
+    var agora = Date.now();
+    var itens = (d.noticias || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
     if (PAGE === "inicio") setHtml("home-clima-news", newsList(itens.slice(0, 3)));
     if (PAGE === "clima") {
       chipFilter("clima-chips", "clima-news", itens, function (n) { return n.regiao; }, {}, newsList);

@@ -1,114 +1,119 @@
 {
- "atualizadoEm": "2026-12-04T18:11:00-03:00",
- "noticias": [
-  {
-   "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
-   "fonte": "Terra do Mandu",
-   "data": "04/12/2026",
-   "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
-  },
-  {
-   "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
-   "fonte": "Climatempo",
-   "data": "04/12/2026",
-   "url": "https://www.climatempo.com.br/noticia/sudeste/sao-paulo-e-minas-gerais-em-alerta-de-perigo-para-os-proximos-dias",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "A previsão aponta o domingo (06) como o dia mais crítico, com possibilidade de mais de 100 mm no sul de Minas e risco de alagamentos e deslizamentos."
-  },
-  {
-   "titulo": "Alerta amarelo: tempestade e granizo podem atingir 657 cidades de MG; Muzambinho está na lista",
-   "fonte": "Muzambinho.com",
-   "data": "04/12/2026",
-   "url": "https://muzambinho.com.br/2026/12/04/alerta-amarelo-tempestade-e-granizo-podem-atingir-657-cidades-de-mg-muzambinho-esta-na-lista/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "O aviso do Inmet vale até as 23h59 de 04/12, inclui o Sul e Sudoeste de Minas e prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo."
-  },
-  {
-   "titulo": "Chuva pode atingir rodovias do Sul de Minas com acumulados de até 86 mm no domingo, alerta EPR",
-   "fonte": "Sul de Minas Online",
-   "data": "04/12/2026",
-   "url": "https://www.suldeminasonline.com.br/noticia/19974/cidades/chuva-pode-atingir-rodovias-do-sul-de-minas-com-acumulados-de-ate-86-mm-no-domingo-alerta-epr.html",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "A previsão das concessionárias aponta os maiores volumes no domingo (06), com destaque para Congonhal, Pouso Alegre e Muzambinho."
-  },
-  {
-   "titulo": "Inmet emite alerta de tempestade para 657 cidades de Minas nesta sexta; veja regiões",
-   "fonte": "O Tempo",
-   "data": "04/12/2026",
-   "url": "https://www.otempo.com.br/brasil/2026/12/4/inmet-emite-alerta-de-tempestade-para-657-cidades-de-minas-nesta-sexta-4-veja-regioes",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "O alerta amarelo de 04/12 abrange 14 regiões mineiras, com risco de chuva forte, rajadas de vento e granizo."
-  },
-  {
-   "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
-   "fonte": "Terra do Mandu",
-   "data": "03/12/2026",
-   "url": "https://terradomandu.com.br/index.php/2026/12/03/frente-fria-reforca-zcas-e-traz-novos-temporais-granizo-e-ventos-fortes-ao-sul-de-minas/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "Alerta laranja do Inmet no Sul de Minas prevê até 100 mm no dia, ventos de até 100 km/h e granizo isolado, com o Rio Sapucaí já acima da cota de atenção em Pouso Alegre."
-  },
-  {
-   "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
-   "fonte": "Metrópoles",
-   "data": "02/12/2026",
-   "url": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes",
-   "tema": "chuva",
-   "regiao": "Minas Gerais",
-   "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
-  },
-  {
-   "titulo": "Chuvas deixam desalojados, destroem imóveis e provocam alagamentos em oito cidades",
-   "fonte": "Terra do Mandu",
-   "data": "01/12/2026",
-   "url": "https://terradomandu.com.br/index.php/2026/12/01/chuvas-deixam-desalojados-destroem-imoveis-e-provocam-alagamentos-em-oito-cidades/",
-   "tema": "chuva",
-   "regiao": "Sul de Minas",
-   "impacto": "A chuva de 30/11 destruiu pontes rurais e alagou estradas em cidades do Sul de Minas como Ipuiúna, Cristina e Consolação, o que afeta o acesso a propriedades."
-  },
-  {
-   "titulo": "Inmet prevê dezembro de calor extremo e mais chuvas em MG",
-   "fonte": "Poços Já",
-   "data": "01/12/2026",
-   "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/01/inmet-preve-dezembro-calor-chuvas-mg/",
-   "tema": "calor",
-   "regiao": "Sul de Minas",
-   "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
+  "atualizadoEm": "2026-12-04T18:11:00-03:00",
+  "noticias": [
+    {
+      "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
+      "fonte": "Terra do Mandu",
+      "data": "04/12/2026",
+      "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
+    },
+    {
+      "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
+      "fonte": "Climatempo",
+      "data": "04/12/2026",
+      "url": "https://www.climatempo.com.br/noticia/sudeste/sao-paulo-e-minas-gerais-em-alerta-de-perigo-para-os-proximos-dias",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "A previsão aponta o domingo (06) como o dia mais crítico, com possibilidade de mais de 100 mm no sul de Minas e risco de alagamentos e deslizamentos.",
+      "validade": "2026-12-06T23:59:00-03:00"
+    },
+    {
+      "titulo": "Alerta amarelo: tempestade e granizo podem atingir 657 cidades de MG; Muzambinho está na lista",
+      "fonte": "Muzambinho.com",
+      "data": "04/12/2026",
+      "url": "https://muzambinho.com.br/2026/12/04/alerta-amarelo-tempestade-e-granizo-podem-atingir-657-cidades-de-mg-muzambinho-esta-na-lista/",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "O aviso do Inmet vale até as 23h59 de 04/12, inclui o Sul e Sudoeste de Minas e prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo.",
+      "validade": "2026-12-04T23:59:00-03:00"
+    },
+    {
+      "titulo": "Chuva pode atingir rodovias do Sul de Minas com acumulados de até 86 mm no domingo, alerta EPR",
+      "fonte": "Sul de Minas Online",
+      "data": "04/12/2026",
+      "url": "https://www.suldeminasonline.com.br/noticia/19974/cidades/chuva-pode-atingir-rodovias-do-sul-de-minas-com-acumulados-de-ate-86-mm-no-domingo-alerta-epr.html",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "A previsão das concessionárias aponta os maiores volumes no domingo (06), com destaque para Congonhal, Pouso Alegre e Muzambinho.",
+      "validade": "2026-12-06T23:59:00-03:00"
+    },
+    {
+      "titulo": "Inmet emite alerta de tempestade para 657 cidades de Minas nesta sexta; veja regiões",
+      "fonte": "O Tempo",
+      "data": "04/12/2026",
+      "url": "https://www.otempo.com.br/brasil/2026/12/4/inmet-emite-alerta-de-tempestade-para-657-cidades-de-minas-nesta-sexta-4-veja-regioes",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "O alerta amarelo de 04/12 abrange 14 regiões mineiras, com risco de chuva forte, rajadas de vento e granizo.",
+      "validade": "2026-12-04T23:59:00-03:00"
+    },
+    {
+      "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
+      "fonte": "Terra do Mandu",
+      "data": "03/12/2026",
+      "url": "https://terradomandu.com.br/index.php/2026/12/03/frente-fria-reforca-zcas-e-traz-novos-temporais-granizo-e-ventos-fortes-ao-sul-de-minas/",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "Alerta laranja do Inmet no Sul de Minas prevê até 100 mm no dia, ventos de até 100 km/h e granizo isolado, com o Rio Sapucaí já acima da cota de atenção em Pouso Alegre.",
+      "validade": "2026-12-03T23:59:00-03:00"
+    },
+    {
+      "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
+      "fonte": "Metrópoles",
+      "data": "02/12/2026",
+      "url": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
+    },
+    {
+      "titulo": "Chuvas deixam desalojados, destroem imóveis e provocam alagamentos em oito cidades",
+      "fonte": "Terra do Mandu",
+      "data": "01/12/2026",
+      "url": "https://terradomandu.com.br/index.php/2026/12/01/chuvas-deixam-desalojados-destroem-imoveis-e-provocam-alagamentos-em-oito-cidades/",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "A chuva de 30/11 destruiu pontes rurais e alagou estradas em cidades do Sul de Minas como Ipuiúna, Cristina e Consolação, o que afeta o acesso a propriedades."
+    },
+    {
+      "titulo": "Inmet prevê dezembro de calor extremo e mais chuvas em MG",
+      "fonte": "Poços Já",
+      "data": "01/12/2026",
+      "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/01/inmet-preve-dezembro-calor-chuvas-mg/",
+      "tema": "calor",
+      "regiao": "Sul de Minas",
+      "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
+    }
+  ],
+  "links": [
+    {
+      "nome": "Defesa Civil de Minas Gerais",
+      "url": "https://www.mg.gov.br/defesacivil",
+      "serve_para": "Avisos, orientações e como receber alertas por SMS."
+    },
+    {
+      "nome": "INMET",
+      "url": "https://portal.inmet.gov.br/",
+      "serve_para": "Avisos meteorológicos oficiais e previsão."
+    },
+    {
+      "nome": "Cemaden",
+      "url": "https://www.gov.br/cemaden/pt-br",
+      "serve_para": "Monitoramento de chuvas fortes, enchentes, deslizamentos e secas."
+    },
+    {
+      "nome": "CPTEC/INPE",
+      "url": "https://www.cptec.inpe.br/",
+      "serve_para": "Previsão de tempo e clima do INPE."
+    }
+  ],
+  "sazonal": {
+    "texto": "O boletim agroclimatológico do INMET prevê excedente hídrico acima de 100 mm no centro e sul de Minas em dezembro de 2026, podendo passar de 150 mm em janeiro de 2027. É uma previsão, e pode mudar.",
+    "fonte": "INMET, Boletim Agroclimatológico de novembro de 2026",
+    "url": "https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/Boletim_AGRO_Novembro_2026.pdf",
+    "data": "novembro de 2026"
   }
- ],
- "links": [
-  {
-   "nome": "Defesa Civil de Minas Gerais",
-   "url": "https://www.mg.gov.br/defesacivil",
-   "serve_para": "Avisos, orientações e como receber alertas por SMS."
-  },
-  {
-   "nome": "INMET",
-   "url": "https://portal.inmet.gov.br/",
-   "serve_para": "Avisos meteorológicos oficiais e previsão."
-  },
-  {
-   "nome": "Cemaden",
-   "url": "https://www.gov.br/cemaden/pt-br",
-   "serve_para": "Monitoramento de chuvas fortes, enchentes, deslizamentos e secas."
-  },
-  {
-   "nome": "CPTEC/INPE",
-   "url": "https://www.cptec.inpe.br/",
-   "serve_para": "Previsão de tempo e clima do INPE."
-  }
- ],
- "sazonal": {
-  "texto": "O boletim agroclimatológico do INMET prevê excedente hídrico acima de 100 mm no centro e sul de Minas em dezembro de 2026, podendo passar de 150 mm em janeiro de 2027. É uma previsão, e pode mudar.",
-  "fonte": "INMET, Boletim Agroclimatológico de novembro de 2026",
-  "url": "https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/Boletim_AGRO_Novembro_2026.pdf",
-  "data": "novembro de 2026"
- }
 }

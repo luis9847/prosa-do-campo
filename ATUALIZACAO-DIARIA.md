@@ -60,36 +60,5 @@ Em 27/11 as atualizações rodaram, mas deixaram soja, milho, feijão e frango c
 6. Se o valor da página for diferente do que está no arquivo, ele deve ser atualizado, mesmo que a diferença seja pequena. Só deixe como está se a página realmente trouxer a mesma data e os mesmos números.
 7. No resumo final, diga quais itens ficaram com data antiga e por quê.
 
-## Histórico de preços (página Cotações)
-
-A página Cotações monta a tabela de preços direto de `data/cotacoes.json` (arquivo `assets/flatten.js`) e mostra o histórico a partir de `data/historico.json`.
-
-Depois de editar `data/cotacoes.json`, e antes do commit, rode na pasta do repositório:
-
-    node tools/gerar-historico.js
-
-O comando acrescenta ao `data/historico.json` os preços que têm data (nunca apaga pontos antigos). Esse é o único outro arquivo, além dos três de dados, que deve entrar no commit. Não edite o `historico.json` à mão.
-
-Para a tabela e o histórico funcionarem, mantenha em `cotacoes.json`:
-- os títulos dos quadros começando com Boi, Leite, Grãos, Outros, Café e Hortifrúti;
-- a ordem e as colunas dos blocos de cada quadro, como estão hoje;
-- as datas de cada preço no formato dd/mm (na coluna Data, no texto "em dd/mm" ou no fim da legenda "cooperativa · dd/mm" do café);
-- o texto do preço só com o número em formato brasileiro (por exemplo 1.732,00), sem "R$".
-
-## Cobertura: todo o estado de Minas Gerais (desde 07/12/2026)
-
-O site cobre o estado inteiro, não só o Sul de Minas. Em cada atualização:
-- Procure preços, notícias e alertas de todas as regiões (Sul de Minas, Triângulo, Alto Paranaíba, Noroeste, Norte de Minas, Zona da Mata, Vale do Rio Doce, Centro-Oeste e Região Central), sem dar preferência a uma delas.
-- Notícias: de 15 a 25 itens em `noticias.json` e de 8 a 12 em `clima.json`. Use `regiao` com o nome da região da notícia, ou `Minas Gerais` quando valer para o estado todo.
-- Boi gordo: mantenha as praças da tabela e, quando achar, a linha "Média de Minas (Safras & Mercado)" (primeira posição da faixa rolante: "Boi Minas (média)"). Não chame de "à vista" um valor cuja fonte não diga a modalidade.
-- Café, grãos e leite: acrescente praças de outras regiões (por exemplo Triângulo e Alto Paranaíba, Zona da Mata e Cerrado Mineiro) quando a fonte trouxer preço de Minas com data.
-
-## Regiões (notícias e dicas)
-- Em `data/noticias.json`, cada item deve ter `regiao`: "Minas Gerais" (estado todo), uma região específica (ex.: "Triângulo Mineiro", "Norte de Minas", "Zona da Mata", "Sul de Minas", "Noroeste de Minas") ou "Brasil". O site cria os filtros sozinho.
-- Em `data/dicas.json`, o campo `regiao` é opcional e aparece na legenda do cartão.
-- `data/regioes.json` alimenta o painel "Minas por região" no Início (café por região, Conab/Seapa). Atualize só quando sair novo levantamento.
-
-## Aba Ceasas (data/ceasa.json), atualização semanal
-- Fonte: "Boletim Semanal de Preços - Hortaliças", da Seapa-MG (arquivo precos-hortalicas-semanal-DD-MM-26*.pdf em mg.gov.br). Sai às segundas ou terças, com média semanal de 10 hortaliças no entreposto de Contagem (CeasaMinas e Hortifruti Cepea).
-- Campos: semanaAtual, semanaAnterior, itens (produto, atual, anterior, var com sinal), resumo, fonte {t,u}, atualizadoEm. Só atualize quando o período do boletim for mais novo; não invente valores.
-- Abas da página Cotações: Mercado físico (#fisico), Ceasas (#ceasas), Histórico (#historico) e Dólar (#dolar). A aba Histórico lê data/historico.json.
+## Validade de alertas (noticias.json)
+Notícia de alerta (tempestade, granizo, geada) leva o campo opcional `"validade"` (ISO com fuso, ex. "2026-12-04T23:59:00-03:00"). Depois desse horário o site esconde a notícia sozinho e mostra "válido até dd/mm hh:mm" enquanto vale. Sem `validade`, a notícia aparece normalmente.
