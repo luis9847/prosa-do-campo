@@ -197,6 +197,33 @@
     d.querySelector(".x").focus();
   }
 
+  /* Aba Histórico: todos os preços que já têm registro, com mini-gráfico */
+  function spark(p) {
+    var vs = p.map(function (x) { return x[1]; }), mn = Math.min.apply(null, vs), mx = Math.max.apply(null, vs), W = 90, H = 28;
+    if (p.length < 2) return '<span class="dt">—</span>';
+    var pts = p.map(function (x, i) { return (i * W / (p.length - 1)).toFixed(1) + "," + (mx === mn ? H / 2 : 3 + (mx - x[1]) / (mx - mn) * (H - 6)).toFixed(1); }).join(" ");
+    return '<svg class="spark" viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '" aria-hidden="true"><polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  }
+  function histTab() {
+    var box = $("hist-tab"); if (!box) return;
+    var ids = Object.keys(hist.series).filter(function (k) { return hist.series[k].p && hist.series[k].p.length; });
+    if (!ids.length) { box.innerHTML = '<p class="empty">Ainda não há registros. O histórico começa a ser guardado a cada atualização.</p>'; return; }
+    ids.sort(function (a, b) { return hist.series[b].p.length - hist.series[a].p.length || hist.series[a].nome.localeCompare(hist.series[b].nome); });
+    var desde = null; ids.forEach(function (k) { hist.series[k].p.forEach(function (x) { if (!desde || x[0] < desde) desde = x[0]; }); });
+    var h = "<h3>Histórico de preços</h3><p class=\"sub\">Preços que o Prosa do Campo registrou a cada atualização" + (desde ? ", desde " + esc(br(desde)) : "") + ". Não é uma série oficial. Quanto mais dias registrados, mais útil fica o gráfico.</p>";
+    h += '<div class="scroll"><table class="cot"><thead><tr><th>Produto e praça</th><th class="num">Último preço</th><th class="num">Desde o 1º registro</th><th>Tendência</th><th></th></tr></thead><tbody>';
+    ids.forEach(function (k) {
+      var s = hist.series[k], p = s.p, ult = p[p.length - 1], pri = p[0], v = null;
+      if (p.length > 1 && pri[1]) v = (ult[1] - pri[1]) / pri[1] * 100;
+      var vt = v == null ? '<span class="dt">—</span>' : '<span class="' + (v > 0.005 ? "up" : v < -0.005 ? "down" : "") + '">' + (v > 0.005 ? "▲ +" : v < -0.005 ? "▼ −" : "") + esc(Math.abs(v).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })) + "%</span>";
+      var existe = rows.some(function (r) { return r.id === k; });
+      h += "<tr><td>" + esc(s.nome) + '<div class="dt">' + p.length + (p.length === 1 ? " registro" : " registros") + "</div></td><td class=\"val\"><strong>" + esc(money(ult[1])) + '</strong><div class="dt">' + esc(s.un || "") + " · " + esc(brCurto(ult[0])) + "</div></td><td class=\"val\">" + vt + "</td><td>" + spark(p) + "</td><td>" + (existe ? '<button type="button" class="hbtn" data-hist="' + esc(k) + '">Gráfico</button>' : "") + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+    box.innerHTML = h;
+    Array.prototype.forEach.call(box.querySelectorAll("[data-hist]"), function (b) { b.addEventListener("click", function () { abrirHist(b.getAttribute("data-hist")); }); });
+  }
+
   /* Tutorial */
   var PASSOS = [
     { sel: ".cot-bar", t: "Passeio pelas cotações", x: "Um guia rápido dos filtros e da tabela. Dá para pular a qualquer momento e rever depois em “Como usar”." },
@@ -281,7 +308,7 @@
     function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
     $("f-de").value = iso(ini); $("f-ate").value = iso(hoje);
     ligar(); render();
-    fetch("data/historico.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (h) { hist = h && h.series ? h : { series: {} }; render(); }).catch(function () {});
+    fetch("data/historico.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (h) { hist = h && h.series ? h : { series: {} }; render(); histTab(); }).catch(function () {});
     var visto = false; try { visto = localStorage.getItem("prosa-cot-tour") === "1"; } catch (e) {}
     if (!visto && !location.hash) setTimeout(iniciarTour, 800);
   };

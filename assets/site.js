@@ -514,9 +514,9 @@ function initCityControls() {
   });
 }
 
-/* Abas Agro e Dólar (Cotações); o endereço cotacoes.html#dolar abre a aba do dólar */
+/* Abas das Cotações: Mercado físico, Ceasas, Histórico e Dólar. Endereços: #fisico, #ceasas, #historico, #dolar */
 function initTabs() {
-  var tabs = [["tab-agro", "panel-agro"], ["tab-usd", "panel-usd"]];
+  var tabs = [["tab-agro", "panel-agro", "fisico"], ["tab-ceasa", "panel-ceasa", "ceasas"], ["tab-hist", "panel-hist", "historico"], ["tab-usd", "panel-usd", "dolar"]];
   function select(id) {
     tabs.forEach(function (o) {
       var on = o[0] === id;
@@ -524,9 +524,30 @@ function initTabs() {
       $(o[1]).hidden = !on;
     });
   }
-  tabs.forEach(function (t) { $(t[0]).addEventListener("click", function () { select(t[0]); }); });
-  if (location.hash === "#dolar") select("tab-usd");
-  window.addEventListener("hashchange", function () { select(location.hash === "#dolar" ? "tab-usd" : "tab-agro"); });
+  function daHash() { var h = location.hash.replace("#", ""); var t = tabs.filter(function (o) { return o[2] === h; })[0]; return t ? t[0] : "tab-agro"; }
+  tabs.forEach(function (t) { $(t[0]).addEventListener("click", function () { select(t[0]); try { history.replaceState(null, "", t[2] === "fisico" ? location.pathname : "#" + t[2]); } catch (e) {} }); });
+  select(daHash());
+  window.addEventListener("hashchange", function () { select(daHash()); });
+}
+
+/* Aba Ceasas (data/ceasa.json) */
+function loadCeasa() {
+  if (PAGE !== "cotacoes" || !$("ceasa-box")) return;
+  function n2(v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  getJson("data/ceasa.json").then(function (d) {
+    if (!d || !d.itens || !d.itens.length) throw new Error("vazio");
+    var h = "<h3>" + esc(d.titulo) + '</h3><p class="sub">Semana de ' + esc(d.semanaAtual) + ", comparada com a semana de " + esc(d.semanaAnterior) + ".</p>";
+    h += '<div class="scroll"><table class="cot"><thead><tr><th>Produto</th><th class="num">Semana atual (' + esc(d.unidade) + ')</th><th class="num">Semana anterior</th><th class="num">Variação</th></tr></thead><tbody>';
+    d.itens.forEach(function (x) {
+      var cls = x.var > 0 ? "up" : x.var < 0 ? "down" : "", sinal = x.var > 0 ? "▲ +" : x.var < 0 ? "▼ −" : "";
+      h += "<tr><td>" + esc(x.produto) + '</td><td class="val"><strong>' + esc(n2(x.atual)) + '</strong></td><td class="val">' + esc(n2(x.anterior)) + '</td><td class="val"><span class="' + cls + '">' + (x.var === 0 ? "estável" : sinal + esc(n2(Math.abs(x.var))) + "%") + "</span></td></tr>";
+    });
+    h += "</tbody></table></div>";
+    if (d.resumo) h += '<p style="margin:14px 0 0"><strong>O que aconteceu:</strong> ' + esc(d.resumo) + "</p>";
+    h += '<p class="sub" style="margin:10px 0 0">' + esc(d.nota || "") + (d.fonte ? " Fonte: " + link(d.fonte.t, d.fonte.u) + "." : "") + "</p>";
+    if (d.links && d.links.length) h += '<p class="sub" style="margin:6px 0 0">Ver também: ' + d.links.map(function (l) { return link(l.t, l.u); }).join(" · ") + "</p>";
+    setHtml("ceasa-box", h);
+  }).catch(function () { setHtml("ceasa-box", '<p class="empty">Os preços das Ceasas não puderam ser carregados agora. Tente de novo mais tarde.</p>'); });
 }
 
 (function init() {
@@ -537,6 +558,7 @@ function initTabs() {
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
   loadAnuncios();
   loadRegioes();
+  loadCeasa();
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
 })();

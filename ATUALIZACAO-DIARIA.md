@@ -88,3 +88,8 @@ O site cobre o estado inteiro, não só o Sul de Minas. Em cada atualização:
 - Em `data/noticias.json`, cada item deve ter `regiao`: "Minas Gerais" (estado todo), uma região específica (ex.: "Triângulo Mineiro", "Norte de Minas", "Zona da Mata", "Sul de Minas", "Noroeste de Minas") ou "Brasil". O site cria os filtros sozinho.
 - Em `data/dicas.json`, o campo `regiao` é opcional e aparece na legenda do cartão.
 - `data/regioes.json` alimenta o painel "Minas por região" no Início (café por região, Conab/Seapa). Atualize só quando sair novo levantamento.
+
+## Aba Ceasas (data/ceasa.json), atualização semanal
+- Fonte: "Boletim Semanal de Preços - Hortaliças", da Seapa-MG (arquivo precos-hortalicas-semanal-DD-MM-26*.pdf em mg.gov.br). Sai às segundas ou terças, com média semanal de 10 hortaliças no entreposto de Contagem (CeasaMinas e Hortifruti Cepea).
+- Campos: semanaAtual, semanaAnterior, itens (produto, atual, anterior, var com sinal), resumo, fonte {t,u}, atualizadoEm. Só atualize quando o período do boletim for mais novo; não invente valores.
+- Abas da página Cotações: Mercado físico (#fisico), Ceasas (#ceasas), Histórico (#historico) e Dólar (#dolar). A aba Histórico lê data/historico.json.

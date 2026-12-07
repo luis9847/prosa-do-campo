@@ -1,0 +1,85 @@
+{
+ "atualizadoEm": "2026-12-07T09:00:00-03:00",
+ "titulo": "CeasaMinas · hortaliças no atacado de Contagem",
+ "semanaAtual": "16/11 a 20/11/2026",
+ "semanaAnterior": "09/11 a 13/11/2026",
+ "unidade": "R$/kg",
+ "itens": [
+  {
+   "produto": "Tomate longa vida extra AA",
+   "atual": 14.17,
+   "anterior": 12.0,
+   "var": 18.06
+  },
+  {
+   "produto": "Cebola amarela mineira",
+   "atual": 7.83,
+   "anterior": 8.0,
+   "var": -2.08
+  },
+  {
+   "produto": "Alho brasileiro n.º 5/6",
+   "atual": 18.0,
+   "anterior": 18.0,
+   "var": 0
+  },
+  {
+   "produto": "Batata lisa Ágata especial",
+   "atual": 4.0,
+   "anterior": 5.2,
+   "var": -23.08
+  },
+  {
+   "produto": "Cenoura extra A",
+   "atual": 2.17,
+   "anterior": 2.17,
+   "var": 0
+  },
+  {
+   "produto": "Quiabo extra",
+   "atual": 5.41,
+   "anterior": 7.22,
+   "var": -25.02
+  },
+  {
+   "produto": "Pimentão verde extra",
+   "atual": 2.03,
+   "anterior": 3.7,
+   "var": -45.05
+  },
+  {
+   "produto": "Abobrinha italiana extra",
+   "atual": 2.04,
+   "anterior": 2.77,
+   "var": -26.56
+  },
+  {
+   "produto": "Abóbora moganga",
+   "atual": 3.14,
+   "anterior": 3.33,
+   "var": -5.61
+  },
+  {
+   "produto": "Chuchu extra",
+   "atual": 1.98,
+   "anterior": 1.97,
+   "var": 0.34
+  }
+ ],
+ "resumo": "A maior parte das hortaliças ficou mais barata na semana. O tomate subiu cerca de 18%, com oferta restrita e preço ainda alto. O pimentão caiu cerca de 45%, e a batata, cerca de 23%, com a colheita normal no Cerrado Mineiro e menos demanda. O excesso de umidade segue afetando a qualidade e a produtividade, e na cenoura as doenças fúngicas elevaram os descartes no campo para 20%.",
+ "nota": "Média semanal dos preços no entreposto de Contagem (Grande BH). O boletim é semanal e publicado com alguns dias de atraso. Os preços são de atacado e não incluem frete.",
+ "fonte": {
+  "t": "Seapa-MG, boletim semanal de hortaliças (Ceasa Minas e Hortifruti Cepea)",
+  "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-09-11-26-2.pdf"
+ },
+ "links": [
+  {
+   "t": "Boletins semanais de hortaliças (Seapa-MG)",
+   "u": "https://www.mg.gov.br/agricultura/busca-documentos"
+  },
+  {
+   "t": "IPH CeasaMinas–UFV",
+   "u": "https://ceasaminasiph.github.io/"
+  }
+ ]
+}

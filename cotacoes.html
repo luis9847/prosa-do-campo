@@ -55,7 +55,9 @@
     <header><h2 id="h-cot">Preços do dia</h2><span class="tag" id="cot-tag">Carregando…</span></header>
     <p class="notice" id="aviso">Carregando…</p>
     <div class="tabs" role="tablist" aria-label="Tipo de cotação">
-      <button type="button" role="tab" id="tab-agro" aria-selected="true" aria-controls="panel-agro">Agro</button>
+      <button type="button" role="tab" id="tab-agro" aria-selected="true" aria-controls="panel-agro">Mercado físico</button>
+      <button type="button" role="tab" id="tab-ceasa" aria-selected="false" aria-controls="panel-ceasa">Ceasas</button>
+      <button type="button" role="tab" id="tab-hist" aria-selected="false" aria-controls="panel-hist">Histórico</button>
       <button type="button" role="tab" id="tab-usd" aria-selected="false" aria-controls="panel-usd">Dólar</button>
     </div>
     <div id="panel-agro" role="tabpanel" aria-labelledby="tab-agro">
@@ -64,6 +66,12 @@
         <summary>Ver em quadros por produto, com observações e fontes</summary>
         <div class="quotes" id="panel-quadros"></div>
       </details>
+    </div>
+    <div id="panel-ceasa" role="tabpanel" aria-labelledby="tab-ceasa" hidden>
+      <div class="panel" id="ceasa-box"><p class="empty">Carregando…</p></div>
+    </div>
+    <div id="panel-hist" role="tabpanel" aria-labelledby="tab-hist" hidden>
+      <div class="panel" id="hist-tab"><p class="empty">Carregando…</p></div>
     </div>
     <div class="usd" id="panel-usd" role="tabpanel" aria-labelledby="tab-usd" hidden>
       <div class="panel">
