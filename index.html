@@ -54,16 +54,26 @@
   <figure class="hero hero-cover">
     <img src="assets/hero-sul-de-minas.jpg" width="1600" height="900" alt="Cafezal com frutos maduros em primeiro plano e gado pastando nas montanhas de Minas Gerais">
     <div class="hero-cta">
-      <h2>Como está a lida por aí hoje?</h2>
-      <p>Confira a previsão do tempo, as últimas cotações e as notícias do campo em Minas Gerais.</p>
-      <a class="btn-milho" href="#h-hoje">Ver o resumo de hoje →</a>
+      <span class="hero-kicker">PORTAL AGRO DE MINAS</span>
+      <h2>Notícias, clima e mercado do campo</h2>
+      <p>Informação diária para quem vive da produção rural: cotações, clima e notícias de Minas Gerais.</p>
+      <a class="btn-milho" href="#h-news">Ver as notícias de hoje →</a>
     </div>
   </figure>
+</div>
+<div class="wrap">
+  <nav class="home-editorias" aria-label="Editorias do portal">
+    <span class="home-editorias-label">Editorias</span>
+    <a href="noticias.html">Mercado</a>
+    <a href="cotacoes.html">Cotações</a>
+    <a href="clima.html">Clima</a>
+    <a href="dicas.html">Produção rural</a>
+  </nav>
 </div>
 <main class="wrap">
 
   <section aria-labelledby="h-hoje" style="margin-top:24px">
-    <header><h2 id="h-hoje">Resumo de hoje</h2><span class="tag" id="cot-tag">Carregando…</span></header>
+    <header><div><h2 id="h-hoje">O que importa hoje</h2><p class="section-deck">Clima e preços para acompanhar a lida.</p></div><span class="tag live">ATUALIZADO DIARIAMENTE</span></header>
     <div class="home-top">
       <div class="panel now" aria-live="polite">
         <h3>Clima</h3>
@@ -90,11 +100,12 @@
   </section>
 
   <section aria-labelledby="h-news">
-    <header><h2 id="h-news">Notícias do mercado</h2></header>
+    <header><div><h2 id="h-news">Últimas notícias do agro</h2><p class="section-deck">Mercado, clima e produção em Minas Gerais.</p></div><span class="tag live">ÚLTIMAS ATUALIZAÇÕES</span></header>
     <div class="cols">
       <div class="panel">
         <ul class="news" id="home-news"><li class="sub">Carregando…</li></ul>
         <a class="more" href="noticias.html">Ver todas as notícias</a>
+        <p class="news-source-note">Fonte diária principal: <a href="https://www.otempo.com.br/agro" target="_blank" rel="noopener">O TEMPO Agro</a>. Notícias oficiais de Minas: <a href="https://www.mg.gov.br/agricultura" target="_blank" rel="noopener">Seapa-MG</a>.</p>
       </div>
       <div style="display:grid;gap:16px;align-content:start">
         <div class="panel" id="home-dica-box">
