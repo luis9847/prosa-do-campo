@@ -65,6 +65,13 @@ function statLabel(k) {
 }
 function statData(d) {
   d = String(d || "");
+  var mensal = /^(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\/(\d{2}|\d{4})$/i.exec(d);
+  if (mensal) {
+    var meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+    var mes = meses.find(function (nome) { return nome.slice(0, 3) === mensal[1].toLowerCase(); });
+    var ano = mensal[2].length === 2 ? "20" + mensal[2] : mensal[2];
+    return { txt: "Referência mensal · " + mes + " de " + ano, old: false };
+  }
   var m = d.match(/^(\d{2})\/(\d{2})(?:,\s*fech\.?)?$/);
   if (!m) return { txt: d ? "Referência: " + d : "Sem data", old: false };
   var dt = new Date(2026, +m[2] - 1, +m[1]), now = new Date();
@@ -85,8 +92,10 @@ function destaquesHome(t) {
 }
 function statCard(t) {
   var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
+  var fonte = t.fonte && t.fonte.t && safeUrl(t.fonte.u)
+    ? '<div class="u">Fonte: ' + link(t.fonte.t, t.fonte.u) + "</div>" : "";
   var dd = statData(t.d), un = UNIDADES[t.u] || t.u;
-  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div></div>";
+  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div>" + fonte + "</div>";
 }
 function painel(p) {
   var h = '<div class="panel q' + (p.wide ? " wide" : "") + '"><h3><span class="ttl"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true">' + (ICONS[p.icone] || "") + "</svg>" + esc(p.titulo) + "</span>" + (p.sub ? ' <span class="sub">' + esc(p.sub) + "</span>" : "") + "</h3>";
