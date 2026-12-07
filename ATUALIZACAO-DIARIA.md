@@ -68,6 +68,8 @@ Na execução do meio-dia e na do fim do dia, confira os alertas em `data/clima.
 
 Nos quatro itens do ticker exibidos na capa, mantenha `fonte.t` (nome) e `fonte.u` (link HTTPS da publicação) junto ao valor e à data. Ao trocar a cotação, confira que a fonte corresponde ao produto, praça, período e valor. Para o leite, mantenha o mês de referência em `d` (por exemplo, `out/26`). A capa apresenta o mês por extenso.
 
+Para mostrar a diferença em reais, preencha também `comparacao` no item do ticker com o produto, unidade, nome da fonte, data, valor atual e valor anterior numérico, conforme os exemplos da soja e do boi. Use duas observações consecutivas da mesma série, praça e metodologia. Remova a comparação se não houver par confirmado.
+
 ## Decisões do dono do site
 - Logo: fica a atual (07/12/2026). Não trocar logo, ícones do app nem favicon.
 - Chat: descartado. Não propor nem criar botão ou convite de chat.

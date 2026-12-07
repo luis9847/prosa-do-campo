@@ -51,6 +51,14 @@
    "fonte": {
     "t": "Safras & Mercado via Compre Rural",
     "u": "https://comprerural.com/boi-gordo-bate-recorde-e-abre-sexta-com-arroba-acima-de-r-400-veja-as-cotacoes/"
+   },
+   "comparacao": {
+    "produto": "Boi Minas (média)",
+    "unidade": "R$/@",
+    "fonte": "Safras & Mercado via Compre Rural",
+    "data": "03/12",
+    "atual": "393,65",
+    "anterior": 393.53
    }
   },
   {
@@ -69,6 +77,14 @@
    "fonte": {
     "t": "BBM via O Tempo",
     "u": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026"
+   },
+   "comparacao": {
+    "produto": "Soja MG",
+    "unidade": "R$/sc",
+    "fonte": "BBM via O Tempo",
+    "data": "04/12",
+    "atual": "155,00",
+    "anterior": 154
    }
   },
   {

@@ -90,12 +90,26 @@ function destaquesHome(t) {
   pick.forEach(function (re) { var x = t.filter(function (y) { return re.test(y.k); })[0]; if (x && out.indexOf(x) < 0) out.push(x); });
   return out.length >= 2 ? out : t.slice(0, 4);
 }
+function variacaoEmReais(t) {
+  var par = t.comparacao;
+  if (!par || !t.fonte || par.fonte !== t.fonte.t || par.produto !== t.k ||
+      par.unidade !== t.u || par.data !== t.d || par.atual !== t.v ||
+      !Number.isFinite(par.anterior) || par.anterior <= 0) return "";
+  var atual = Number(t.v.replace(/\./g, "").replace(",", "."));
+  if (!Number.isFinite(atual)) return "";
+  var centavos = Math.round(atual * 100) - Math.round(par.anterior * 100);
+  if (!centavos) return "Sem alteração desde a cotação anterior";
+  var valor = (Math.abs(centavos) / 100).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return (centavos > 0 ? "+" : "−") + "R$ " + valor + " " + (UNIDADES[t.u] || t.u) + " desde a cotação anterior";
+}
 function statCard(t) {
   var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
   var fonte = t.fonte && t.fonte.t && safeUrl(t.fonte.u)
     ? '<div class="u">Fonte: ' + link(t.fonte.t, t.fonte.u) + "</div>" : "";
+  var variacao = variacaoEmReais(t);
+  var detalhe = variacao ? '<div class="u">' + esc(variacao) + "</div>" : "";
   var dd = statData(t.d), un = UNIDADES[t.u] || t.u;
-  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div>" + fonte + "</div>";
+  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div>" + detalhe + fonte + "</div>";
 }
 function painel(p) {
   var h = '<div class="panel q' + (p.wide ? " wide" : "") + '"><h3><span class="ttl"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true">' + (ICONS[p.icone] || "") + "</svg>" + esc(p.titulo) + "</span>" + (p.sub ? ' <span class="sub">' + esc(p.sub) + "</span>" : "") + "</h3>";
@@ -450,7 +464,15 @@ var fmtDay = new Intl.DateTimeFormat("pt-BR", { weekday: "short" });
 function placeHtml(c) {
   return esc(c.n) + " · " + esc(c.g) + (PAGE === "inicio" ? ' <a href="clima.html">trocar cidade</a>' : "");
 }
+function chuvaTresDias(dias) {
+  var tres = dias.slice(0, 3);
+  if (tres.length !== 3 || !tres.every(function (d) { return Number.isFinite(d.rain) && d.rain >= 0; })) return "";
+  var mm = tres.reduce(function (soma, dia) { return soma + dia.rain; }, 0);
+  return "Chuva prevista no município, hoje e nos próximos dois dias: " +
+    mm.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " mm";
+}
 function renderWeather(c, w) {
+  setText("wx-acumulado", w.live ? chuvaTresDias(w.days) : "");
   setHtml("wx-place", placeHtml(c));
   setText("wx-temp", Math.round(w.now.temp) + " °C");
   var p0 = w.days[0] && w.days[0].prob != null ? " · chance de chuva hoje: " + Math.round(w.days[0].prob) + "%" : "";
@@ -469,6 +491,7 @@ function renderWeather(c, w) {
   }).join(""));
 }
 function weatherUnavailable(c) {
+  setText("wx-acumulado", "");
   setHtml("wx-place", placeHtml(c));
   setText("wx-temp", "—");
   setText("wx-cond", "Previsão indisponível agora");
