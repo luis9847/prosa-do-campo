@@ -292,7 +292,7 @@ function loadDicas() {
 
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
 var adTopPronto = false, adSecaoPronta = false, adGadoOk = false;
-/* Em Dicas do campo, a seção de anúncios do Meu Gado só aparece nas áreas de gado (corte, recria e leite) */
+/* Anúncios do Meu Gado: faixa do cabeçalho e seção de Dicas aparecem em todas as abas */
 function anuncioDicas(area) {
   adGadoOk = area === "corte" || area === "recria" || area === "leite";
   aplicaAnuncios();
@@ -300,7 +300,7 @@ function anuncioDicas(area) {
 function aplicaAnuncios() {
   var a = $("ad-top"), s = $("meu-gado");
   if (a && adTopPronto) a.hidden = false; /* a faixa do cabeçalho fica em todas as páginas */
-  if (s && adSecaoPronta) s.hidden = !adGadoOk;
+  if (s && adSecaoPronta) s.hidden = false;
 }
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
