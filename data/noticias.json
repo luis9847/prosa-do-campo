@@ -1,6 +1,60 @@
 {
-  "atualizadoEm": "2026-12-07T12:35:00-03:00",
+  "atualizadoEm": "2026-12-07T18:27:00-03:00",
   "itens": [
+    {
+      "titulo": "Dólar cai a R$ 5,69 com novo pacote fiscal",
+      "fonte": "Money Times",
+      "data": "07/12/2026",
+      "url": "https://moneytimes.com.br/dolar-7-12-26-lils",
+      "tema": "mercado",
+      "impacto": "O dólar à vista fechou a segunda em R$ 5,6914, queda de 0,30%, referência que pesa no preço em reais de produtos exportados e de insumos importados.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Agro em Minas: milho cai 0,64% e soja e café também recuam",
+      "fonte": "O Tempo",
+      "data": "07/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026",
+      "tema": "graos",
+      "impacto": "No resumo de 07/12, a soja aparece a R$ 154,50 e o milho a R$ 62 por saca em Uberlândia e Uberaba, com o feijão estável em R$ 340,96.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Produção de melancia em Minas cresce 47,6% em sete anos",
+      "fonte": "TV Sim Brasil",
+      "data": "07/12/2026",
+      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/07/producao-melancia-minas-cresce-47-6-sete-anos",
+      "tema": "mercado",
+      "impacto": "Segundo o IBGE, Minas colheu 63,1 mil toneladas em 2025, com ganho de produtividade e cerca de 71% do total concentrado no Norte e no Centro do estado.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Café reage nos primeiros vencimentos em NY com dólar fraco e cobertura de posições vendidas",
+      "fonte": "SAFRAS & Mercado",
+      "data": "07/12/2026",
+      "url": "https://safras.com.br/cafe-reage-nos-primeiros-vencimentos-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas",
+      "tema": "cafe",
+      "impacto": "O arábica de março/27 subiu 0,5% em Nova York, enquanto o clima favorável às lavouras brasileiras e o aumento dos estoques certificados seguem no radar.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Preços do milho recuam no início de dezembro com demanda enfraquecida",
+      "fonte": "Folha Agrícola",
+      "data": "07/12/2026",
+      "url": "https://folhaagricola.com.br/2026/12/07/precos-do-milho-recuam-no-inicio-de-dezembro-com-demanda-enfraquecida/",
+      "tema": "graos",
+      "impacto": "Segundo o Cepea, compradores abastecidos esperam preços menores para voltar a negociar, e a liquidez segue baixa.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Arroba do boi experimenta altas comedidas à espera de pico de demanda interna",
+      "fonte": "Floresta Notícias",
+      "data": "07/12/2026",
+      "url": "https://www.florestanoticias.com/2026/12/07/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/",
+      "tema": "boi",
+      "impacto": "Em Uberaba, a arroba a prazo fechou a semana em R$ 393, alta de 0,77%, com disputa de preço entre frigoríficos e pecuaristas.",
+      "regiao": "Brasil"
+    },
     {
       "titulo": "Arroba do boi gordo tem alta de 0,64% na primeira semana de dezembro, aponta Cepea",
       "fonte": "Canal Rural",
@@ -29,22 +83,22 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Dólar sobe a R$ 5,70 nesta sexta com pacote fiscal no radar",
-      "fonte": "BPMoney",
-      "data": "04/12/2026",
-      "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/",
-      "tema": "mercado",
-      "impacto": "O dólar terminou a sexta em R$ 5,7084 e acumulou alta de 3,5% na semana, o que tende a favorecer o preço em reais de soja e café e pode encarecer insumos importados.",
-      "regiao": "Brasil"
+      "titulo": "Queda de 5,9% no preço do leite em Minas Gerais pressiona produtor",
+      "fonte": "Diário do Comércio",
+      "data": "06/12/2026",
+      "url": "https://diariodocomercio.com.br/agronegocio/preco-leite-minas-gerais-novas-quedas/",
+      "tema": "leite",
+      "impacto": "Pelo Cepea, o produtor mineiro recebeu em média R$ 2,71 por litro em novembro, ante R$ 2,88 em outubro.",
+      "regiao": "Minas Gerais"
     },
     {
-      "titulo": "Preço futuro do boi gordo para dezembro abaixo de R$400 por arroba",
-      "fonte": "Farmnews",
+      "titulo": "Concurso da Emater-MG anuncia na próxima semana os melhores cafés de Minas Gerais",
+      "fonte": "Agência Minas",
       "data": "04/12/2026",
-      "url": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-abaixo-de-r400-por-arroba",
-      "tema": "boi",
-      "impacto": "Na tarde de sexta, ainda com o pregão aberto, o contrato de dezembro na B3 voltou a ficar abaixo de R$ 400, depois de ter chegado a R$ 414 em 23/11.",
-      "regiao": "Brasil"
+      "url": "https://www.agenciaminas.mg.gov.br/evento/concurso-da-emater-mg-anuncia-na-proxima-semana-os-melhores-cafes-de-minas-gerais",
+      "tema": "cafe",
+      "impacto": "Os vencedores do concurso, que teve 1.982 amostras inscritas, serão anunciados na quinta (10/12) em Belo Horizonte.",
+      "regiao": "Minas Gerais"
     },
     {
       "titulo": "Preços do boi seguem firmes no Brasil, mas impasse entre pecuaristas e indústrias se intensifica",
@@ -71,15 +125,6 @@
       "url": "https://www.otempo.com.br/agro/2026/12/4/cooperativas-fortalecem-cafeicultura-mineira-e-buscam-novos-mercados-no-exterior",
       "tema": "cafe",
       "impacto": "Cooxupé, Minasul e Cocatrel estão entre as 81 cooperativas mineiras homenageadas em uma premiação nacional do Sistema OCB.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Café sobe 2,25% em Minas e lidera alta do agro nesta sexta",
-      "fonte": "O Tempo",
-      "data": "04/12/2026",
-      "url": "https://otempo.com.br/agro/2026/12/4/cotacoes-do-agro-em-minas-04-12-2026",
-      "tema": "cafe",
-      "impacto": "No resumo de 04/12, o café em Guaxupé aparece a R$ 1.732, a soja a R$ 155 e o milho a R$ 62,25 por saca.",
       "regiao": "Minas Gerais"
     },
     {
@@ -119,30 +164,12 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Café cai em Nova York e Londres com alta dos estoques na ICE e avanço das exportações do Vietnã",
-      "fonte": "NX1 (Portal do Agronegócio)",
-      "data": "04/12/2026",
-      "url": "https://nx1.com.br/2026/12/04/cafe-cai-em-nova-york-e-londres-com-alta-dos-estoques-na-ice-e-avanco-das-exportacoes-do-vietna/",
-      "tema": "cafe",
-      "impacto": "Na manhã de sexta o arábica recuava em Nova York, com estoques certificados maiores e expectativa de safra volumosa no Brasil em 2027.",
-      "regiao": "Brasil"
-    },
-    {
       "titulo": "Preço do leite ao produtor cai 9,15% em dois meses e chega a R$ 2,62 por litro",
       "fonte": "Portal do Agronegócio",
       "data": "04/12/2026",
       "url": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro",
       "tema": "leite",
       "impacto": "O valor de R$ 2,62 é a média nacional; em Minas, o leite negociado entre indústrias caiu para R$ 2,75 por litro em outubro.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Preços do boi gordo continuam em alta por conta do encurtamento das escalas de abate",
-      "fonte": "Canal Rural",
-      "data": "03/12/2026",
-      "url": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-continuam-em-alta-por-conta-do-encurtamento-das-escalas-de-abate/",
-      "tema": "boi",
-      "impacto": "A média da arroba em Minas aparece a R$ 393,65 em 03/12, pouco acima do dia anterior.",
       "regiao": "Brasil"
     },
     {
@@ -161,15 +188,6 @@
       "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
       "tema": "cafe",
       "impacto": "O arábica de março/27 subiu 1,95% em Nova York na quinta, mas o aumento dos estoques certificados e a expectativa de safra grande no Brasil em 2027 limitam a alta.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Alta do dólar deflagra realização de lucros no mercado de soja em Chicago",
-      "fonte": "SAFRAS & Mercado",
-      "data": "03/12/2026",
-      "url": "https://safras.com.br/alta-do-dolar-deflagra-realizacao-de-lucros-no-mercado-de-soja-em-chicago",
-      "tema": "graos",
-      "impacto": "A soja para janeiro caiu 0,88% em Chicago na quinta, com realização de lucros e o dólar mais forte reduzindo a competitividade americana.",
       "regiao": "Brasil"
     },
     {

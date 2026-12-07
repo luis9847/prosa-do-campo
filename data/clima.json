@@ -1,6 +1,55 @@
 {
-  "atualizadoEm": "2026-12-04T18:11:00-03:00",
+  "atualizadoEm": "2026-12-07T18:27:00-03:00",
   "noticias": [
+    {
+      "titulo": "Inmet emite três alertas de chuva e tempestade para regiões de Minas",
+      "fonte": "Estado de Minas",
+      "data": "07/12/2026",
+      "url": "https://www.em.com.br/gerais/2026/12/7550270-inmet-emite-tres-alertas-de-chuva-e-tempestade-para-regioes-de-minas.html",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Avisos de tempestade, acumulado e chuva intensa valem até as 23h59 de 07/12 e alcançam, entre outras, o Triângulo, o Sul, a Zona da Mata, o Noroeste e o Norte.",
+      "validade": "2026-12-07T23:59:00-03:00"
+    },
+    {
+      "titulo": "Chuva forte em Minas: Inmet coloca 117 cidades em alerta laranja de perigo",
+      "fonte": "O Tempo",
+      "data": "07/12/2026",
+      "url": "https://www.otempo.com.br/cidades/2026/12/7/chuva-forte-em-minas-inmet-coloca-117-cidades-em-alerta-laranja-de-perigo",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "O alerta laranja vale até as 23h59 de 07/12, com cidades como Varginha, Poços de Caldas e Pouso Alegre e previsão de até 100 mm no dia.",
+      "validade": "2026-12-07T23:59:00-03:00"
+    },
+    {
+      "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
+      "fonte": "Revista Cultivar",
+      "data": "07/12/2026",
+      "url": "https://revistacultivar.com.br/noticias/inmet-previsao-do-tempo-entre-os-dias-7-e-14-de-dezembro-de-2026",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "A previsão indica mais de 150 mm na Zona da Mata e no sul mineiro, 40 a 70 mm no Triângulo e volumes inexpressivos nos vales do Jequitinhonha e do Mucuri.",
+      "validade": "2026-12-14T23:59:00-03:00"
+    },
+    {
+      "titulo": "Chuvas em Minas: sobe para 63 o número de cidades em situação de emergência",
+      "fonte": "Muzambinho.com",
+      "data": "07/12/2026",
+      "url": "https://muzambinho.com.br/2026/12/07/chuvas-em-minas-sobe-para-63-o-numero-de-cidades-em-situacao-de-emergencia/",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Balanço da Defesa Civil estadual aponta 63 municípios em emergência, três mortes e cerca de 500 mil pessoas afetadas neste período chuvoso."
+    },
+    {
+      "titulo": "Semana começa com alerta de chuva acima de 140 mm, granizo e ventos de 70 km/h",
+      "fonte": "Agrimídia",
+      "data": "07/12/2026",
+      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/",
+      "tema": "chuva",
+      "regiao": "Brasil",
+      "impacto": "A previsão aponta pancadas no Triângulo, no oeste, no centro-sul e na Zona da Mata, com o solo encharcado e instabilidade até quarta (09/12).",
+      "validade": "2026-12-09T23:59:00-03:00"
+    },
     {
       "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
       "fonte": "Terra do Mandu",
@@ -9,56 +58,6 @@
       "tema": "chuva",
       "regiao": "Sul de Minas",
       "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
-    },
-    {
-      "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
-      "fonte": "Climatempo",
-      "data": "04/12/2026",
-      "url": "https://www.climatempo.com.br/noticia/sudeste/sao-paulo-e-minas-gerais-em-alerta-de-perigo-para-os-proximos-dias",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "A previsão aponta o domingo (06) como o dia mais crítico, com possibilidade de mais de 100 mm no sul de Minas e risco de alagamentos e deslizamentos.",
-      "validade": "2026-12-06T23:59:00-03:00"
-    },
-    {
-      "titulo": "Alerta amarelo: tempestade e granizo podem atingir 657 cidades de MG; Muzambinho está na lista",
-      "fonte": "Muzambinho.com",
-      "data": "04/12/2026",
-      "url": "https://muzambinho.com.br/2026/12/04/alerta-amarelo-tempestade-e-granizo-podem-atingir-657-cidades-de-mg-muzambinho-esta-na-lista/",
-      "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "O aviso do Inmet vale até as 23h59 de 04/12, inclui o Sul e Sudoeste de Minas e prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo.",
-      "validade": "2026-12-04T23:59:00-03:00"
-    },
-    {
-      "titulo": "Chuva pode atingir rodovias do Sul de Minas com acumulados de até 86 mm no domingo, alerta EPR",
-      "fonte": "Sul de Minas Online",
-      "data": "04/12/2026",
-      "url": "https://www.suldeminasonline.com.br/noticia/19974/cidades/chuva-pode-atingir-rodovias-do-sul-de-minas-com-acumulados-de-ate-86-mm-no-domingo-alerta-epr.html",
-      "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "A previsão das concessionárias aponta os maiores volumes no domingo (06), com destaque para Congonhal, Pouso Alegre e Muzambinho.",
-      "validade": "2026-12-06T23:59:00-03:00"
-    },
-    {
-      "titulo": "Inmet emite alerta de tempestade para 657 cidades de Minas nesta sexta; veja regiões",
-      "fonte": "O Tempo",
-      "data": "04/12/2026",
-      "url": "https://www.otempo.com.br/brasil/2026/12/4/inmet-emite-alerta-de-tempestade-para-657-cidades-de-minas-nesta-sexta-4-veja-regioes",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "O alerta amarelo de 04/12 abrange 14 regiões mineiras, com risco de chuva forte, rajadas de vento e granizo.",
-      "validade": "2026-12-04T23:59:00-03:00"
-    },
-    {
-      "titulo": "Frente fria reforça ZCAS e traz novos temporais, granizo e ventos fortes ao Sul de Minas",
-      "fonte": "Terra do Mandu",
-      "data": "03/12/2026",
-      "url": "https://terradomandu.com.br/index.php/2026/12/03/frente-fria-reforca-zcas-e-traz-novos-temporais-granizo-e-ventos-fortes-ao-sul-de-minas/",
-      "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "Alerta laranja do Inmet no Sul de Minas prevê até 100 mm no dia, ventos de até 100 km/h e granizo isolado, com o Rio Sapucaí já acima da cota de atenção em Pouso Alegre.",
-      "validade": "2026-12-03T23:59:00-03:00"
     },
     {
       "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
