@@ -429,3 +429,13 @@ svg.spark { display: block; color: var(--accent); }
 @media (max-width: 560px) { .bar-row { grid-template-columns: 1fr 56px; } .bar-t { grid-column: 1 / -1; grid-row: 2; } .bar-l { grid-column: 1; } .bar-v { grid-column: 2; grid-row: 1; } }
 .ad-home .ad-banner.wrap { height: auto; min-height: 128px; padding-block: 8px; }
 @media (max-width: 640px) { .ad-home .ad-banner.wrap { min-height: 92px; } }
+
+/* Identidade de portal de notícias agro */
+.hero-kicker { display: inline-block; margin-bottom: 8px; font-size: .72rem; font-weight: 800; letter-spacing: .12em; color: #ffe0a6; }
+.home-editorias { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 14px; }
+.home-editorias-label { margin-right: 4px; color: var(--muted); font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.home-editorias a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); font-size: .82rem; font-weight: 600; text-decoration: none; }
+.home-editorias a:hover { border-color: var(--accent); color: var(--accent); }
+.section-deck { margin: 5px 0 0; color: var(--muted); font-size: .88rem; }
+.news-source-note { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+.news-source-note a { font-weight: 600; }
