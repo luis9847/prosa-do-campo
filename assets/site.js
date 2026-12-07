@@ -223,7 +223,7 @@ function dualFilter(temaId, regId, listId, items) {
   function marca(box, tipo) { if (box) Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel[tipo] ? "true" : "false"); }); }
   function draw() {
     list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }));
-    marca(bt, "t"); marca(br, "r");
+    marca(bt, "t"); marca(br, "r"); anuncioNoticias(sel.t);
   }
   var regs = chaves(function (n) { return n.regiao; }).sort(function (a, b) { return a === "Brasil" ? 1 : b === "Brasil" ? -1 : a === "Minas Gerais" ? -1 : b === "Minas Gerais" ? 1 : a.localeCompare(b); });
   monta(bt, "t", chaves(function (n) { return n.tema; }), TEMAS, "Todos os temas");
@@ -290,12 +290,20 @@ function loadDicas() {
 }
 
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
+var adTopPronto = false, adNoticiasOk = false;
+function anuncioNoticias(tema) {
+  adNoticiasOk = tema === "boi" || tema === "leite";
+  var a = $("ad-top");
+  if (a && adTopPronto) a.hidden = !adNoticiasOk;
+}
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
     var t = d.topo;
     if (t && safeUrl(t.url) && $("ad-top")) {
       setHtml("ad-top", '<a class="ad-banner wrap" href="' + esc(safeUrl(t.url)) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
-      $("ad-top").hidden = false;
+      adTopPronto = true;
+      /* Na página de Notícias o anúncio só aparece nos temas de gado (boi e leite) */
+      $("ad-top").hidden = PAGE === "noticias" ? !adNoticiasOk : false;
     }
     var cards = (d.cards || []).filter(function (c) { return safeUrl(c.url); });
     if (!cards.length || !$("meu-gado")) return;
