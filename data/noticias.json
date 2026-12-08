@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T12:47:00-03:00",
+  "atualizadoEm": "2026-12-08T13:22:00-03:00",
   "itens": [
     {
       "titulo": "Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai",
@@ -180,51 +180,6 @@
       "tema": "cafe",
       "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação.",
       "regiao": "Brasil"
-    },
-    {
-      "titulo": "Preço do leite ao produtor cai 9,15% em dois meses e chega a R$ 2,62 por litro",
-      "fonte": "Portal do Agronegócio",
-      "data": "04/12/2026",
-      "url": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro",
-      "tema": "leite",
-      "impacto": "O valor de R$ 2,62 é a média nacional; em Minas, o leite negociado entre indústrias caiu para R$ 2,75 por litro em outubro.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Arroba do boi gordo perde força no mercado futuro e negócios desaceleram",
-      "fonte": "Canal Rural",
-      "data": "04/12/2026",
-      "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/",
-      "tema": "boi",
-      "impacto": "Escalas de abate mais longas e dificuldade para vender carne reduziram o ritmo de compra dos frigoríficos.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Exportação agro de Minas à UE cai 4,8%, mesmo com acordo",
-      "fonte": "TV Sim Brasil",
-      "data": "03/12/2026",
-      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/03/exportacao-agro-minas-ue-cai-4-8-mesmo-acordo",
-      "tema": "mercado",
-      "impacto": "Entre maio e setembro a receita caiu, puxada pelo café, embora o volume embarcado tenha crescido 18,1%.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "MDA avança na construção do Plano Inova Leite 2035 com participação da indústria",
-      "fonte": "Canal Rural",
-      "data": "02/12/2026",
-      "url": "https://canalrural.com.br/pecuaria/mda-avanca-na-construcao-do-plano-inova-leite-2035-com-participacao-da-industria",
-      "tema": "leite",
-      "impacto": "O ministério discute com empresas um plano para a cadeia do leite, com foco na agricultura familiar, em meio à queda do preço ao produtor e à alta de custos.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Agronegócio mineiro tem queda, mas mantém segundo maior VBP do País",
-      "fonte": "Diário do Comércio",
-      "data": "01/12/2026",
-      "url": "https://diariodocomercio.com.br/agronegocio/vbp-minas-gerais-175-bilhoes-2026/",
-      "tema": "mercado",
-      "impacto": "O valor da produção de Minas em 2026 é estimado em R$ 175,61 bilhões, com avanço de café, soja e feijão e recuo de leite, frango e suínos.",
-      "regiao": "Minas Gerais"
     }
   ]
 }
