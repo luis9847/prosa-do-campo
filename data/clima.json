@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-08T12:47:00-03:00",
+  "atualizadoEm": "2026-12-08T13:22:00-03:00",
   "noticias": [
+    {
+      "titulo": "Aviso de tempestade",
+      "fonte": "INMET",
+      "data": "08/12/2026",
+      "url": "https://avisos.inmet.gov.br/56617",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Chuva de 20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e possibilidade de granizo; há baixo risco de danos em plantações, quedas de galhos e alagamentos.",
+      "validade": "2026-12-08T23:59:00-03:00"
+    },
     {
       "titulo": "Feriado: Tempestade ameaça BH e 88% dos municípios mineiros",
       "fonte": "Estado de Minas",
@@ -10,16 +20,6 @@
       "regiao": "Minas Gerais",
       "impacto": "Avisos amarelos do Inmet para tempestade, com possibilidade de granizo, cobrem 749 cidades em 08/12 e 665 em 09/12.",
       "validade": "2026-12-09T23:59:00-03:00"
-    },
-    {
-      "titulo": "Tempestade e granizo em MG: 749 cidades sob alerta nesta terça (8); veja lista",
-      "fonte": "Itatiaia",
-      "data": "08/12/2026",
-      "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/tempestade-e-granizo-em-mg-749-cidades-sob-alerta-nesta-terca-8-veja-lista/",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "O alerta desta terça prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo em quase todas as regiões do estado.",
-      "validade": "2026-12-08T23:59:00-03:00"
     },
     {
       "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
