@@ -1,25 +1,25 @@
 {
-  "atualizadoEm": "2026-12-07T18:27:00-03:00",
+  "atualizadoEm": "2026-12-08T12:47:00-03:00",
   "noticias": [
     {
-      "titulo": "Inmet emite três alertas de chuva e tempestade para regiões de Minas",
+      "titulo": "Feriado: Tempestade ameaça BH e 88% dos municípios mineiros",
       "fonte": "Estado de Minas",
-      "data": "07/12/2026",
-      "url": "https://www.em.com.br/gerais/2026/12/7550270-inmet-emite-tres-alertas-de-chuva-e-tempestade-para-regioes-de-minas.html",
+      "data": "08/12/2026",
+      "url": "https://www.em.com.br/gerais/2026/12/7550769-feriado-tempestade-ameaca-bh-e-88-dos-municipios-mineiros.html",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "Avisos de tempestade, acumulado e chuva intensa valem até as 23h59 de 07/12 e alcançam, entre outras, o Triângulo, o Sul, a Zona da Mata, o Noroeste e o Norte.",
-      "validade": "2026-12-07T23:59:00-03:00"
+      "impacto": "Avisos amarelos do Inmet para tempestade, com possibilidade de granizo, cobrem 749 cidades em 08/12 e 665 em 09/12.",
+      "validade": "2026-12-09T23:59:00-03:00"
     },
     {
-      "titulo": "Chuva forte em Minas: Inmet coloca 117 cidades em alerta laranja de perigo",
-      "fonte": "O Tempo",
-      "data": "07/12/2026",
-      "url": "https://www.otempo.com.br/cidades/2026/12/7/chuva-forte-em-minas-inmet-coloca-117-cidades-em-alerta-laranja-de-perigo",
+      "titulo": "Tempestade e granizo em MG: 749 cidades sob alerta nesta terça (8); veja lista",
+      "fonte": "Itatiaia",
+      "data": "08/12/2026",
+      "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/tempestade-e-granizo-em-mg-749-cidades-sob-alerta-nesta-terca-8-veja-lista/",
       "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "O alerta laranja vale até as 23h59 de 07/12, com cidades como Varginha, Poços de Caldas e Pouso Alegre e previsão de até 100 mm no dia.",
-      "validade": "2026-12-07T23:59:00-03:00"
+      "regiao": "Minas Gerais",
+      "impacto": "O alerta desta terça prevê até 50 mm no dia, ventos de 40 a 60 km/h e granizo em quase todas as regiões do estado.",
+      "validade": "2026-12-08T23:59:00-03:00"
     },
     {
       "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
@@ -49,6 +49,15 @@
       "regiao": "Brasil",
       "impacto": "A previsão aponta pancadas no Triângulo, no oeste, no centro-sul e na Zona da Mata, com o solo encharcado e instabilidade até quarta (09/12).",
       "validade": "2026-12-09T23:59:00-03:00"
+    },
+    {
+      "titulo": "Chuva em BH chega a 20% do esperado em dezembro; metade de MG em alerta",
+      "fonte": "Estado de Minas",
+      "data": "06/12/2026",
+      "url": "https://www.em.com.br/gerais/2026/12/7549877-chuva-em-bh-chega-a-20-do-esperado-em-dezembro-metade-de-mg-em-alerta.html",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Além da chuva em boa parte do estado, a reportagem aponta que o Norte de Minas pode ter até 38 °C e umidade do ar de até 20%."
     },
     {
       "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",

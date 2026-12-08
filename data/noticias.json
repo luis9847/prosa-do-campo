@@ -1,6 +1,33 @@
 {
-  "atualizadoEm": "2026-12-07T18:27:00-03:00",
+  "atualizadoEm": "2026-12-08T12:47:00-03:00",
   "itens": [
+    {
+      "titulo": "Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai",
+      "fonte": "CNN Brasil",
+      "data": "08/12/2026",
+      "url": "https://cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026",
+      "tema": "mercado",
+      "impacto": "Por volta das 12h30 a moeda era vendida a R$ 5,7765, movimento que mexe com o preço em reais de exportações e insumos importados.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Dólar sobe forte e deve sustentar mercado brasileiro de soja",
+      "fonte": "SAFRAS & Mercado",
+      "data": "08/12/2026",
+      "url": "https://safras.com.br/dolar-sobe-forte-e-deve-sustentar-mercado-brasileiro-de-soja",
+      "tema": "graos",
+      "impacto": "A alta do câmbio tende a dar suporte à soja no mercado interno, enquanto o setor espera o relatório do USDA na quinta (10/12).",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Frango sobe no atacado paulista, enquanto suíno vivo recua no estado",
+      "fonte": "GuaíraNews",
+      "data": "08/12/2026",
+      "url": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/",
+      "tema": "mercado",
+      "impacto": "Pelo Cepea, o suíno vivo em Minas subiu 0,40% em 07/12, para R$ 5,05 por quilo.",
+      "regiao": "Brasil"
+    },
     {
       "titulo": "Dólar cai a R$ 5,69 com novo pacote fiscal",
       "fonte": "Money Times",
@@ -83,6 +110,33 @@
       "regiao": "Brasil"
     },
     {
+      "titulo": "Café arábica e açúcar cristal sobem enquanto milho recua",
+      "fonte": "Brasil 61",
+      "data": "07/12/2026",
+      "url": "https://brasil61.com/n/cafe-arabica-e-acucar-cristal-sobem-enquanto-milho-recua-pagr266695",
+      "tema": "cafe",
+      "impacto": "O indicador Cepea do arábica subiu 2,29% no dia, para R$ 1.653,88 a saca, e o do robusta caiu 1,98%.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Comercialização da safrinha 2026 de milho atinge 71,7% no Centro-Sul – Safras",
+      "fonte": "SAFRAS & Mercado",
+      "data": "07/12/2026",
+      "url": "https://safras.com.br/comercializacao-da-safrinha-2026-de-milho-atinge-717-no-centro-sul-safras",
+      "tema": "graos",
+      "impacto": "Em Minas, 64,2% da safrinha de milho já foi negociada, abaixo do índice do Centro-Sul.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Semana inicia com reajustes positivos para a arroba do boi gordo",
+      "fonte": "Canal Rural",
+      "data": "07/12/2026",
+      "url": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/",
+      "tema": "boi",
+      "impacto": "Na abertura da semana, a média da arroba em Minas apurada pela Safras foi de R$ 394,12.",
+      "regiao": "Brasil"
+    },
+    {
       "titulo": "Queda de 5,9% no preço do leite em Minas Gerais pressiona produtor",
       "fonte": "Diário do Comércio",
       "data": "06/12/2026",
@@ -99,15 +153,6 @@
       "tema": "cafe",
       "impacto": "Os vencedores do concurso, que teve 1.982 amostras inscritas, serão anunciados na quinta (10/12) em Belo Horizonte.",
       "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Preços do boi seguem firmes no Brasil, mas impasse entre pecuaristas e indústrias se intensifica",
-      "fonte": "SAFRAS & Mercado",
-      "data": "04/12/2026",
-      "url": "https://safras.com.br/precos-do-boi-seguem-firmes-no-brasil-mas-impasse-entre-pecuaristas-e-industrias-se-intensifica",
-      "tema": "boi",
-      "impacto": "Em Uberaba, a arroba a prazo foi citada a R$ 393 em 03/12, acima dos R$ 390 da semana anterior.",
-      "regiao": "Brasil"
     },
     {
       "titulo": "Expansão do plantio projeta safra recorde de 19,6 milhões de toneladas",
@@ -128,33 +173,6 @@
       "regiao": "Minas Gerais"
     },
     {
-      "titulo": "Volatilidade nos preços trava comercialização de soja no Brasil",
-      "fonte": "SAFRAS & Mercado",
-      "data": "04/12/2026",
-      "url": "https://safras.com.br/volatilidade-nos-precos-trava-comercializacao-de-soja-no-brasil",
-      "tema": "graos",
-      "impacto": "Com Chicago e câmbio em direções opostas, a semana teve poucos negócios de soja e produtores à espera de preços melhores.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Brasil deve encerrar semana com lentidão nas negociações de milho",
-      "fonte": "SAFRAS & Mercado",
-      "data": "04/12/2026",
-      "url": "https://safras.com.br/brasil-deve-encerrar-semana-com-lentidao-nas-negociacoes-de-milho",
-      "tema": "graos",
-      "impacto": "Compradores se dizem abastecidos para a virada do ano e esperam preços menores, com Uberlândia citada entre R$ 60 e R$ 61 a saca.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Boi gordo supera R$ 400 por arroba e mercado registra novo recorde histórico",
-      "fonte": "Folha Agrícola",
-      "data": "04/12/2026",
-      "url": "https://folhaagricola.com.br/2026/12/04/boi-gordo-supera-r-400-por-arroba-e-mercado-registra-novo-recorde-historico/",
-      "tema": "boi",
-      "impacto": "A média em São Paulo passou de R$ 400 por arroba, e o boi-China em Minas é citado a R$ 397 no fim de novembro.",
-      "regiao": "Brasil"
-    },
-    {
       "titulo": "StoneX estima safra 27/28 de café do Brasil em 71,3 mi sacas, queda de 7,6%",
       "fonte": "Investing.com (Reuters)",
       "data": "04/12/2026",
@@ -173,31 +191,22 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Boi gordo e suíno recuam, enquanto frango fecha estável no país",
-      "fonte": "Brasil 61",
-      "data": "03/12/2026",
-      "url": "https://brasil61.com/n/boi-gordo-e-suino-recuam-enquanto-frango-fecha-estavel-no-pais-pagr266688",
-      "tema": "mercado",
-      "impacto": "Pelo Cepea, o suíno vivo em Minas ficou estável em R$ 5,02 por quilo em 03/12 e o boi gordo em São Paulo recuou 0,03%.",
+      "titulo": "Arroba do boi gordo perde força no mercado futuro e negócios desaceleram",
+      "fonte": "Canal Rural",
+      "data": "04/12/2026",
+      "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/",
+      "tema": "boi",
+      "impacto": "Escalas de abate mais longas e dificuldade para vender carne reduziram o ritmo de compra dos frigoríficos.",
       "regiao": "Brasil"
     },
     {
-      "titulo": "Café dá continuidade à recuperação das cotações em NY, apesar dos sinais de ampla oferta",
-      "fonte": "SAFRAS & Mercado",
+      "titulo": "Exportação agro de Minas à UE cai 4,8%, mesmo com acordo",
+      "fonte": "TV Sim Brasil",
       "data": "03/12/2026",
-      "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta",
-      "tema": "cafe",
-      "impacto": "O arábica de março/27 subiu 1,95% em Nova York na quinta, mas o aumento dos estoques certificados e a expectativa de safra grande no Brasil em 2027 limitam a alta.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Queda do suíno se confirma em novembro e passa de 10% em algumas regiões, diz Cepea",
-      "fonte": "Agrimídia",
-      "data": "03/12/2026",
-      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/03/queda-do-suino-se-confirma-em-novembro-e-passa-de-10-em-algumas-regioes-diz-cepea/",
+      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/03/exportacao-agro-minas-ue-cai-4-8-mesmo-acordo",
       "tema": "mercado",
-      "impacto": "O Cepea aponta recuo do suíno vivo em novembro frente a outubro, o que reduz a receita do suinocultor.",
-      "regiao": "Brasil"
+      "impacto": "Entre maio e setembro a receita caiu, puxada pelo café, embora o volume embarcado tenha crescido 18,1%.",
+      "regiao": "Minas Gerais"
     },
     {
       "titulo": "MDA avança na construção do Plano Inova Leite 2035 com participação da indústria",
@@ -209,22 +218,13 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Café Arábica avança com suporte do dólar; robusta atinge menor valor real desde 2024",
-      "fonte": "Folha Agrícola",
-      "data": "02/12/2026",
-      "url": "https://folhaagricola.com.br/2026/12/02/cafe-arabica-avanca-com-suporte-do-dolar-robusta-atinge-menor-valor-real-desde-2024/",
-      "tema": "cafe",
-      "impacto": "Segundo o Cepea, o arábica subiu em novembro com o dólar mais alto e os estoques baixos na bolsa de Nova York, enquanto o robusta chegou ao menor nível real desde janeiro de 2024.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Queda de 2,93% no preço do leite a ser pago em dezembro/26",
-      "fonte": "eDairy News Brasil",
+      "titulo": "Agronegócio mineiro tem queda, mas mantém segundo maior VBP do País",
+      "fonte": "Diário do Comércio",
       "data": "01/12/2026",
-      "url": "https://br.edairynews.com/queda-293-preco-leite-pago-em-dezembro-26",
-      "tema": "leite",
-      "impacto": "O Conseleite-MG apontou queda de 2,93% no valor de referência do leite entregue em novembro; o texto traz a tabela só como imagem, sem o valor em reais.",
-      "regiao": "Brasil"
+      "url": "https://diariodocomercio.com.br/agronegocio/vbp-minas-gerais-175-bilhoes-2026/",
+      "tema": "mercado",
+      "impacto": "O valor da produção de Minas em 2026 é estimado em R$ 175,61 bilhões, com avanço de café, soja e feijão e recuo de leite, frango e suínos.",
+      "regiao": "Minas Gerais"
     }
   ]
 }
