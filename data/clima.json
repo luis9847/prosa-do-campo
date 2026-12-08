@@ -1,6 +1,26 @@
 {
-  "atualizadoEm": "2026-12-08T13:22:00-03:00",
+  "atualizadoEm": "2026-12-08T18:26:00-03:00",
   "noticias": [
+    {
+      "titulo": "BH sai dos alertas de tempestade na semana, mas Minas prossegue",
+      "fonte": "Estado de Minas",
+      "data": "08/12/2026",
+      "url": "https://www.em.com.br/gerais/2026/12/7550940-bh-sai-dos-alertas-de-tempestade-na-semana-mas-minas-prossegue.html",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "O Inmet tem avisos amarelos de tempestade de 09/12 a 11/12, principalmente no Sul e Sudoeste de Minas, no Triângulo e no Alto Paranaíba.",
+      "validade": "2026-12-11T23:59:00-03:00"
+    },
+    {
+      "titulo": "Áreas de instabilidade trazem risco de temporais a SP e MG na quarta (9/12)",
+      "fonte": "Agrolink",
+      "data": "08/12/2026",
+      "url": "https://www.agrolink.com.br/agrotempo/noticia/areas-de-instabilidade-trazem-risco-de-temporais-a-sp-e-mg-na-quarta--9-12-_522058.html",
+      "tema": "calor",
+      "regiao": "Minas Gerais",
+      "impacto": "Há risco de temporais no centro-sul e no leste, enquanto o Norte de Minas tende a ficar mais seco, com até 37 °C.",
+      "validade": "2026-12-10T09:00:00-03:00"
+    },
     {
       "titulo": "Aviso de tempestade",
       "fonte": "INMET",

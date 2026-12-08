@@ -1,14 +1,32 @@
 {
-  "atualizadoEm": "2026-12-08T13:22:00-03:00",
+  "atualizadoEm": "2026-12-08T18:26:00-03:00",
   "itens": [
     {
-      "titulo": "Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai",
-      "fonte": "CNN Brasil",
+      "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+      "fonte": "Money Times",
       "data": "08/12/2026",
-      "url": "https://cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026",
+      "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
       "tema": "mercado",
-      "impacto": "Por volta das 12h30 a moeda era vendida a R$ 5,7765, movimento que mexe com o preço em reais de exportações e insumos importados.",
+      "impacto": "A alta do dólar no fechamento de terça mexe com o valor em reais das exportações do campo e dos insumos importados.",
       "regiao": "Brasil"
+    },
+    {
+      "titulo": "Café cai 1,01% em Minas e lidera o recuo do agro nesta terça",
+      "fonte": "O Tempo",
+      "data": "08/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026",
+      "tema": "cafe",
+      "impacto": "No resumo do dia, o café aparece a R$ 1.705 a saca em Araguari e Patrocínio, com soja e milho estáveis e leve queda do feijão.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Vinhos de inverno de Minas avançam em pesquisa para obter Denominação de Origem",
+      "fonte": "Diário do Comércio",
+      "data": "08/12/2026",
+      "url": "https://diariodocomercio.com.br/agronegocio/vinhos-inverno-minas-denominacao-origem/",
+      "tema": "mercado",
+      "impacto": "Pesquisa liderada pela Epamig busca comprovar a influência do terroir do Sul de Minas nos vinhos, com conclusão prevista para 2028.",
+      "regiao": "Sul de Minas"
     },
     {
       "titulo": "Dólar sobe forte e deve sustentar mercado brasileiro de soja",
@@ -146,6 +164,15 @@
       "regiao": "Minas Gerais"
     },
     {
+      "titulo": "Entregas de fertilizantes em Minas Gerais caíram 18% nos nove primeiros meses de 2026",
+      "fonte": "Diário do Comércio",
+      "data": "06/12/2026",
+      "url": "https://diariodocomercio.com.br/agronegocio/entregas-fertilizantes-mg-cairam/",
+      "tema": "graos",
+      "impacto": "De janeiro a setembro foram 2,61 milhões de toneladas, e a Faemg aponta custo alto e menos crédito de custeio, com risco para a produtividade.",
+      "regiao": "Minas Gerais"
+    },
+    {
       "titulo": "Concurso da Emater-MG anuncia na próxima semana os melhores cafés de Minas Gerais",
       "fonte": "Agência Minas",
       "data": "04/12/2026",
@@ -180,6 +207,15 @@
       "tema": "cafe",
       "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação.",
       "regiao": "Brasil"
+    },
+    {
+      "titulo": "Exportação agro de Minas à UE cai 4,8%, mesmo com acordo",
+      "fonte": "TV Sim Brasil",
+      "data": "03/12/2026",
+      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/03/exportacao-agro-minas-ue-cai-4-8-mesmo-acordo",
+      "tema": "mercado",
+      "impacto": "Entre maio e setembro a receita recuou apesar do volume 18,1% maior, puxada pelo café, que rendeu 9,67% menos.",
+      "regiao": "Minas Gerais"
     }
   ]
 }
