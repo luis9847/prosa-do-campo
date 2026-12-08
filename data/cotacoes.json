@@ -1,962 +1,953 @@
 {
- "atualizadoEm": "2026-12-08T12:47:00-03:00",
- "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
- "dolar": {
-  "valor": 5.7765,
-  "variacaoPct": 1.5,
-  "hora": "12h30",
-  "data": "08/12/2026",
-  "tipo": "Pregão (estimativa)",
-  "ptax": "R$ 5,6706 (de 07/12)",
-  "fonte": "CNN Brasil (pregão de 08/12) e Piranot (PTAX de 07/12)",
-  "url": "https://cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026",
-  "nota": "Valor durante o pregão, por volta das 12h30 de 08/12: não é fechamento. A alta de 1,50% foi calculada sobre o fechamento de 07/12 usado no site (R$ 5,6914, Money Times); a CNN Brasil informa +1,6%. Há divergência sobre o fechamento de 07/12: CNN Brasil, IstoÉ Dinheiro e NX1 trazem R$ 5,6941 (−0,24%). Mais cedo, às 9h55, IstoÉ Dinheiro e BPMoney marcavam R$ 5,756 (+1,13%). A PTAX de 08/12 ainda não tinha fechado; a primeira parcial de venda foi de R$ 5,7645 (BPMoney).",
-  "linhas": [
-   {
-    "hora": "12h30",
-    "sub": "08/12, pregão (estimativa)",
-    "valor": "R$ 5,7765",
-    "variacao": "+1,50%",
-    "cls": "up",
-    "fonte": "CNN Brasil",
-    "url": "https://cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026"
-   },
-   {
-    "hora": "07/12",
-    "sub": "fechamento",
-    "valor": "R$ 5,6914",
-    "variacao": "−0,30%",
-    "cls": "down",
-    "fonte": "Money Times",
-    "url": "https://moneytimes.com.br/dolar-7-12-26-lils"
-   },
-   {
-    "hora": "07/12",
-    "sub": "PTAX (venda)",
-    "valor": "R$ 5,6706",
-    "variacao": "−0,40%",
-    "cls": "down",
-    "fonte": "Piranot (Banco Central)",
-    "url": "https://www.piranot.com.br/2026/12/07/noticias/economia/dolar-ptax-fecha-em-r-56706-nesta-segunda-feira-07-12-2026-veja-a/"
-   }
+  "atualizadoEm": "2026-12-08T13:22:00-03:00",
+  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
+  "dolar": {
+    "valor": 5.6914,
+    "variacaoPct": -0.3,
+    "hora": "fechamento",
+    "data": "07/12/2026",
+    "tipo": "Fechamento",
+    "ptax": "R$ 5,6706 (07/12)",
+    "fonte": "Money Times (fechamento de 07/12) e Piranot (PTAX de 07/12)",
+    "url": "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
+    "nota": "O fechamento confirmado mais recente é de 07/12. A cotação intradiária de 08/12 não foi usada por não ser fechamento confirmado; a PTAX de 08/12 ainda não estava disponível na coleta.",
+    "linhas": [
+      {
+        "hora": "fechamento",
+        "sub": "07/12",
+        "valor": "R$ 5,6914",
+        "variacao": "−0,30%",
+        "cls": "down",
+        "fonte": "Money Times",
+        "url": "https://www.moneytimes.com.br/dolar-7-12-26-lils/"
+      },
+      {
+        "hora": "PTAX (venda)",
+        "sub": "07/12",
+        "valor": "R$ 5,6706",
+        "variacao": "−0,40%",
+        "cls": "down",
+        "fonte": "Piranot (Banco Central)",
+        "url": "https://www.piranot.com.br/cotacao-dolar-hoje/"
+      }
+    ]
+  },
+  "ticker": [
+    {
+      "k": "Boi Minas (média)",
+      "v": "394,12",
+      "u": "R$/@",
+      "d": "07/12",
+      "dir": 1,
+      "fonte": {
+        "t": "Safras & Mercado via Canal Rural",
+        "u": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/"
+      }
+    },
+    {
+      "k": "Boi Sul de Minas",
+      "v": "384,00",
+      "u": "R$/@",
+      "d": "04/12",
+      "dir": 1
+    },
+    {
+      "k": "Soja MG",
+      "v": "154,50",
+      "u": "R$/sc",
+      "d": "07/12",
+      "dir": -1,
+      "fonte": {
+        "t": "BBM via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+      },
+      "comparacao": {
+        "produto": "Soja MG",
+        "unidade": "R$/sc",
+        "fonte": "BBM via O Tempo",
+        "data": "07/12",
+        "atual": "154,50",
+        "anterior": 155
+      }
+    },
+    {
+      "k": "Milho MG",
+      "v": "62,00",
+      "u": "R$/sc",
+      "d": "07/12",
+      "dir": -1
+    },
+    {
+      "k": "Café Guaxupé",
+      "v": "1.668,00",
+      "u": "R$/sc",
+      "d": "07/12, fech.",
+      "dir": -1,
+      "fonte": {
+        "t": "Café em Foco, Muzambinho.com",
+        "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
+      }
+    },
+    {
+      "k": "Café Varginha",
+      "v": "1.700,00",
+      "u": "R$/sc",
+      "d": "07/12, fech.",
+      "dir": -1
+    },
+    {
+      "k": "Café Poços",
+      "v": "1.660,00",
+      "u": "R$/sc",
+      "d": "07/12, fech.",
+      "dir": -1
+    },
+    {
+      "k": "Café Machado",
+      "v": "1.650,00",
+      "u": "R$/sc",
+      "d": "07/12, fech.",
+      "dir": -1
+    },
+    {
+      "k": "Café Araguari",
+      "v": "1.730,00",
+      "u": "R$/sc",
+      "d": "07/12, fech.",
+      "dir": 1
+    },
+    {
+      "k": "Feijão",
+      "v": "340,96",
+      "u": "R$/sc",
+      "d": "07/12",
+      "dir": 0
+    },
+    {
+      "k": "Leite MG",
+      "v": "2,81",
+      "u": "R$/litro",
+      "d": "out/26",
+      "dir": null,
+      "fonte": {
+        "t": "Conseleite-MG via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+      }
+    },
+    {
+      "k": "Frango MG",
+      "v": "5,30",
+      "u": "R$/kg",
+      "d": "07/12",
+      "dir": -1
+    }
+  ],
+  "paineis": [
+    {
+      "icone": "boi",
+      "titulo": "Boi de corte",
+      "sub": "R$ por arroba",
+      "blocos": [
+        {
+          "titulo": "Mercado físico em Minas",
+          "colunas": [
+            "Praça",
+            "Boi à vista",
+            "Boi a prazo (30 dias)",
+            "Vaca gorda à vista",
+            "Data"
+          ],
+          "linhas": [
+            [
+              "Sul de Minas",
+              {
+                "t": "384,00",
+                "cls": "val"
+              },
+              "388,00",
+              "359,00",
+              {
+                "t": "04/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Triângulo",
+              {
+                "t": "391,00",
+                "cls": "val"
+              },
+              "395,00",
+              "368,00",
+              {
+                "t": "04/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Belo Horizonte",
+              {
+                "t": "393,00",
+                "cls": "val"
+              },
+              "397,00",
+              "371,00",
+              {
+                "t": "04/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Norte de Minas",
+              {
+                "t": "391,00",
+                "cls": "val"
+              },
+              "395,00",
+              "363,00",
+              {
+                "t": "04/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Média de Minas (Safras & Mercado)",
+              {
+                "t": "394,12",
+                "cls": "val"
+              },
+              "sem dado",
+              "sem dado",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "nota": "Preços em R$ por arroba. Boi à vista, a prazo e vaca gorda são das tabelas da Scot Consultoria de 04/12, valores brutos; não consegui confirmar tabela mais nova. Há outras metodologias, com valores diferentes: a Safras & Mercado traz a média de Minas de R$ 394,12 em 07/12 (R$ 393,65 em 03/12), sem informar a modalidade, e Uberaba a R$ 393,00 a prazo em 04/12; a CMA, publicada pelo Canal Rural, mostra Minas a R$ 393,00 em 07/12; a Faemg, publicada pelo O Tempo, o Triângulo a R$ 389,00 (07/12) e, na tabela de 02/12, Norte a R$ 383,00, Grande BH a R$ 388,00 e Sul a R$ 384,00.",
+          "fontes": [
+            {
+              "t": "Scot Consultoria, boi gordo (04/12)",
+              "u": "https://www.scotconsultoria.com.br/cotacoes/boi-gordo/"
+            },
+            {
+              "t": "Scot Consultoria, vaca gorda (04/12)",
+              "u": "https://www.scotconsultoria.com.br/cotacoes/vaca-gorda/"
+            },
+            {
+              "t": "Safras & Mercado, média de Minas (07/12), via Canal Rural",
+              "u": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/"
+            },
+            {
+              "t": "Canal Rural (CMA), Minas (07/12)",
+              "u": "https://www.canalrural.com.br/cotacoes/boi/"
+            },
+            {
+              "t": "Safras & Mercado, Uberaba (04/12), via Floresta Notícias",
+              "u": "https://www.florestanoticias.com/2026/12/07/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/"
+            },
+            {
+              "t": "O Tempo, dado da Faemg (07/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+            },
+            {
+              "t": "O Tempo, praças da Faemg (02/12)",
+              "u": "https://www.otempo.com.br/agro/boi-gordo"
+            }
+          ]
+        },
+        {
+          "colunas": [
+            "Praça",
+            "Preço",
+            "Variação",
+            "Data"
+          ],
+          "linhas": [
+            [
+              "Norte de Minas (faixa de negócios)",
+              {
+                "t": "390 a 400",
+                "cls": "val"
+              },
+              {
+                "t": "+5 na semana",
+                "cls": "up"
+              },
+              {
+                "t": "24/11",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "nota": "Outra fonte e outra metodologia, por isso o número difere da Scot. Novilha e bezerro de Minas: ainda sem preço confirmado.",
+          "fontes": [
+            {
+              "t": "Floresta Notícias, com dados do Cepea",
+              "u": "https://www.florestanoticias.com/2026/11/25/boi-gordo-registra-novas-altas-mas-mercado-da-sinais-de-estabilizacao-aponta-cepea/"
+            }
+          ],
+          "titulo": "Faixa de negócios citada pelo Cepea"
+        },
+        {
+          "titulo": "Referências nacionais (fora de Minas)",
+          "colunas": [
+            "Indicador",
+            "Preço",
+            "Variação",
+            "Data"
+          ],
+          "linhas": [
+            [
+              {
+                "t": "Boi gordo Esalq/B3, São Paulo",
+                "s": "R$ por arroba, à vista"
+              },
+              {
+                "t": "397,50",
+                "cls": "val"
+              },
+              "estável",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Boi gordo, contrato B3 dez/26",
+                "s": "R$ por arroba, fechamento"
+              },
+              {
+                "t": "401,30",
+                "cls": "val"
+              },
+              {
+                "t": "−0,67%",
+                "cls": "down"
+              },
+              {
+                "t": "03/12",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "fontes": [
+            {
+              "t": "Brasil 61 (Cepea/Esalq, 07/12)",
+              "u": "https://brasil61.com/n/boi-gordo-fica-estavel-frango-sobe-e-suino-recua-no-pais-pagr266694"
+            },
+            {
+              "t": "GuaíraNews (Cepea, 07/12)",
+              "u": "https://www.guairanews.com/2026/12/07/boi-gordo-cotacao-arroba-7-dezembro-2026/"
+            },
+            {
+              "t": "Canal Rural (B3, 03/12)",
+              "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/"
+            }
+          ],
+          "nota": "Indicador Cepea/Esalq: R$ 397,50 em 07/12, o mesmo de 04/12. Contrato de dezembro da B3: R$ 401,30 no fechamento de 03/12 (R$ 404,00 em 02/12), segundo o Canal Rural. Não confirmei fechamentos mais novos do contrato."
+        }
+      ]
+    },
+    {
+      "icone": "leite",
+      "titulo": "Leite",
+      "sub": "R$ por litro, Minas Gerais",
+      "blocos": [
+        {
+          "colunas": [
+            "Referência",
+            "Preço",
+            "Período"
+          ],
+          "linhas": [
+            [
+              "Conseleite-MG, valor de referência",
+              {
+                "t": "2,81",
+                "cls": "val"
+              },
+              {
+                "t": "leite de outubro",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Cepea, pago ao produtor mineiro",
+              {
+                "t": "2,71",
+                "cls": "val"
+              },
+              {
+                "t": "pago em novembro",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "nota": "São dois indicadores diferentes, por isso os valores não são comparáveis entre si. Cepea: R$ 2,71 por litro no pagamento de novembro (leite entregue em outubro), queda de 5,9% sobre os R$ 2,88 de outubro (Diário do Comércio, 06/12). Conseleite-MG: o valor em reais segue o do leite de outubro; para o leite entregue em novembro, projeta ajuste de −R$ 0,0822 por litro (MilkPoint, 26/11), e o eDairy News (01/12) fala em queda de 2,93%. O leite spot (negociado entre indústrias) ficou em R$ 2,75 em Minas na média de outubro (Portal do Agronegócio, 04/12); não é preço pago ao produtor.",
+          "fontes": [
+            {
+              "t": "O Tempo (Conseleite-MG, 07/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+            },
+            {
+              "t": "Diário do Comércio (Cepea, 06/12)",
+              "u": "https://diariodocomercio.com.br/agronegocio/preco-leite-minas-gerais-novas-quedas/"
+            },
+            {
+              "t": "MilkPoint (Conseleite-MG, 26/11)",
+              "u": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitemg-projeta-ajuste-de-00822-rlitro-no-leite-entregue-em-novembro-243071/"
+            },
+            {
+              "t": "Portal do Agronegócio, leite spot (04/12)",
+              "u": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "icone": "grao",
+      "titulo": "Grãos e feijão",
+      "sub": "R$ por saca",
+      "blocos": [
+        {
+          "colunas": [
+            "Produto e praça",
+            "Preço",
+            "Dia",
+            "Data"
+          ],
+          "linhas": [
+            [
+              {
+                "t": "Soja",
+                "s": "Uberlândia e Uberaba"
+              },
+              {
+                "t": "154,50",
+                "cls": "val"
+              },
+              {
+                "t": "−0,50%",
+                "cls": "down"
+              },
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Milho",
+                "s": "Uberlândia e Uberaba"
+              },
+              {
+                "t": "62,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,64%",
+                "cls": "down"
+              },
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Feijão",
+                "s": "Paracatu e Unaí"
+              },
+              {
+                "t": "340,96",
+                "cls": "val"
+              },
+              "estável",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "nota": "A variação do dia é a média das praças acompanhadas, por isso pode não bater com a diferença entre os preços de referência. Soja: R$ 155,00 em 04/12 para R$ 154,50 em 07/12 (−0,32% na referência; −0,50% na média). Milho: R$ 62,25 para R$ 62,00 (−0,40% na referência; −0,64% na média). Feijão: estável em R$ 340,96. A página de 08/12 do O Tempo já aparecia na busca, mas não abriu na coleta do meio-dia; por isso os valores são os de 07/12.",
+          "fontes": [
+            {
+              "t": "O Tempo, com dados da BBM (07/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "icone": "cesta",
+      "titulo": "Outros produtos",
+      "sub": "Minas Gerais",
+      "blocos": [
+        {
+          "colunas": [
+            "Produto",
+            "Preço",
+            "Dia",
+            "Data"
+          ],
+          "linhas": [
+            [
+              {
+                "t": "Frango",
+                "s": "R$ por kg, Avimig"
+              },
+              {
+                "t": "5,30",
+                "cls": "val"
+              },
+              "estável",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Suíno vivo",
+                "s": "R$ por kg, posto, Minas, Cepea"
+              },
+              {
+                "t": "5,05",
+                "cls": "val"
+              },
+              {
+                "t": "+0,40%",
+                "cls": "up"
+              },
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Algodão em pluma",
+                "s": "R$ por kg, Conab"
+              },
+              {
+                "t": "9,78",
+                "cls": "val"
+              },
+              "sem dado",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Banana prata",
+                "s": "R$ por kg, atacado de BH, CeasaMinas"
+              },
+              {
+                "t": "4,50",
+                "cls": "val"
+              },
+              "sem dado",
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "nota": "Frango, algodão e banana são os valores de 07/12; a página de 08/12 do O Tempo não abriu na coleta do meio-dia. Frango: R$ 5,30, sem variação no dia segundo o O Tempo. Algodão: R$ 9,78, ante R$ 9,43 em 04/12. Banana prata: R$ 4,50. Suíno vivo (Cepea): R$ 5,03 em 04/12 para R$ 5,05 em 07/12 (+0,40%). Ovos de Minas: ainda sem valor recente confirmado.",
+          "fontes": [
+            {
+              "t": "O Tempo (07/12), frango, algodão e banana",
+              "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+            },
+            {
+              "t": "GuaíraNews (Cepea), suíno (07/12)",
+              "u": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/"
+            },
+            {
+              "t": "Brasil 61 (Cepea), suíno (07/12)",
+              "u": "https://brasil61.com/n/boi-gordo-fica-estavel-frango-sobe-e-suino-recua-no-pais-pagr266694"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café",
+      "sub": "R$ por saca de 60 kg, praças de Minas Gerais",
+      "wide": true,
+      "duasColunas": true,
+      "blocos": [
+        {
+          "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 07/12",
+          "colunas": [
+            "Praça",
+            "Preço",
+            "Dia"
+          ],
+          "linhas": [
+            [
+              {
+                "t": "Guaxupé",
+                "s": "Cooxupé · Sul de Minas · 07/12"
+              },
+              {
+                "t": "1.668,00",
+                "cls": "val"
+              },
+              {
+                "t": "−1,18%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Poços de Caldas",
+                "s": "CaféPoços · Sul de Minas · 07/12"
+              },
+              {
+                "t": "1.660,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,60%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Varginha",
+                "s": "Minasul · Sul de Minas · 07/12"
+              },
+              {
+                "t": "1.700,00",
+                "cls": "val"
+              },
+              {
+                "t": "−1,16%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Machado",
+                "s": "Coopama · Sul de Minas · 07/12"
+              },
+              {
+                "t": "1.650,00",
+                "cls": "val"
+              },
+              {
+                "t": "−1,79%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Campos Gerais",
+                "s": "Coopercam · Sul de Minas · 07/12"
+              },
+              {
+                "t": "1.675,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,30%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Araguari",
+                "s": "Coocacer · Cerrado Mineiro · 07/12"
+              },
+              {
+                "t": "1.730,00",
+                "cls": "val"
+              },
+              {
+                "t": "+0,58%",
+                "cls": "up"
+              }
+            ],
+            [
+              {
+                "t": "Patrocínio",
+                "s": "Expocaccer · Cerrado Mineiro · 07/12"
+              },
+              {
+                "t": "1.735,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,86%",
+                "cls": "down"
+              }
+            ]
+          ],
+          "nota": "Fechamento de 07/12 por cooperativa (Café em Foco). A variação é a do dia, sobre 04/12, por isso não é a diferença para os preços de 03/12 que estavam no site. O Cotação do Café traz os mesmos valores em Guaxupé, Poços de Caldas, Varginha, Machado, Campos Gerais e Araguari; em Patrocínio diverge (R$ 1.750,00, sem variação). Outra referência de 07/12: O Tempo/BBM, R$ 1.710,00 em Araguari e Patrocínio (−0,61%). Os preços do pregão de 08/12 por cooperativa não foram confirmados.",
+          "fontes": [
+            {
+              "t": "Café em Foco, Muzambinho.com (07/12)",
+              "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
+            },
+            {
+              "t": "O Tempo/BBM (07/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
+            },
+            {
+              "t": "Cotação do Café (07/12)",
+              "u": "https://cotacaodocafe.com/"
+            }
+          ]
+        },
+        {
+          "titulo": "Cereja descascado · fechamento de 07/12",
+          "colunas": [
+            "Praça",
+            "Preço",
+            "Dia"
+          ],
+          "linhas": [
+            [
+              {
+                "t": "Poços de Caldas",
+                "s": "CaféPoços · 07/12"
+              },
+              {
+                "t": "1.790,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,56%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Guaxupé",
+                "s": "Cooxupé · 07/12"
+              },
+              {
+                "t": "1.775,00",
+                "cls": "val"
+              },
+              {
+                "t": "−1,11%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Varginha",
+                "s": "Minasul · 07/12"
+              },
+              {
+                "t": "1.780,00",
+                "cls": "val"
+              },
+              {
+                "t": "−1,11%",
+                "cls": "down"
+              }
+            ],
+            [
+              {
+                "t": "Patrocínio",
+                "s": "Expocaccer · 07/12"
+              },
+              {
+                "t": "1.765,00",
+                "cls": "val"
+              },
+              {
+                "t": "−0,84%",
+                "cls": "down"
+              }
+            ]
+          ],
+          "fontes": [
+            {
+              "t": "Café em Foco, Muzambinho.com (07/12)",
+              "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
+            }
+          ]
+        },
+        {
+          "titulo": "Referências nacionais, não são de Minas",
+          "colunas": [
+            "Indicador",
+            "Preço",
+            "Dia",
+            "Data"
+          ],
+          "linhas": [
+            [
+              "Arábica Cepea/Esalq",
+              {
+                "t": "1.653,88",
+                "cls": "val"
+              },
+              {
+                "t": "+2,29%",
+                "cls": "up"
+              },
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              "Robusta (conilon) Cepea",
+              {
+                "t": "854,28",
+                "cls": "val"
+              },
+              {
+                "t": "−1,98%",
+                "cls": "down"
+              },
+              {
+                "t": "07/12",
+                "cls": "dt"
+              }
+            ]
+          ],
+          "fontes": [
+            {
+              "t": "Brasil 61, Cepea (07/12)",
+              "u": "https://brasil61.com/n/cafe-arabica-e-acucar-cristal-sobem-enquanto-milho-recua-pagr266695"
+            },
+            {
+              "t": "GuaíraNews, Cepea (07/12)",
+              "u": "https://www.guairanews.com/2026/12/07/cafe-arabica-robusta-milho-acucar-cotacoes-7-dezembro-2026/"
+            }
+          ],
+          "nota": "Indicador Cepea/Esalq de 07/12. Arábica: R$ 1.616,84 em 04/12 para R$ 1.653,88 (+2,29%). Robusta: R$ 871,58 para R$ 854,28 (−1,98%)."
+        }
+      ],
+      "rodape": "Ainda sem preço confirmado de Minas para café bebida mole, rio, riado, natural fino e cafés especiais, nem para conilon em praça mineira."
+    },
+    {
+      "icone": "folha",
+      "titulo": "Hortifrúti na Ceasa Minas",
+      "sub": "média semanal, 16 a 20 de novembro",
+      "wide": true,
+      "blocos": [
+        {
+          "colunas": [
+            "Produto",
+            "R$ por kg",
+            "Semana anterior",
+            "Variação"
+          ],
+          "linhas": [
+            [
+              "Tomate longa vida extra AA",
+              {
+                "t": "14,17",
+                "cls": "val"
+              },
+              "12,00",
+              {
+                "t": "+18,06%",
+                "cls": "up"
+              }
+            ],
+            [
+              "Batata lisa Ágata especial",
+              {
+                "t": "4,00",
+                "cls": "val"
+              },
+              "5,20",
+              {
+                "t": "−23,08%",
+                "cls": "down"
+              }
+            ],
+            [
+              "Cebola amarela mineira",
+              {
+                "t": "7,83",
+                "cls": "val"
+              },
+              "8,00",
+              {
+                "t": "−2,08%",
+                "cls": "down"
+              }
+            ],
+            [
+              "Cenoura extra A",
+              {
+                "t": "2,17",
+                "cls": "val"
+              },
+              "2,17",
+              "estável"
+            ],
+            [
+              "Alho brasileiro nº 5/6",
+              {
+                "t": "18,00",
+                "cls": "val"
+              },
+              "18,00",
+              "estável"
+            ],
+            [
+              "Chuchu extra",
+              {
+                "t": "1,98",
+                "cls": "val"
+              },
+              "1,97",
+              {
+                "t": "+0,34%",
+                "cls": "up"
+              }
+            ],
+            [
+              "Pimentão verde extra",
+              {
+                "t": "2,03",
+                "cls": "val"
+              },
+              "3,70",
+              {
+                "t": "−45,05%",
+                "cls": "down"
+              }
+            ],
+            [
+              "Quiabo extra",
+              {
+                "t": "5,41",
+                "cls": "val"
+              },
+              "7,22",
+              {
+                "t": "−25,02%",
+                "cls": "down"
+              }
+            ]
+          ],
+          "nota": "Boletim semanal de preços de hortaliças da Seapa-MG, com dados da Ceasa Minas; a semana anterior é a de 9 a 13/11. O tomate deste boletim é o longa vida (o quadro anterior mostrava o italiano). É o boletim mais recente que consegui abrir, então os valores de hoje podem ser diferentes.",
+          "fontes": [
+            {
+              "t": "Abrir o boletim",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-09-11-26-2.pdf"
+            }
+          ]
+        }
+      ]
+    }
   ]
- },
- "ticker": [
-  {
-   "k": "Boi Minas (média)",
-   "v": "394,12",
-   "u": "R$/@",
-   "d": "07/12",
-   "dir": 1,
-   "fonte": {
-    "t": "Safras & Mercado via Canal Rural",
-    "u": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/"
-   }
-  },
-  {
-   "k": "Boi Sul de Minas",
-   "v": "384,00",
-   "u": "R$/@",
-   "d": "04/12",
-   "dir": 1
-  },
-  {
-   "k": "Soja MG",
-   "v": "154,50",
-   "u": "R$/sc",
-   "d": "07/12",
-   "dir": -1,
-   "fonte": {
-    "t": "BBM via O Tempo",
-    "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-   },
-   "comparacao": {
-    "produto": "Soja MG",
-    "unidade": "R$/sc",
-    "fonte": "BBM via O Tempo",
-    "data": "07/12",
-    "atual": "154,50",
-    "anterior": 155
-   }
-  },
-  {
-   "k": "Milho MG",
-   "v": "62,00",
-   "u": "R$/sc",
-   "d": "07/12",
-   "dir": -1
-  },
-  {
-   "k": "Café Guaxupé",
-   "v": "1.668,00",
-   "u": "R$/sc",
-   "d": "07/12, fech.",
-   "dir": -1,
-   "fonte": {
-    "t": "Café em Foco, Muzambinho.com",
-    "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
-   }
-  },
-  {
-   "k": "Café Varginha",
-   "v": "1.700,00",
-   "u": "R$/sc",
-   "d": "07/12, fech.",
-   "dir": -1
-  },
-  {
-   "k": "Café Poços",
-   "v": "1.660,00",
-   "u": "R$/sc",
-   "d": "07/12, fech.",
-   "dir": -1
-  },
-  {
-   "k": "Café Machado",
-   "v": "1.650,00",
-   "u": "R$/sc",
-   "d": "07/12, fech.",
-   "dir": -1
-  },
-  {
-   "k": "Café Araguari",
-   "v": "1.730,00",
-   "u": "R$/sc",
-   "d": "07/12, fech.",
-   "dir": 1
-  },
-  {
-   "k": "Feijão",
-   "v": "340,96",
-   "u": "R$/sc",
-   "d": "07/12",
-   "dir": 0
-  },
-  {
-   "k": "Leite MG",
-   "v": "2,81",
-   "u": "R$/litro",
-   "d": "out/26",
-   "dir": null,
-   "fonte": {
-    "t": "Conseleite-MG via O Tempo",
-    "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-   }
-  },
-  {
-   "k": "Frango MG",
-   "v": "5,30",
-   "u": "R$/kg",
-   "d": "07/12",
-   "dir": -1
-  }
- ],
- "paineis": [
-  {
-   "icone": "boi",
-   "titulo": "Boi de corte",
-   "sub": "R$ por arroba",
-   "blocos": [
-    {
-     "titulo": "Mercado físico em Minas",
-     "colunas": [
-      "Praça",
-      "Boi à vista",
-      "Boi a prazo (30 dias)",
-      "Vaca gorda à vista",
-      "Data"
-     ],
-     "linhas": [
-      [
-       "Sul de Minas",
-       {
-        "t": "384,00",
-        "cls": "val"
-       },
-       "388,00",
-       "359,00",
-       {
-        "t": "04/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Triângulo",
-       {
-        "t": "391,00",
-        "cls": "val"
-       },
-       "395,00",
-       "368,00",
-       {
-        "t": "04/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Belo Horizonte",
-       {
-        "t": "393,00",
-        "cls": "val"
-       },
-       "397,00",
-       "371,00",
-       {
-        "t": "04/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Norte de Minas",
-       {
-        "t": "391,00",
-        "cls": "val"
-       },
-       "395,00",
-       "363,00",
-       {
-        "t": "04/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Média de Minas (Safras & Mercado)",
-       {
-        "t": "394,12",
-        "cls": "val"
-       },
-       "sem dado",
-       "sem dado",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "nota": "Preços em R$ por arroba. Boi à vista, a prazo e vaca gorda são das tabelas da Scot Consultoria de 04/12, valores brutos; não consegui confirmar tabela mais nova. Há outras metodologias, com valores diferentes: a Safras & Mercado traz a média de Minas de R$ 394,12 em 07/12 (R$ 393,65 em 03/12), sem informar a modalidade, e Uberaba a R$ 393,00 a prazo em 04/12; a CMA, publicada pelo Canal Rural, mostra Minas a R$ 393,00 em 07/12; a Faemg, publicada pelo O Tempo, o Triângulo a R$ 389,00 (07/12) e, na tabela de 02/12, Norte a R$ 383,00, Grande BH a R$ 388,00 e Sul a R$ 384,00.",
-     "fontes": [
-      {
-       "t": "Scot Consultoria, boi gordo (04/12)",
-       "u": "https://www.scotconsultoria.com.br/cotacoes/boi-gordo/"
-      },
-      {
-       "t": "Scot Consultoria, vaca gorda (04/12)",
-       "u": "https://www.scotconsultoria.com.br/cotacoes/vaca-gorda/"
-      },
-      {
-       "t": "Safras & Mercado, média de Minas (07/12), via Canal Rural",
-       "u": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/"
-      },
-      {
-       "t": "Canal Rural (CMA), Minas (07/12)",
-       "u": "https://www.canalrural.com.br/cotacoes/boi/"
-      },
-      {
-       "t": "Safras & Mercado, Uberaba (04/12), via Floresta Notícias",
-       "u": "https://www.florestanoticias.com/2026/12/07/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/"
-      },
-      {
-       "t": "O Tempo, dado da Faemg (07/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-      },
-      {
-       "t": "O Tempo, praças da Faemg (02/12)",
-       "u": "https://www.otempo.com.br/agro/boi-gordo"
-      }
-     ]
-    },
-    {
-     "colunas": [
-      "Praça",
-      "Preço",
-      "Variação",
-      "Data"
-     ],
-     "linhas": [
-      [
-       "Norte de Minas (faixa de negócios)",
-       {
-        "t": "390 a 400",
-        "cls": "val"
-       },
-       {
-        "t": "+5 na semana",
-        "cls": "up"
-       },
-       {
-        "t": "24/11",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "nota": "Outra fonte e outra metodologia, por isso o número difere da Scot. Novilha e bezerro de Minas: ainda sem preço confirmado.",
-     "fontes": [
-      {
-       "t": "Floresta Notícias, com dados do Cepea",
-       "u": "https://www.florestanoticias.com/2026/11/25/boi-gordo-registra-novas-altas-mas-mercado-da-sinais-de-estabilizacao-aponta-cepea/"
-      }
-     ],
-     "titulo": "Faixa de negócios citada pelo Cepea"
-    },
-    {
-     "titulo": "Referências nacionais (fora de Minas)",
-     "colunas": [
-      "Indicador",
-      "Preço",
-      "Variação",
-      "Data"
-     ],
-     "linhas": [
-      [
-       {
-        "t": "Boi gordo Esalq/B3, São Paulo",
-        "s": "R$ por arroba, à vista"
-       },
-       {
-        "t": "397,50",
-        "cls": "val"
-       },
-       "estável",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Boi gordo, contrato B3 dez/26",
-        "s": "R$ por arroba, fechamento"
-       },
-       {
-        "t": "401,30",
-        "cls": "val"
-       },
-       {
-        "t": "−0,67%",
-        "cls": "down"
-       },
-       {
-        "t": "03/12",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "fontes": [
-      {
-       "t": "Brasil 61 (Cepea/Esalq, 07/12)",
-       "u": "https://brasil61.com/n/boi-gordo-fica-estavel-frango-sobe-e-suino-recua-no-pais-pagr266694"
-      },
-      {
-       "t": "GuaíraNews (Cepea, 07/12)",
-       "u": "https://www.guairanews.com/2026/12/07/boi-gordo-cotacao-arroba-7-dezembro-2026/"
-      },
-      {
-       "t": "Canal Rural (B3, 03/12)",
-       "u": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/"
-      }
-     ],
-     "nota": "Indicador Cepea/Esalq: R$ 397,50 em 07/12, o mesmo de 04/12. Contrato de dezembro da B3: R$ 401,30 no fechamento de 03/12 (R$ 404,00 em 02/12), segundo o Canal Rural. Não confirmei fechamentos mais novos do contrato."
-    }
-   ]
-  },
-  {
-   "icone": "leite",
-   "titulo": "Leite",
-   "sub": "R$ por litro, Minas Gerais",
-   "blocos": [
-    {
-     "colunas": [
-      "Referência",
-      "Preço",
-      "Período"
-     ],
-     "linhas": [
-      [
-       "Conseleite-MG, valor de referência",
-       {
-        "t": "2,81",
-        "cls": "val"
-       },
-       {
-        "t": "leite de outubro",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Cepea, pago ao produtor mineiro",
-       {
-        "t": "2,71",
-        "cls": "val"
-       },
-       {
-        "t": "pago em novembro",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "nota": "São dois indicadores diferentes, por isso os valores não são comparáveis entre si. Cepea: R$ 2,71 por litro no pagamento de novembro (leite entregue em outubro), queda de 5,9% sobre os R$ 2,88 de outubro (Diário do Comércio, 06/12). Conseleite-MG: o valor em reais segue o do leite de outubro; para o leite entregue em novembro, projeta ajuste de −R$ 0,0822 por litro (MilkPoint, 26/11), e o eDairy News (01/12) fala em queda de 2,93%. O leite spot (negociado entre indústrias) ficou em R$ 2,75 em Minas na média de outubro (Portal do Agronegócio, 04/12); não é preço pago ao produtor.",
-     "fontes": [
-      {
-       "t": "O Tempo (Conseleite-MG, 07/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-      },
-      {
-       "t": "Diário do Comércio (Cepea, 06/12)",
-       "u": "https://diariodocomercio.com.br/agronegocio/preco-leite-minas-gerais-novas-quedas/"
-      },
-      {
-       "t": "MilkPoint (Conseleite-MG, 26/11)",
-       "u": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitemg-projeta-ajuste-de-00822-rlitro-no-leite-entregue-em-novembro-243071/"
-      },
-      {
-       "t": "Portal do Agronegócio, leite spot (04/12)",
-       "u": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/preco-do-leite-ao-produtor-cai-9-15-em-dois-meses-e-chega-a-r-2-62-por-litro"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "icone": "grao",
-   "titulo": "Grãos e feijão",
-   "sub": "R$ por saca",
-   "blocos": [
-    {
-     "colunas": [
-      "Produto e praça",
-      "Preço",
-      "Dia",
-      "Data"
-     ],
-     "linhas": [
-      [
-       {
-        "t": "Soja",
-        "s": "Uberlândia e Uberaba"
-       },
-       {
-        "t": "154,50",
-        "cls": "val"
-       },
-       {
-        "t": "−0,50%",
-        "cls": "down"
-       },
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Milho",
-        "s": "Uberlândia e Uberaba"
-       },
-       {
-        "t": "62,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,64%",
-        "cls": "down"
-       },
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Feijão",
-        "s": "Paracatu e Unaí"
-       },
-       {
-        "t": "340,96",
-        "cls": "val"
-       },
-       "estável",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "nota": "A variação do dia é a média das praças acompanhadas, por isso pode não bater com a diferença entre os preços de referência. Soja: R$ 155,00 em 04/12 para R$ 154,50 em 07/12 (−0,32% na referência; −0,50% na média). Milho: R$ 62,25 para R$ 62,00 (−0,40% na referência; −0,64% na média). Feijão: estável em R$ 340,96. A página de 08/12 do O Tempo já aparecia na busca, mas não abriu na coleta do meio-dia; por isso os valores são os de 07/12.",
-     "fontes": [
-      {
-       "t": "O Tempo, com dados da BBM (07/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "icone": "cesta",
-   "titulo": "Outros produtos",
-   "sub": "Minas Gerais",
-   "blocos": [
-    {
-     "colunas": [
-      "Produto",
-      "Preço",
-      "Dia",
-      "Data"
-     ],
-     "linhas": [
-      [
-       {
-        "t": "Frango",
-        "s": "R$ por kg, Avimig"
-       },
-       {
-        "t": "5,30",
-        "cls": "val"
-       },
-       "estável",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Suíno vivo",
-        "s": "R$ por kg, posto, Minas, Cepea"
-       },
-       {
-        "t": "5,05",
-        "cls": "val"
-       },
-       {
-        "t": "+0,40%",
-        "cls": "up"
-       },
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Algodão em pluma",
-        "s": "R$ por kg, Conab"
-       },
-       {
-        "t": "9,78",
-        "cls": "val"
-       },
-       "sem dado",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       {
-        "t": "Banana prata",
-        "s": "R$ por kg, atacado de BH, CeasaMinas"
-       },
-       {
-        "t": "4,50",
-        "cls": "val"
-       },
-       "sem dado",
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "nota": "Frango, algodão e banana são os valores de 07/12; a página de 08/12 do O Tempo não abriu na coleta do meio-dia. Frango: R$ 5,30, sem variação no dia segundo o O Tempo. Algodão: R$ 9,78, ante R$ 9,43 em 04/12. Banana prata: R$ 4,50. Suíno vivo (Cepea): R$ 5,03 em 04/12 para R$ 5,05 em 07/12 (+0,40%). Ovos de Minas: ainda sem valor recente confirmado.",
-     "fontes": [
-      {
-       "t": "O Tempo (07/12), frango, algodão e banana",
-       "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-      },
-      {
-       "t": "GuaíraNews (Cepea), suíno (07/12)",
-       "u": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/"
-      },
-      {
-       "t": "Brasil 61 (Cepea), suíno (07/12)",
-       "u": "https://brasil61.com/n/boi-gordo-fica-estavel-frango-sobe-e-suino-recua-no-pais-pagr266694"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "icone": "cafe",
-   "titulo": "Café",
-   "sub": "R$ por saca de 60 kg, praças de Minas Gerais",
-   "wide": true,
-   "duasColunas": true,
-   "blocos": [
-    {
-     "titulo": "Arábica tipo 6, bebida dura (bica corrida) · fechamento de 07/12",
-     "colunas": [
-      "Praça",
-      "Preço",
-      "Dia"
-     ],
-     "linhas": [
-      [
-       {
-        "t": "Guaxupé",
-        "s": "Cooxupé · Sul de Minas · 07/12"
-       },
-       {
-        "t": "1.668,00",
-        "cls": "val"
-       },
-       {
-        "t": "−1,18%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Poços de Caldas",
-        "s": "CaféPoços · Sul de Minas · 07/12"
-       },
-       {
-        "t": "1.660,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,60%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Varginha",
-        "s": "Minasul · Sul de Minas · 07/12"
-       },
-       {
-        "t": "1.700,00",
-        "cls": "val"
-       },
-       {
-        "t": "−1,16%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Machado",
-        "s": "Coopama · Sul de Minas · 07/12"
-       },
-       {
-        "t": "1.650,00",
-        "cls": "val"
-       },
-       {
-        "t": "−1,79%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Campos Gerais",
-        "s": "Coopercam · Sul de Minas · 07/12"
-       },
-       {
-        "t": "1.675,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,30%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Araguari",
-        "s": "Coocacer · Cerrado Mineiro · 07/12"
-       },
-       {
-        "t": "1.730,00",
-        "cls": "val"
-       },
-       {
-        "t": "+0,58%",
-        "cls": "up"
-       }
-      ],
-      [
-       {
-        "t": "Patrocínio",
-        "s": "Expocaccer · Cerrado Mineiro · 07/12"
-       },
-       {
-        "t": "1.735,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,86%",
-        "cls": "down"
-       }
-      ]
-     ],
-     "nota": "Fechamento de 07/12 por cooperativa (Café em Foco). A variação é a do dia, sobre 04/12, por isso não é a diferença para os preços de 03/12 que estavam no site. O Cotação do Café traz os mesmos valores em Guaxupé, Poços de Caldas, Varginha, Machado, Campos Gerais e Araguari; em Patrocínio diverge (R$ 1.750,00, sem variação). Outra referência de 07/12: O Tempo/BBM, R$ 1.710,00 em Araguari e Patrocínio (−0,61%). Os preços do pregão de 08/12 por cooperativa não foram confirmados.",
-     "fontes": [
-      {
-       "t": "Café em Foco, Muzambinho.com (07/12)",
-       "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
-      },
-      {
-       "t": "O Tempo/BBM (07/12)",
-       "u": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026"
-      },
-      {
-       "t": "Cotação do Café (07/12)",
-       "u": "https://cotacaodocafe.com/"
-      }
-     ]
-    },
-    {
-     "titulo": "Cereja descascado · fechamento de 07/12",
-     "colunas": [
-      "Praça",
-      "Preço",
-      "Dia"
-     ],
-     "linhas": [
-      [
-       {
-        "t": "Poços de Caldas",
-        "s": "CaféPoços · 07/12"
-       },
-       {
-        "t": "1.790,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,56%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Guaxupé",
-        "s": "Cooxupé · 07/12"
-       },
-       {
-        "t": "1.775,00",
-        "cls": "val"
-       },
-       {
-        "t": "−1,11%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Varginha",
-        "s": "Minasul · 07/12"
-       },
-       {
-        "t": "1.780,00",
-        "cls": "val"
-       },
-       {
-        "t": "−1,11%",
-        "cls": "down"
-       }
-      ],
-      [
-       {
-        "t": "Patrocínio",
-        "s": "Expocaccer · 07/12"
-       },
-       {
-        "t": "1.765,00",
-        "cls": "val"
-       },
-       {
-        "t": "−0,84%",
-        "cls": "down"
-       }
-      ]
-     ],
-     "fontes": [
-      {
-       "t": "Café em Foco, Muzambinho.com (07/12)",
-       "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
-      }
-     ]
-    },
-    {
-     "titulo": "Referências nacionais, não são de Minas",
-     "colunas": [
-      "Indicador",
-      "Preço",
-      "Dia",
-      "Data"
-     ],
-     "linhas": [
-      [
-       "Arábica Cepea/Esalq",
-       {
-        "t": "1.653,88",
-        "cls": "val"
-       },
-       {
-        "t": "+2,29%",
-        "cls": "up"
-       },
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ],
-      [
-       "Robusta (conilon) Cepea",
-       {
-        "t": "854,28",
-        "cls": "val"
-       },
-       {
-        "t": "−1,98%",
-        "cls": "down"
-       },
-       {
-        "t": "07/12",
-        "cls": "dt"
-       }
-      ]
-     ],
-     "fontes": [
-      {
-       "t": "Brasil 61, Cepea (07/12)",
-       "u": "https://brasil61.com/n/cafe-arabica-e-acucar-cristal-sobem-enquanto-milho-recua-pagr266695"
-      },
-      {
-       "t": "GuaíraNews, Cepea (07/12)",
-       "u": "https://www.guairanews.com/2026/12/07/cafe-arabica-robusta-milho-acucar-cotacoes-7-dezembro-2026/"
-      }
-     ],
-     "nota": "Indicador Cepea/Esalq de 07/12. Arábica: R$ 1.616,84 em 04/12 para R$ 1.653,88 (+2,29%). Robusta: R$ 871,58 para R$ 854,28 (−1,98%)."
-    }
-   ],
-   "rodape": "Ainda sem preço confirmado de Minas para café bebida mole, rio, riado, natural fino e cafés especiais, nem para conilon em praça mineira."
-  },
-  {
-   "icone": "folha",
-   "titulo": "Hortifrúti na Ceasa Minas",
-   "sub": "média semanal, 16 a 20 de novembro",
-   "wide": true,
-   "blocos": [
-    {
-     "colunas": [
-      "Produto",
-      "R$ por kg",
-      "Semana anterior",
-      "Variação"
-     ],
-     "linhas": [
-      [
-       "Tomate longa vida extra AA",
-       {
-        "t": "14,17",
-        "cls": "val"
-       },
-       "12,00",
-       {
-        "t": "+18,06%",
-        "cls": "up"
-       }
-      ],
-      [
-       "Batata lisa Ágata especial",
-       {
-        "t": "4,00",
-        "cls": "val"
-       },
-       "5,20",
-       {
-        "t": "−23,08%",
-        "cls": "down"
-       }
-      ],
-      [
-       "Cebola amarela mineira",
-       {
-        "t": "7,83",
-        "cls": "val"
-       },
-       "8,00",
-       {
-        "t": "−2,08%",
-        "cls": "down"
-       }
-      ],
-      [
-       "Cenoura extra A",
-       {
-        "t": "2,17",
-        "cls": "val"
-       },
-       "2,17",
-       "estável"
-      ],
-      [
-       "Alho brasileiro nº 5/6",
-       {
-        "t": "18,00",
-        "cls": "val"
-       },
-       "18,00",
-       "estável"
-      ],
-      [
-       "Chuchu extra",
-       {
-        "t": "1,98",
-        "cls": "val"
-       },
-       "1,97",
-       {
-        "t": "+0,34%",
-        "cls": "up"
-       }
-      ],
-      [
-       "Pimentão verde extra",
-       {
-        "t": "2,03",
-        "cls": "val"
-       },
-       "3,70",
-       {
-        "t": "−45,05%",
-        "cls": "down"
-       }
-      ],
-      [
-       "Quiabo extra",
-       {
-        "t": "5,41",
-        "cls": "val"
-       },
-       "7,22",
-       {
-        "t": "−25,02%",
-        "cls": "down"
-       }
-      ]
-     ],
-     "nota": "Boletim semanal de preços de hortaliças da Seapa-MG, com dados da Ceasa Minas; a semana anterior é a de 9 a 13/11. O tomate deste boletim é o longa vida (o quadro anterior mostrava o italiano). É o boletim mais recente que consegui abrir, então os valores de hoje podem ser diferentes.",
-     "fontes": [
-      {
-       "t": "Abrir o boletim",
-       "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-09-11-26-2.pdf"
-      }
-     ]
-    }
-   ]
-  }
- ]
 }
