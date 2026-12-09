@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T12:50:00-03:00",
+  "atualizadoEm": "2026-12-09T13:15:00-03:00",
   "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
   "dolar": {
     "valor": 5.7246,
@@ -10,7 +10,7 @@
     "ptax": "R$ 5,7726 (08/12)",
     "fonte": "Money Times (fechamento de 08/12) e Piranot (PTAX de 08/12)",
     "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
-    "nota": "Fechamento de 08/12: R$ 5,7246, alta de 0,58% sobre os R$ 5,6914 de 07/12 (Money Times). O BPMoney traz R$ 5,7245 com alta de 0,53%, porque parte de uma base um pouco diferente para 07/12. A PTAX, média do Banco Central apurada no começo da tarde, ficou em R$ 5,7726, acima do fechamento porque a moeda recuou das máximas depois. Em 09/12, às 9h05, o dólar comercial era cotado a R$ 5,709, queda de 0,28% no pregão (Istoé Dinheiro); é valor de pregão, ainda não é fechamento, por isso o quadro segue com o fechamento de 08/12.",
+    "nota": "O fechamento confirmado mais recente continua sendo 07/12; a cotação de fechamento de 09/12 ainda não estava disponível na coleta.",
     "linhas": [
       {
         "hora": "fechamento",
@@ -35,13 +35,13 @@
   "ticker": [
     {
       "k": "Boi Minas (média)",
-      "v": "394,12",
+      "v": "389,00",
       "u": "R$/@",
-      "d": "07/12",
+      "d": "09/12",
       "dir": 1,
       "fonte": {
-        "t": "Safras & Mercado via Canal Rural",
-        "u": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/"
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
       }
     },
     {
@@ -53,13 +53,13 @@
     },
     {
       "k": "Soja MG",
-      "v": "154,50",
+      "v": "155,00",
       "u": "R$/sc",
-      "d": "08/12",
-      "dir": 0,
+      "d": "09/12",
+      "dir": 1,
       "fonte": {
-        "t": "BBM via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026"
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
       },
       "comparacao": {
         "produto": "Soja MG",
@@ -72,20 +72,24 @@
     },
     {
       "k": "Milho MG",
-      "v": "62,00",
+      "v": "61,75",
       "u": "R$/sc",
-      "d": "08/12",
-      "dir": 0
+      "d": "09/12",
+      "dir": -1,
+      "fonte": {
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+      }
     },
     {
-      "k": "Café Guaxupé",
-      "v": "1.708,00",
+      "k": "Café MG (BBM)",
+      "v": "1.740,00",
       "u": "R$/sc",
-      "d": "08/12, 17h20",
+      "d": "09/12",
       "dir": 1,
       "fonte": {
-        "t": "Cotação do Café",
-        "u": "https://cotacaodocafe.com/cotacao/cafe-arabica-minas-gerais/"
+        "t": "BBM via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
       }
     },
     {
@@ -118,10 +122,14 @@
     },
     {
       "k": "Feijão",
-      "v": "340,17",
+      "v": "342,59",
       "u": "R$/sc",
-      "d": "08/12",
-      "dir": -1
+      "d": "09/12",
+      "dir": 1,
+      "fonte": {
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+      }
     },
     {
       "k": "Leite MG",
@@ -138,8 +146,12 @@
       "k": "Frango MG",
       "v": "5,30",
       "u": "R$/kg",
-      "d": "08/12",
-      "dir": 0
+      "d": "09/12",
+      "dir": -1,
+      "fonte": {
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+      }
     }
   ],
   "paineis": [
@@ -177,7 +189,7 @@
             [
               "Triângulo",
               {
-                "t": "391,00",
+                "t": "389,00",
                 "cls": "val"
               },
               "395,00",
@@ -186,7 +198,7 @@
                 "s": "04/12"
               },
               {
-                "t": "07/12",
+                "t": "09/12",
                 "cls": "dt"
               }
             ],
@@ -434,12 +446,12 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "154,50",
+                "t": "155,00",
                 "cls": "val"
               },
-              "estável",
+              "+0,16%",
               {
-                "t": "08/12",
+                "t": "09/12",
                 "cls": "dt"
               }
             ],
@@ -449,12 +461,12 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "62,00",
+                "t": "61,75",
                 "cls": "val"
               },
-              "estável",
+              "−0,86%",
               {
-                "t": "08/12",
+                "t": "09/12",
                 "cls": "dt"
               }
             ],
@@ -464,24 +476,21 @@
                 "s": "Paracatu e Unaí"
               },
               {
-                "t": "340,17",
+                "t": "342,59",
                 "cls": "val"
               },
+              "+0,71%",
               {
-                "t": "−0,23%",
-                "cls": "down"
-              },
-              {
-                "t": "08/12",
+                "t": "09/12",
                 "cls": "dt"
               }
             ]
           ],
-          "nota": "Preços de 08/12 (O Tempo, dados da BBM). A variação do dia é a média das praças acompanhadas. Soja: R$ 154,50, igual a 07/12. Milho: R$ 62,00, igual a 07/12. Feijão: R$ 340,96 para R$ 340,17 (−0,23%).",
+          "nota": "Referência de 09/12, segundo a BBM via O Tempo. Soja subiu 0,16%, milho recuou 0,86% e feijão avançou 0,71%.",
           "fontes": [
             {
-              "t": "O Tempo, com dados da BBM (08/12)",
-              "u": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026"
+              "t": "O Tempo, com dados da BBM (09/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
             }
           ]
         }
@@ -509,9 +518,9 @@
                 "t": "5,30",
                 "cls": "val"
               },
-              "estável",
+              "−3,64%",
               {
-                "t": "08/12",
+                "t": "09/12",
                 "cls": "dt"
               }
             ],
@@ -564,19 +573,11 @@
               }
             ]
           ],
-          "nota": "Frango, algodão e banana são os valores de 08/12 do O Tempo, iguais aos de 07/12. Frango: R$ 5,30, sem variação no dia. A página não informa variação do algodão (R$ 9,78) nem da banana prata (R$ 4,50). Suíno vivo (Cepea): R$ 5,03 em 04/12 para R$ 5,05 em 07/12 (+0,40%); o de 08/12 ainda não tinha saído na coleta. Ovos de Minas: ainda sem valor recente confirmado.",
+          "nota": "Frango: R$ 5,30/kg em 09/12, com queda diária de 3,64%, segundo a Avimig via O Tempo. Os demais itens permanecem na última referência confirmada.",
           "fontes": [
             {
-              "t": "O Tempo (08/12), frango, algodão e banana",
-              "u": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026"
-            },
-            {
-              "t": "GuaíraNews (Cepea), suíno (07/12)",
-              "u": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/"
-            },
-            {
-              "t": "Brasil 61 (Cepea), suíno (07/12)",
-              "u": "https://brasil61.com/n/boi-gordo-fica-estavel-frango-sobe-e-suino-recua-no-pais-pagr266694"
+              "t": "O Tempo (09/12), frango",
+              "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
             }
           ]
         }
