@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T13:17:00-03:00",
+  "atualizadoEm": "2026-12-09T18:20:00-03:00",
   "itens": [
     {
       "titulo": "Frango cai 3,64% em Minas e lidera baixas do agro nesta quarta",
@@ -18,6 +18,33 @@
       "tema": "cafe",
       "impacto": "O concurso estadual registrou 1.982 amostras e 73% dos participantes são produtores de propriedades com até 10 hectares.",
       "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Dólar fecha abaixo de R$5,70 com mercado à espera da decisão do BC sobre juros",
+      "fonte": "Terra",
+      "data": "09/12/2026",
+      "url": "https://www.terra.com.br/economia/dolar-fecha-abaixo-de-r570-com-mercado-a-espera-da-decisao-do-bc-sobre-juros,191ccdd3fedd86b2ed48272a7d5f9d66kexyz69m.html",
+      "tema": "mercado",
+      "impacto": "O dólar à vista fechou a quarta em R$ 5,6843, queda de 0,70%, referência para o preço em reais de exportações e insumos do campo.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Arroba do boi gordo acumula queda de 0,16% em dezembro, aponta Cepea",
+      "fonte": "Canal Rural",
+      "data": "09/12/2026",
+      "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-acumula-queda-de-016-em-dezembro-aponta-cepea/",
+      "tema": "boi",
+      "impacto": "O indicador Cepea/Esalq ficou em R$ 397,45 na terça e o contrato de dezembro na B3 caiu 1,21%, para R$ 393,20.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Arroba do boi registra preços mais baixos após início de semana em alta",
+      "fonte": "Floresta Notícias",
+      "data": "09/12/2026",
+      "url": "https://www.florestanoticias.com/2026/12/09/arroba-do-boi-registra-precos-mais-baixos-apos-inicio-de-semana-em-alta/",
+      "tema": "boi",
+      "impacto": "A média da arroba em Minas passou de R$ 394,12 para R$ 392,64 na terça (08/12).",
+      "regiao": "Brasil"
     },
     {
       "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
@@ -62,6 +89,15 @@
       "url": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/",
       "tema": "mercado",
       "impacto": "Pelo Cepea, o suíno vivo em Minas subiu 0,40% em 07/12, para R$ 5,05 por quilo.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Dívidas de produtores rurais podem ser renegociadas em nova linha de crédito",
+      "fonte": "O Tempo",
+      "data": "08/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/8/dividas-de-produtores-rurais-podem-ser-renegociadas-em-nova-linha-de-credito",
+      "tema": "mercado",
+      "impacto": "A Lei 15.577/2026 abre crédito para renegociar dívidas de quem teve perdas em pelo menos duas safras, com juros de 5% a 12% ao ano, conforme regras ainda a regulamentar.",
       "regiao": "Brasil"
     },
     {
@@ -171,6 +207,15 @@
       "tema": "boi",
       "impacto": "Na abertura da semana, a média da arroba em Minas apurada pela Safras foi de R$ 394,12.",
       "regiao": "Brasil"
+    },
+    {
+      "titulo": "China demonstra interesse em ampliar compras de café mineiro",
+      "fonte": "O Tempo",
+      "data": "07/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/7/china-demonstra-interesse-em-ampliar-compras-de-cafe-mineiro",
+      "tema": "cafe",
+      "impacto": "O embaixador chinês sinalizou interesse em comprar mais café de Minas, o que pode abrir mercado para os produtores do estado.",
+      "regiao": "Minas Gerais"
     },
     {
       "titulo": "Queda de 5,9% no preço do leite em Minas Gerais pressiona produtor",

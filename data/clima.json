@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T13:18:00-03:00",
+  "atualizadoEm": "2026-12-09T18:20:00-03:00",
   "noticias": [
     {
       "titulo": "Aviso de tempestade em Minas Gerais",
@@ -9,6 +9,34 @@
       "tema": "chuva",
       "regiao": "Minas Gerais",
       "impacto": "Chuva de 20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e possibilidade de granizo; baixo risco de alagamentos e danos em plantações.",
+      "validade": "2026-12-09T23:59:00-03:00"
+    },
+    {
+      "titulo": "Chuva de até 100 mm e granizo: alerta laranja atinge extremo Sul de Minas nesta quinta",
+      "fonte": "Terra do Mandu",
+      "data": "09/12/2026",
+      "url": "https://terradomandu.com.br/index.php/2026/12/09/chuva-de-ate-100-mm-e-granizo-alerta-laranja-atinge-extremo-sul-de-minas-nesta-quinta/",
+      "tema": "chuva",
+      "regiao": "Sul de Minas",
+      "impacto": "Alerta laranja do INMET para quinta (10/12) prevê até 100 mm em 24 horas e possibilidade de granizo no extremo Sul de Minas."
+    },
+    {
+      "titulo": "Sobe para quatro o número de mortes causadas pelas chuvas em Minas; veja balanço",
+      "fonte": "Hoje em Dia",
+      "data": "09/12/2026",
+      "url": "https://www.hojeemdia.com.br/minas/sobe-para-quatro-o-numero-de-mortes-causadas-pelas-chuvas-em-minas-veja-balanco-1.1143943",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "A Defesa Civil estadual registra quatro mortes, 63 municípios em emergência e cerca de 500 mil pessoas afetadas neste período chuvoso."
+    },
+    {
+      "titulo": "Inmet emite alerta de tempestade para quatro regiões de Minas",
+      "fonte": "Estado de Minas",
+      "data": "09/12/2026",
+      "url": "https://www.em.com.br/gerais/2026/12/7551400-inmet-emite-alerta-de-tempestade-para-quatro-regioes-de-minas.html",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Aviso para Triângulo, Alto Paranaíba, Sul e Sudoeste de Minas nesta quarta, com ventos de 40 a 60 km/h e possibilidade de granizo.",
       "validade": "2026-12-09T23:59:00-03:00"
     },
     {
@@ -52,15 +80,6 @@
       "validade": "2026-12-14T23:59:00-03:00"
     },
     {
-      "titulo": "Chuvas em Minas: sobe para 63 o número de cidades em situação de emergência",
-      "fonte": "Muzambinho.com",
-      "data": "07/12/2026",
-      "url": "https://muzambinho.com.br/2026/12/07/chuvas-em-minas-sobe-para-63-o-numero-de-cidades-em-situacao-de-emergencia/",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "Balanço da Defesa Civil estadual aponta 63 municípios em emergência, três mortes e cerca de 500 mil pessoas afetadas neste período chuvoso."
-    },
-    {
       "titulo": "Semana começa com alerta de chuva acima de 140 mm, granizo e ventos de 70 km/h",
       "fonte": "Agrimídia",
       "data": "07/12/2026",
@@ -87,15 +106,6 @@
       "tema": "chuva",
       "regiao": "Sul de Minas",
       "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
-    },
-    {
-      "titulo": "Dezembro terá mais chuva e calor em Minas; estado já soma 3 mortes",
-      "fonte": "Metrópoles",
-      "data": "02/12/2026",
-      "url": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
     }
   ],
   "links": [
