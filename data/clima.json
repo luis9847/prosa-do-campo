@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-09T12:50:00-03:00",
+  "atualizadoEm": "2026-12-09T13:18:00-03:00",
   "noticias": [
+    {
+      "titulo": "Aviso de tempestade em Minas Gerais",
+      "fonte": "INMET",
+      "data": "09/12/2026",
+      "url": "https://www.servicos.pocosdecaldas.mg.gov.br/alertas/meteorologicos/26-12-09-00-00/26-12-09-23-59/mapa/aviso-de-tempestade-com-grau-de-perigo-potencial",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Chuva de 20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e possibilidade de granizo; baixo risco de alagamentos e danos em plantações.",
+      "validade": "2026-12-09T23:59:00-03:00"
+    },
     {
       "titulo": "BH sai dos alertas de tempestade na semana, mas Minas prossegue",
       "fonte": "Estado de Minas",
@@ -86,24 +96,6 @@
       "tema": "chuva",
       "regiao": "Minas Gerais",
       "impacto": "O Inmet prevê dezembro mais chuvoso e mais quente que a média em Minas, e a Defesa Civil contabiliza 52 decretos de emergência e três mortes no período chuvoso."
-    },
-    {
-      "titulo": "Chuvas deixam desalojados, destroem imóveis e provocam alagamentos em oito cidades",
-      "fonte": "Terra do Mandu",
-      "data": "01/12/2026",
-      "url": "https://terradomandu.com.br/index.php/2026/12/01/chuvas-deixam-desalojados-destroem-imoveis-e-provocam-alagamentos-em-oito-cidades/",
-      "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "A chuva de 30/11 destruiu pontes rurais e alagou estradas em cidades do Sul de Minas como Ipuiúna, Cristina e Consolação, o que afeta o acesso a propriedades."
-    },
-    {
-      "titulo": "Inmet prevê dezembro de calor extremo e mais chuvas em MG",
-      "fonte": "Poços Já",
-      "data": "01/12/2026",
-      "url": "https://pocosja.com.br/noticia/previsao_do_tempo/2026/12/01/inmet-preve-dezembro-calor-chuvas-mg/",
-      "tema": "calor",
-      "regiao": "Sul de Minas",
-      "impacto": "O Sul de Minas deve ter temperaturas mais de 1,5 ºC acima da média histórica em dezembro, com chuvas também acima do esperado."
     }
   ],
   "links": [
