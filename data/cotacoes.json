@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T18:26:00-03:00",
+  "atualizadoEm": "2026-12-09T12:50:00-03:00",
   "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
   "dolar": {
     "valor": 5.7246,
@@ -10,7 +10,7 @@
     "ptax": "R$ 5,7726 (08/12)",
     "fonte": "Money Times (fechamento de 08/12) e Piranot (PTAX de 08/12)",
     "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
-    "nota": "Fechamento de 08/12: R$ 5,7246, alta de 0,58% sobre os R$ 5,6914 de 07/12 (Money Times). O BPMoney traz R$ 5,7245 com alta de 0,53%, porque parte de uma base um pouco diferente para 07/12. A PTAX, média do Banco Central apurada no começo da tarde, ficou em R$ 5,7726, acima do fechamento porque a moeda recuou das máximas depois.",
+    "nota": "Fechamento de 08/12: R$ 5,7246, alta de 0,58% sobre os R$ 5,6914 de 07/12 (Money Times). O BPMoney traz R$ 5,7245 com alta de 0,53%, porque parte de uma base um pouco diferente para 07/12. A PTAX, média do Banco Central apurada no começo da tarde, ficou em R$ 5,7726, acima do fechamento porque a moeda recuou das máximas depois. Em 09/12, às 9h05, o dólar comercial era cotado a R$ 5,709, queda de 0,28% no pregão (Istoé Dinheiro); é valor de pregão, ainda não é fechamento, por isso o quadro segue com o fechamento de 08/12.",
     "linhas": [
       {
         "hora": "fechamento",
