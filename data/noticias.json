@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-08T18:26:00-03:00",
+  "atualizadoEm": "2026-12-09T13:17:00-03:00",
   "itens": [
+    {
+      "titulo": "Frango cai 3,64% em Minas e lidera baixas do agro nesta quarta",
+      "fonte": "O Tempo",
+      "data": "09/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026",
+      "tema": "mercado",
+      "impacto": "O frango foi cotado a R$ 5,30/kg; soja subiu 0,16%, milho caiu 0,86% e café avançou 0,89% nas referências mineiras.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Pequenos produtores representam 73% dos concorrentes em concurso de cafés da EMATER-MG",
+      "fonte": "O Tempo",
+      "data": "09/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/9/pequenos-produtores-representam-73-dos-concorrentes-em-concurso-de-cafes-da-emater-mg",
+      "tema": "cafe",
+      "impacto": "O concurso estadual registrou 1.982 amostras e 73% dos participantes são produtores de propriedades com até 10 hectares.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
       "fonte": "Money Times",
@@ -161,60 +179,6 @@
       "url": "https://diariodocomercio.com.br/agronegocio/preco-leite-minas-gerais-novas-quedas/",
       "tema": "leite",
       "impacto": "Pelo Cepea, o produtor mineiro recebeu em média R$ 2,71 por litro em novembro, ante R$ 2,88 em outubro.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Entregas de fertilizantes em Minas Gerais caíram 18% nos nove primeiros meses de 2026",
-      "fonte": "Diário do Comércio",
-      "data": "06/12/2026",
-      "url": "https://diariodocomercio.com.br/agronegocio/entregas-fertilizantes-mg-cairam/",
-      "tema": "graos",
-      "impacto": "De janeiro a setembro foram 2,61 milhões de toneladas, e a Faemg aponta custo alto e menos crédito de custeio, com risco para a produtividade.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Concurso da Emater-MG anuncia na próxima semana os melhores cafés de Minas Gerais",
-      "fonte": "Agência Minas",
-      "data": "04/12/2026",
-      "url": "https://www.agenciaminas.mg.gov.br/evento/concurso-da-emater-mg-anuncia-na-proxima-semana-os-melhores-cafes-de-minas-gerais",
-      "tema": "cafe",
-      "impacto": "Os vencedores do concurso, que teve 1.982 amostras inscritas, serão anunciados na quinta (10/12) em Belo Horizonte.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Expansão do plantio projeta safra recorde de 19,6 milhões de toneladas",
-      "fonte": "NX1",
-      "data": "04/12/2026",
-      "url": "https://nx1.com.br/2026/12/04/expansao-do-plantio-projeta-safra-recorde-de-196-milhoes-de-toneladas/",
-      "tema": "graos",
-      "impacto": "A projeção da Conab para Minas em 2026/27 é de 19,6 milhões de toneladas de grãos, alta de 2,8%, com crescimento de soja e milho.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Cooperativas fortalecem cafeicultura mineira e buscam novos mercados no exterior",
-      "fonte": "O Tempo",
-      "data": "04/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/4/cooperativas-fortalecem-cafeicultura-mineira-e-buscam-novos-mercados-no-exterior",
-      "tema": "cafe",
-      "impacto": "Cooxupé, Minasul e Cocatrel estão entre as 81 cooperativas mineiras homenageadas em uma premiação nacional do Sistema OCB.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "StoneX estima safra 27/28 de café do Brasil em 71,3 mi sacas, queda de 7,6%",
-      "fonte": "Investing.com (Reuters)",
-      "data": "04/12/2026",
-      "url": "https://br.investing.com/news/commodities-news/stonex-estima-safra-2728-de-cafe-do-brasil-em-713-mi-sacas-queda-de-76-2145380",
-      "tema": "cafe",
-      "impacto": "A primeira estimativa da consultoria para o ciclo 2027/28 indica queda de 13,7% no arábica, por bienalidade negativa e áreas podadas ou em renovação.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Exportação agro de Minas à UE cai 4,8%, mesmo com acordo",
-      "fonte": "TV Sim Brasil",
-      "data": "03/12/2026",
-      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/03/exportacao-agro-minas-ue-cai-4-8-mesmo-acordo",
-      "tema": "mercado",
-      "impacto": "Entre maio e setembro a receita recuou apesar do volume 18,1% maior, puxada pelo café, que rendeu 9,67% menos.",
       "regiao": "Minas Gerais"
     }
   ]
