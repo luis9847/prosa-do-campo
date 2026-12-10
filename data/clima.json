@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-10T12:56:44-03:00",
+  "atualizadoEm": "2026-12-10T13:16:00-03:00",
   "noticias": [
+    {
+      "titulo": "Avisos meteorológicos do INMET para Minas Gerais",
+      "fonte": "INMET",
+      "data": "10/12/2026",
+      "url": "https://avisos.inmet.gov.br/",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "O painel oficial do INMET lista avisos meteorológicos ativos para Minas Gerais em 10/12; consulte a fonte para verificar o município e o tipo de alerta.",
+      "validade": "2026-12-10T23:59:00-03:00"
+    },
     {
       "titulo": "Inmet alerta 103 cidades de MG para temporal com granizo e vento de 100 km/h",
       "fonte": "TV Sim Brasil",
@@ -86,15 +96,6 @@
       "tema": "chuva",
       "regiao": "Minas Gerais",
       "impacto": "Além da chuva em boa parte do estado, a reportagem aponta que o Norte de Minas pode ter até 38 °C e umidade do ar de até 20%."
-    },
-    {
-      "titulo": "Rio Sapucaí-Mirim transborda em Pouso Alegre e Via Faisqueira registra alagamento",
-      "fonte": "Terra do Mandu",
-      "data": "04/12/2026",
-      "url": "https://terradomandu.com.br/index.php/2026/12/04/rio-sapucai-mirim-transborda-em-pouso-alegre-e-via-faisqueira-registra-alagamento/",
-      "tema": "chuva",
-      "regiao": "Sul de Minas",
-      "impacto": "O rio alagou áreas de várzea e levou à interdição da Via Faisqueira, em Pouso Alegre, com previsão de mais chuva no fim de semana."
     }
   ],
   "links": [
