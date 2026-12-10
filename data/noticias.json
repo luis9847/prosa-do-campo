@@ -1,6 +1,33 @@
 {
-  "atualizadoEm": "2026-12-09T18:20:00-03:00",
+  "atualizadoEm": "2026-12-10T12:56:44-03:00",
   "itens": [
+    {
+      "titulo": "Alta do dólar pode impulsionar negócios de café voltados à exportação",
+      "fonte": "SAFRAS & Mercado",
+      "data": "10/12/2026",
+      "url": "https://safras.com.br/alta-do-dolar-pode-impulsionar-negocios-de-cafe-voltados-a-exportacao",
+      "tema": "cafe",
+      "impacto": "A expectativa para quinta era de produtores aproveitando o dólar mais alto para vender café, com o contrato em Nova York em queda.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Dólar sobe a R$ 5,70 após decisões de Fed e Copom e aval da Câmara ao ajuste fiscal",
+      "fonte": "BPMoney",
+      "data": "10/12/2026",
+      "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-fed-copom-ajuste-fiscal-camara/",
+      "tema": "mercado",
+      "impacto": "O dólar era negociado a R$ 5,709 na manhã de quinta, referência para exportações e insumos do campo.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Milho recua em Chicago antes do USDA e tem negócios lentos no Brasil",
+      "fonte": "NX1",
+      "data": "10/12/2026",
+      "url": "https://nx1.com.br/2026/12/10/milho-recua-em-chicago-antes-do-usda-e-tem-negocios-lentos-no-brasil/",
+      "tema": "graos",
+      "impacto": "O mercado brasileiro de milho segue com pouca liquidez enquanto aguarda o relatório do USDA desta quinta.",
+      "regiao": "Brasil"
+    },
     {
       "titulo": "Frango cai 3,64% em Minas e lidera baixas do agro nesta quarta",
       "fonte": "O Tempo",
@@ -47,22 +74,22 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
-      "fonte": "Money Times",
-      "data": "08/12/2026",
-      "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/",
-      "tema": "mercado",
-      "impacto": "A alta do dólar no fechamento de terça mexe com o valor em reais das exportações do campo e dos insumos importados.",
+      "titulo": "Preço da arroba do boi gordo tem dia de queda generalizada",
+      "fonte": "Canal Rural",
+      "data": "09/12/2026",
+      "url": "https://www.canalrural.com.br/pecuaria/preco-da-arroba-do-boi-gordo-tem-dia-de-queda-generalizada/",
+      "tema": "boi",
+      "impacto": "Pela Safras & Mercado, a média da arroba em Minas caiu para R$ 390,35 na quarta, ante R$ 392,64 no dia anterior.",
       "regiao": "Brasil"
     },
     {
-      "titulo": "Café cai 1,01% em Minas e lidera o recuo do agro nesta terça",
-      "fonte": "O Tempo",
-      "data": "08/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026",
+      "titulo": "Café arábica, açúcar cristal e milho avançam no fechamento",
+      "fonte": "Brasil 61",
+      "data": "09/12/2026",
+      "url": "https://brasil61.com/n/cafe-arabica-acucar-cristal-e-milho-avancam-no-fechamento-pagr266701",
       "tema": "cafe",
-      "impacto": "No resumo do dia, o café aparece a R$ 1.705 a saca em Araguari e Patrocínio, com soja e milho estáveis e leve queda do feijão.",
-      "regiao": "Minas Gerais"
+      "impacto": "O indicador Cepea do arábica subiu 0,87%, para R$ 1.655,89 a saca, e o do robusta caiu 0,73%.",
+      "regiao": "Brasil"
     },
     {
       "titulo": "Vinhos de inverno de Minas avançam em pesquisa para obter Denominação de Origem",
@@ -83,30 +110,12 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Frango sobe no atacado paulista, enquanto suíno vivo recua no estado",
-      "fonte": "GuaíraNews",
-      "data": "08/12/2026",
-      "url": "https://www.guairanews.com/2026/12/08/frango-atacado-suino-vivo-sp-7-dezembro-2026/",
-      "tema": "mercado",
-      "impacto": "Pelo Cepea, o suíno vivo em Minas subiu 0,40% em 07/12, para R$ 5,05 por quilo.",
-      "regiao": "Brasil"
-    },
-    {
       "titulo": "Dívidas de produtores rurais podem ser renegociadas em nova linha de crédito",
       "fonte": "O Tempo",
       "data": "08/12/2026",
       "url": "https://www.otempo.com.br/agro/2026/12/8/dividas-de-produtores-rurais-podem-ser-renegociadas-em-nova-linha-de-credito",
       "tema": "mercado",
       "impacto": "A Lei 15.577/2026 abre crédito para renegociar dívidas de quem teve perdas em pelo menos duas safras, com juros de 5% a 12% ao ano, conforme regras ainda a regulamentar.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Dólar cai a R$ 5,69 com novo pacote fiscal",
-      "fonte": "Money Times",
-      "data": "07/12/2026",
-      "url": "https://moneytimes.com.br/dolar-7-12-26-lils",
-      "tema": "mercado",
-      "impacto": "O dólar à vista fechou a segunda em R$ 5,6914, queda de 0,30%, referência que pesa no preço em reais de produtos exportados e de insumos importados.",
       "regiao": "Brasil"
     },
     {
@@ -126,15 +135,6 @@
       "tema": "mercado",
       "impacto": "Segundo o IBGE, Minas colheu 63,1 mil toneladas em 2025, com ganho de produtividade e cerca de 71% do total concentrado no Norte e no Centro do estado.",
       "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Café reage nos primeiros vencimentos em NY com dólar fraco e cobertura de posições vendidas",
-      "fonte": "SAFRAS & Mercado",
-      "data": "07/12/2026",
-      "url": "https://safras.com.br/cafe-reage-nos-primeiros-vencimentos-em-ny-com-dolar-fraco-e-cobertura-de-posicoes-vendidas",
-      "tema": "cafe",
-      "impacto": "O arábica de março/27 subiu 0,5% em Nova York, enquanto o clima favorável às lavouras brasileiras e o aumento dos estoques certificados seguem no radar.",
-      "regiao": "Brasil"
     },
     {
       "titulo": "Preços do milho recuam no início de dezembro com demanda enfraquecida",
@@ -182,15 +182,6 @@
       "regiao": "Brasil"
     },
     {
-      "titulo": "Café arábica e açúcar cristal sobem enquanto milho recua",
-      "fonte": "Brasil 61",
-      "data": "07/12/2026",
-      "url": "https://brasil61.com/n/cafe-arabica-e-acucar-cristal-sobem-enquanto-milho-recua-pagr266695",
-      "tema": "cafe",
-      "impacto": "O indicador Cepea do arábica subiu 2,29% no dia, para R$ 1.653,88 a saca, e o do robusta caiu 1,98%.",
-      "regiao": "Brasil"
-    },
-    {
       "titulo": "Comercialização da safrinha 2026 de milho atinge 71,7% no Centro-Sul – Safras",
       "fonte": "SAFRAS & Mercado",
       "data": "07/12/2026",
@@ -215,6 +206,15 @@
       "url": "https://www.otempo.com.br/agro/2026/12/7/china-demonstra-interesse-em-ampliar-compras-de-cafe-mineiro",
       "tema": "cafe",
       "impacto": "O embaixador chinês sinalizou interesse em comprar mais café de Minas, o que pode abrir mercado para os produtores do estado.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Restrição na oferta faz beterraba subir 52,3% e liderar alta dos hortifrútis na Grande BH",
+      "fonte": "Diário do Comércio",
+      "data": "07/12/2026",
+      "url": "https://diariodocomercio.com.br/economia/preco-alimentos-grande-bh-dezembro-ceasaminas/",
+      "tema": "mercado",
+      "impacto": "Pesquisa da CeasaMinas no varejo da Grande BH mostra alta forte da beterraba, da ponkan e do jiló e queda do limão-tahiti.",
       "regiao": "Minas Gerais"
     },
     {

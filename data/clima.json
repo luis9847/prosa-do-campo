@@ -1,15 +1,44 @@
 {
-  "atualizadoEm": "2026-12-09T18:20:00-03:00",
+  "atualizadoEm": "2026-12-10T12:56:44-03:00",
   "noticias": [
     {
-      "titulo": "Aviso de tempestade em Minas Gerais",
-      "fonte": "INMET",
-      "data": "09/12/2026",
-      "url": "https://www.servicos.pocosdecaldas.mg.gov.br/alertas/meteorologicos/26-12-09-00-00/26-12-09-23-59/mapa/aviso-de-tempestade-com-grau-de-perigo-potencial",
+      "titulo": "Inmet alerta 103 cidades de MG para temporal com granizo e vento de 100 km/h",
+      "fonte": "TV Sim Brasil",
+      "data": "10/12/2026",
+      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/10/inmet-alerta-103-cidades-mg-temporal-granizo-vento",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "Chuva de 20 a 30 mm/h ou até 50 mm/dia, ventos de 40 a 60 km/h e possibilidade de granizo; baixo risco de alagamentos e danos em plantações.",
-      "validade": "2026-12-09T23:59:00-03:00"
+      "impacto": "O aviso do Inmet para 103 municípios mineiros, com granizo e vento forte, vale até o fim desta quinta.",
+      "validade": "2026-12-10T23:59:00-03:00"
+    },
+    {
+      "titulo": "MG terá temporais com granizo, ventos de até 100 km/h e calor de 38°C",
+      "fonte": "Metrópoles",
+      "data": "10/12/2026",
+      "url": "https://www.metropoles.com/minas-gerais/mg-tera-temporais-com-granizo-ventos-de-ate-100-km-h-e-calor-de-38c",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Os temporais são mais prováveis no Triângulo, Oeste, Sul, Sudoeste, Zona da Mata, Vertentes e Grande BH, e o Norte e o Noroeste podem chegar a 38 °C.",
+      "validade": "2026-12-10T23:59:00-03:00"
+    },
+    {
+      "titulo": "Previsão do tempo para Minas Gerais nesta quinta-feira, 10 de dezembro",
+      "fonte": "Agência Minas",
+      "data": "10/12/2026",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/previsao-do-tempo-para-minas-gerais-nesta-quinta-feira-10-de-dezembro",
+      "tema": "geral",
+      "regiao": "Minas Gerais",
+      "impacto": "A previsão oficial indica pancadas de chuva e trovoadas isoladas em boa parte do estado, com temperaturas de 15 °C a 38 °C.",
+      "validade": "2026-12-10T23:59:00-03:00"
+    },
+    {
+      "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
+      "fonte": "Rede 98",
+      "data": "10/12/2026",
+      "url": "https://rede98.com.br/noticias/minas-gerais/sobe-para-cinco-o-numero-de-mortes-no-periodo-chuvoso-em-minas/",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Segundo a Defesa Civil, são cinco mortes, 68 municípios em emergência e cerca de 503 mil pessoas afetadas no período chuvoso."
     },
     {
       "titulo": "Chuva de até 100 mm e granizo: alerta laranja atinge extremo Sul de Minas nesta quinta",
@@ -21,23 +50,13 @@
       "impacto": "Alerta laranja do INMET para quinta (10/12) prevê até 100 mm em 24 horas e possibilidade de granizo no extremo Sul de Minas."
     },
     {
-      "titulo": "Sobe para quatro o número de mortes causadas pelas chuvas em Minas; veja balanço",
-      "fonte": "Hoje em Dia",
-      "data": "09/12/2026",
-      "url": "https://www.hojeemdia.com.br/minas/sobe-para-quatro-o-numero-de-mortes-causadas-pelas-chuvas-em-minas-veja-balanco-1.1143943",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "A Defesa Civil estadual registra quatro mortes, 63 municípios em emergência e cerca de 500 mil pessoas afetadas neste período chuvoso."
-    },
-    {
-      "titulo": "Inmet emite alerta de tempestade para quatro regiões de Minas",
+      "titulo": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce",
       "fonte": "Estado de Minas",
       "data": "09/12/2026",
-      "url": "https://www.em.com.br/gerais/2026/12/7551400-inmet-emite-alerta-de-tempestade-para-quatro-regioes-de-minas.html",
+      "url": "https://www.em.com.br/gerais/2026/12/7551327-mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce.html",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "Aviso para Triângulo, Alto Paranaíba, Sul e Sudoeste de Minas nesta quarta, com ventos de 40 a 60 km/h e possibilidade de granizo.",
-      "validade": "2026-12-09T23:59:00-03:00"
+      "impacto": "A chuva da noite de terça causou enchentes e enxurradas em Caratinga e Manhuaçu."
     },
     {
       "titulo": "BH sai dos alertas de tempestade na semana, mas Minas prossegue",
@@ -50,26 +69,6 @@
       "validade": "2026-12-11T23:59:00-03:00"
     },
     {
-      "titulo": "Áreas de instabilidade trazem risco de temporais a SP e MG na quarta (9/12)",
-      "fonte": "Agrolink",
-      "data": "08/12/2026",
-      "url": "https://www.agrolink.com.br/agrotempo/noticia/areas-de-instabilidade-trazem-risco-de-temporais-a-sp-e-mg-na-quarta--9-12-_522058.html",
-      "tema": "calor",
-      "regiao": "Minas Gerais",
-      "impacto": "Há risco de temporais no centro-sul e no leste, enquanto o Norte de Minas tende a ficar mais seco, com até 37 °C.",
-      "validade": "2026-12-10T09:00:00-03:00"
-    },
-    {
-      "titulo": "Feriado: Tempestade ameaça BH e 88% dos municípios mineiros",
-      "fonte": "Estado de Minas",
-      "data": "08/12/2026",
-      "url": "https://www.em.com.br/gerais/2026/12/7550769-feriado-tempestade-ameaca-bh-e-88-dos-municipios-mineiros.html",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "Avisos amarelos do Inmet para tempestade, com possibilidade de granizo, cobrem 749 cidades em 08/12 e 665 em 09/12.",
-      "validade": "2026-12-09T23:59:00-03:00"
-    },
-    {
       "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
       "fonte": "Revista Cultivar",
       "data": "07/12/2026",
@@ -78,16 +77,6 @@
       "regiao": "Minas Gerais",
       "impacto": "A previsão indica mais de 150 mm na Zona da Mata e no sul mineiro, 40 a 70 mm no Triângulo e volumes inexpressivos nos vales do Jequitinhonha e do Mucuri.",
       "validade": "2026-12-14T23:59:00-03:00"
-    },
-    {
-      "titulo": "Semana começa com alerta de chuva acima de 140 mm, granizo e ventos de 70 km/h",
-      "fonte": "Agrimídia",
-      "data": "07/12/2026",
-      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/07/semana-comeca-com-alerta-de-chuva-acima-de-140-mm-granizo-e-ventos-de-70-km-h/",
-      "tema": "chuva",
-      "regiao": "Brasil",
-      "impacto": "A previsão aponta pancadas no Triângulo, no oeste, no centro-sul e na Zona da Mata, com o solo encharcado e instabilidade até quarta (09/12).",
-      "validade": "2026-12-09T23:59:00-03:00"
     },
     {
       "titulo": "Chuva em BH chega a 20% do esperado em dezembro; metade de MG em alerta",
