@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T12:56:44-03:00",
+  "atualizadoEm": "2026-12-10T13:16:00-03:00",
   "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
   "dolar": {
     "valor": 5.709,
@@ -962,11 +962,11 @@
               }
             ]
           ],
-          "nota": "Boletim semanal de preços de hortaliças da Seapa-MG, com dados da Ceasa Minas; a semana anterior é a de 9 a 13/11. O tomate deste boletim é o longa vida (o quadro anterior mostrava o italiano). É o boletim mais recente que consegui abrir (o site da Seapa já lista o da semana de 23/11), então os valores de hoje podem ser diferentes.",
+          "nota": "Mantidos os últimos valores confirmados; o portal da Seapa-MG já lista novos boletins de hortaliças e frutas de 09/12, mas os preços detalhados ainda não foram incorporados sem conferência do PDF.",
           "fontes": [
             {
-              "t": "Abrir o boletim",
-              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-09-11-26-2.pdf"
+              "t": "Seapa-MG, Agrodados (boletim mais recente disponível)",
+              "u": "https://www.mg.gov.br/agricultura/agrodados/agricultura"
             }
           ]
         }
