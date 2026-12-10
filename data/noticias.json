@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T12:56:44-03:00",
+  "atualizadoEm": "2026-12-10T13:16:00-03:00",
   "itens": [
     {
       "titulo": "Alta do dólar pode impulsionar negócios de café voltados à exportação",
@@ -27,6 +27,15 @@
       "tema": "graos",
       "impacto": "O mercado brasileiro de milho segue com pouca liquidez enquanto aguarda o relatório do USDA desta quinta.",
       "regiao": "Brasil"
+    },
+    {
+      "titulo": "Seapa-MG publica novos boletins de preços de hortaliças e frutas",
+      "fonte": "Secretaria de Agricultura de Minas Gerais",
+      "data": "09/12/2026",
+      "url": "https://www.mg.gov.br/agricultura/agrodados/agricultura",
+      "tema": "mercado",
+      "impacto": "O portal oficial passou a listar os boletins semanais de preços de hortaliças e frutas com referência de 09/12.",
+      "regiao": "Minas Gerais"
     },
     {
       "titulo": "Frango cai 3,64% em Minas e lidera baixas do agro nesta quarta",
@@ -171,60 +180,6 @@
       "tema": "boi",
       "impacto": "Segundo o Cepea, a média mensal de novembro renovou o recorde real da série iniciada em 1994, com o indicador perto de R$ 400 no fim do mês.",
       "regiao": "Brasil"
-    },
-    {
-      "titulo": "Preço do milho recua no Brasil mesmo com exportações no maior nível de 2026",
-      "fonte": "Portal do Agronegócio",
-      "data": "07/12/2026",
-      "url": "https://portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/preco-do-milho-recua-no-brasil-mesmo-com-exportacoes-no-maior-nivel-de-2026",
-      "tema": "graos",
-      "impacto": "Compradores abastecidos reduziram as compras e os preços voltaram a cair em dezembro, apesar de embarques recordes no ano (6,9 milhões de toneladas em novembro).",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Comercialização da safrinha 2026 de milho atinge 71,7% no Centro-Sul – Safras",
-      "fonte": "SAFRAS & Mercado",
-      "data": "07/12/2026",
-      "url": "https://safras.com.br/comercializacao-da-safrinha-2026-de-milho-atinge-717-no-centro-sul-safras",
-      "tema": "graos",
-      "impacto": "Em Minas, 64,2% da safrinha de milho já foi negociada, abaixo do índice do Centro-Sul.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Semana inicia com reajustes positivos para a arroba do boi gordo",
-      "fonte": "Canal Rural",
-      "data": "07/12/2026",
-      "url": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/",
-      "tema": "boi",
-      "impacto": "Na abertura da semana, a média da arroba em Minas apurada pela Safras foi de R$ 394,12.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "China demonstra interesse em ampliar compras de café mineiro",
-      "fonte": "O Tempo",
-      "data": "07/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/7/china-demonstra-interesse-em-ampliar-compras-de-cafe-mineiro",
-      "tema": "cafe",
-      "impacto": "O embaixador chinês sinalizou interesse em comprar mais café de Minas, o que pode abrir mercado para os produtores do estado.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Restrição na oferta faz beterraba subir 52,3% e liderar alta dos hortifrútis na Grande BH",
-      "fonte": "Diário do Comércio",
-      "data": "07/12/2026",
-      "url": "https://diariodocomercio.com.br/economia/preco-alimentos-grande-bh-dezembro-ceasaminas/",
-      "tema": "mercado",
-      "impacto": "Pesquisa da CeasaMinas no varejo da Grande BH mostra alta forte da beterraba, da ponkan e do jiló e queda do limão-tahiti.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Queda de 5,9% no preço do leite em Minas Gerais pressiona produtor",
-      "fonte": "Diário do Comércio",
-      "data": "06/12/2026",
-      "url": "https://diariodocomercio.com.br/agronegocio/preco-leite-minas-gerais-novas-quedas/",
-      "tema": "leite",
-      "impacto": "Pelo Cepea, o produtor mineiro recebeu em média R$ 2,71 por litro em novembro, ante R$ 2,88 em outubro.",
-      "regiao": "Minas Gerais"
     }
   ]
 }
