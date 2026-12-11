@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T13:16:00-03:00",
+  "atualizadoEm": "2026-12-11T13:14:00-03:00",
   "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
   "dolar": {
     "valor": 5.709,
@@ -70,43 +70,43 @@
     },
     {
       "k": "Soja MG",
-      "v": "155,00",
+      "v": "154,50",
       "u": "R$/sc",
-      "d": "09/12",
-      "dir": 1,
+      "d": "10/12",
+      "dir": -1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
       },
       "comparacao": {
         "produto": "Soja MG",
         "unidade": "R$/sc",
         "fonte": "BBM via O Tempo",
-        "data": "09/12",
-        "atual": "155,00",
-        "anterior": 154.5
+        "data": "10/12",
+        "atual": "154,50",
+        "anterior": 155
       }
     },
     {
       "k": "Milho MG",
       "v": "61,75",
       "u": "R$/sc",
-      "d": "09/12",
-      "dir": -1,
+      "d": "10/12",
+      "dir": 0,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
       }
     },
     {
       "k": "Café MG (BBM)",
-      "v": "1.740,00",
+      "v": "1.755,00",
       "u": "R$/sc",
-      "d": "09/12",
+      "d": "10/12",
       "dir": 1,
       "fonte": {
-        "t": "BBM via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
       }
     },
     {
@@ -139,13 +139,21 @@
     },
     {
       "k": "Feijão",
-      "v": "342,59",
+      "v": "341,99",
       "u": "R$/sc",
-      "d": "09/12",
-      "dir": 1,
+      "d": "10/12",
+      "dir": -1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
+      },
+      "comparacao": {
+        "produto": "Feijão MG",
+        "unidade": "R$/sc",
+        "fonte": "BBM via O Tempo",
+        "data": "10/12",
+        "atual": "341,99",
+        "anterior": 342.59
       }
     },
     {
@@ -163,11 +171,11 @@
       "k": "Frango MG",
       "v": "5,30",
       "u": "R$/kg",
-      "d": "09/12",
-      "dir": -1,
+      "d": "10/12",
+      "dir": 0,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
       }
     }
   ],
@@ -454,12 +462,12 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "155,00",
+                "t": "154,50",
                 "cls": "val"
               },
-              "+0,16%",
+              "−0,50%",
               {
-                "t": "09/12",
+                "t": "10/12",
                 "cls": "dt"
               }
             ],
@@ -472,9 +480,9 @@
                 "t": "61,75",
                 "cls": "val"
               },
-              "−0,86%",
+              "estável",
               {
-                "t": "09/12",
+                "t": "10/12",
                 "cls": "dt"
               }
             ],
@@ -484,21 +492,21 @@
                 "s": "Paracatu e Unaí"
               },
               {
-                "t": "342,59",
+                "t": "341,99",
                 "cls": "val"
               },
-              "+0,71%",
+              "−0,18%",
               {
-                "t": "09/12",
+                "t": "10/12",
                 "cls": "dt"
               }
             ]
           ],
-          "nota": "Referência de 09/12, segundo a BBM via O Tempo. Soja subiu 0,16%, milho recuou 0,86% e feijão avançou 0,71%.",
+          "nota": "Referência de 10/12, segundo a BBM via O Tempo. Soja recuou 0,50%, milho ficou estável e feijão recuou 0,18%.",
           "fontes": [
             {
-              "t": "O Tempo, com dados da BBM (09/12)",
-              "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+              "t": "O Tempo, com dados da BBM (10/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026"
             }
           ]
         }
@@ -526,9 +534,9 @@
                 "t": "5,30",
                 "cls": "val"
               },
-              "−3,64%",
+              "estável",
               {
-                "t": "09/12",
+                "t": "10/12",
                 "cls": "dt"
               }
             ],
@@ -686,11 +694,11 @@
                 "s": "Coocacer · Cerrado Mineiro · 09/12"
               },
               {
-                "t": "1.800,00",
+                "t": "1.755,00",
                 "cls": "val"
               },
               {
-                "t": "+1,69%",
+                "t": "+1,12%",
                 "cls": "up"
               }
             ],
