@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-10T13:16:00-03:00",
+  "atualizadoEm": "2026-12-11T13:14:00-03:00",
   "itens": [
+    {
+      "titulo": "Café sobe 1,12% em Minas e lidera o agro nesta quinta-feira",
+      "fonte": "O Tempo",
+      "data": "10/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/10/cotacoes-do-agro-em-minas-10-12-2026",
+      "tema": "cafe",
+      "impacto": "O café chegou a R$ 1.755,00 por saca; a soja recuou 0,50%, o milho ficou estável e o feijão caiu 0,18%.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Alta do dólar pode impulsionar negócios de café voltados à exportação",
       "fonte": "SAFRAS & Mercado",
@@ -170,15 +179,6 @@
       "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-alta-de-064-na-primeira-semana-de-dezembro-aponta-cepea/",
       "tema": "boi",
       "impacto": "O indicador Cepea/Esalq fechou a sexta (04/12) em R$ 397,50 por arroba, com alta média de 0,64% na semana, e 20 das 28 regiões acompanhadas subiram.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Preço do boi gordo renova recorde real",
-      "fonte": "Portal Campo Vivo",
-      "data": "07/12/2026",
-      "url": "https://campovivo.com.br/pecuaria/2026/12/07/preco-do-boi-gordo-renova-recorde-real/",
-      "tema": "boi",
-      "impacto": "Segundo o Cepea, a média mensal de novembro renovou o recorde real da série iniciada em 1994, com o indicador perto de R$ 400 no fim do mês.",
       "regiao": "Brasil"
     }
   ]
