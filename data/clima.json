@@ -1,45 +1,15 @@
 {
-  "atualizadoEm": "2026-12-10T13:16:00-03:00",
+  "atualizadoEm": "2026-12-11T13:14:00-03:00",
   "noticias": [
     {
       "titulo": "Avisos meteorológicos do INMET para Minas Gerais",
       "fonte": "INMET",
-      "data": "10/12/2026",
+      "data": "11/12/2026",
       "url": "https://avisos.inmet.gov.br/",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "O painel oficial do INMET lista avisos meteorológicos ativos para Minas Gerais em 10/12; consulte a fonte para verificar o município e o tipo de alerta.",
-      "validade": "2026-12-10T23:59:00-03:00"
-    },
-    {
-      "titulo": "Inmet alerta 103 cidades de MG para temporal com granizo e vento de 100 km/h",
-      "fonte": "TV Sim Brasil",
-      "data": "10/12/2026",
-      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/10/inmet-alerta-103-cidades-mg-temporal-granizo-vento",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "O aviso do Inmet para 103 municípios mineiros, com granizo e vento forte, vale até o fim desta quinta.",
-      "validade": "2026-12-10T23:59:00-03:00"
-    },
-    {
-      "titulo": "MG terá temporais com granizo, ventos de até 100 km/h e calor de 38°C",
-      "fonte": "Metrópoles",
-      "data": "10/12/2026",
-      "url": "https://www.metropoles.com/minas-gerais/mg-tera-temporais-com-granizo-ventos-de-ate-100-km-h-e-calor-de-38c",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "Os temporais são mais prováveis no Triângulo, Oeste, Sul, Sudoeste, Zona da Mata, Vertentes e Grande BH, e o Norte e o Noroeste podem chegar a 38 °C.",
-      "validade": "2026-12-10T23:59:00-03:00"
-    },
-    {
-      "titulo": "Previsão do tempo para Minas Gerais nesta quinta-feira, 10 de dezembro",
-      "fonte": "Agência Minas",
-      "data": "10/12/2026",
-      "url": "https://www.agenciaminas.mg.gov.br/noticia/previsao-do-tempo-para-minas-gerais-nesta-quinta-feira-10-de-dezembro",
-      "tema": "geral",
-      "regiao": "Minas Gerais",
-      "impacto": "A previsão oficial indica pancadas de chuva e trovoadas isoladas em boa parte do estado, com temperaturas de 15 °C a 38 °C.",
-      "validade": "2026-12-10T23:59:00-03:00"
+      "impacto": "O painel oficial do INMET lista avisos meteorológicos para Minas Gerais em 11/12; consulte a fonte para confirmar o tipo de alerta e os municípios abrangidos.",
+      "validade": "2026-12-11T23:59:00-03:00"
     },
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
