@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-11T13:14:00-03:00",
+  "atualizadoEm": "2026-12-14T13:17:00-03:00",
   "noticias": [
     {
-      "titulo": "Avisos meteorológicos do INMET para Minas Gerais",
-      "fonte": "INMET",
-      "data": "11/12/2026",
-      "url": "https://avisos.inmet.gov.br/",
+      "titulo": "Alertas de tempestade e granizo em Minas Gerais",
+      "fonte": "INMET via O Tempo",
+      "data": "14/12/2026",
+      "url": "https://www.otempo.com.br/tempo/alertas",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "O painel oficial do INMET lista avisos meteorológicos para Minas Gerais em 11/12; consulte a fonte para confirmar o tipo de alerta e os municípios abrangidos.",
-      "validade": "2026-12-11T23:59:00-03:00"
+      "impacto": "Há alertas amarelos do INMET para tempestades em regiões de Minas, com possibilidade de ventos de até 60 km/h e granizo.",
+      "validade": "2026-12-14T23:59:00-03:00"
     },
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
@@ -37,16 +37,6 @@
       "tema": "chuva",
       "regiao": "Minas Gerais",
       "impacto": "A chuva da noite de terça causou enchentes e enxurradas em Caratinga e Manhuaçu."
-    },
-    {
-      "titulo": "BH sai dos alertas de tempestade na semana, mas Minas prossegue",
-      "fonte": "Estado de Minas",
-      "data": "08/12/2026",
-      "url": "https://www.em.com.br/gerais/2026/12/7550940-bh-sai-dos-alertas-de-tempestade-na-semana-mas-minas-prossegue.html",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "O Inmet tem avisos amarelos de tempestade de 09/12 a 11/12, principalmente no Sul e Sudoeste de Minas, no Triângulo e no Alto Paranaíba.",
-      "validade": "2026-12-11T23:59:00-03:00"
     },
     {
       "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
