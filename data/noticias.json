@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-11T13:14:00-03:00",
+  "atualizadoEm": "2026-12-14T13:17:00-03:00",
   "itens": [
+    {
+      "titulo": "Café recua 0,84% em Minas; feijão mantém patamar elevado no agro",
+      "fonte": "O Tempo",
+      "data": "14/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/14/cotacoes-do-agro-em-minas-14-12-2026",
+      "tema": "mercado",
+      "impacto": "A saca de café ficou em R$ 1.775,00; soja subiu 0,16%, milho ficou estável e feijão recuou 0,06% nas referências mineiras.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Café sobe 1,12% em Minas e lidera o agro nesta quinta-feira",
       "fonte": "O Tempo",
@@ -170,15 +179,6 @@
       "url": "https://www.florestanoticias.com/2026/12/07/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/",
       "tema": "boi",
       "impacto": "Em Uberaba, a arroba a prazo fechou a semana em R$ 393, alta de 0,77%, com disputa de preço entre frigoríficos e pecuaristas.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Arroba do boi gordo tem alta de 0,64% na primeira semana de dezembro, aponta Cepea",
-      "fonte": "Canal Rural",
-      "data": "07/12/2026",
-      "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-alta-de-064-na-primeira-semana-de-dezembro-aponta-cepea/",
-      "tema": "boi",
-      "impacto": "O indicador Cepea/Esalq fechou a sexta (04/12) em R$ 397,50 por arroba, com alta média de 0,64% na semana, e 20 das 28 regiões acompanhadas subiram.",
       "regiao": "Brasil"
     }
   ]
