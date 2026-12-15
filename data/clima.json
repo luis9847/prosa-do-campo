@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-12-14T13:17:00-03:00",
+  "atualizadoEm": "2026-12-15T13:54:00-03:00",
   "noticias": [
     {
-      "titulo": "Alertas de tempestade e granizo em Minas Gerais",
-      "fonte": "INMET via O Tempo",
-      "data": "14/12/2026",
-      "url": "https://www.otempo.com.br/tempo/alertas",
-      "tema": "chuva",
+      "titulo": "Onda de calor e alertas de tempestade em Minas Gerais",
+      "fonte": "O Tempo/INMET",
+      "data": "15/12/2026",
+      "url": "https://www.otempo.com.br/tempo/2026/12/15/onda-de-calor-com-alerta-vermelho-pode-castigar-147-cidades-ate-quarta-16-veja-se-a-sua-esta-na-lista",
+      "tema": "calor",
       "regiao": "Minas Gerais",
-      "impacto": "Há alertas amarelos do INMET para tempestades em regiões de Minas, com possibilidade de ventos de até 60 km/h e granizo.",
-      "validade": "2026-12-14T23:59:00-03:00"
+      "impacto": "Alerta vermelho de onda de calor atinge 20 cidades mineiras até quarta-feira (16); também há alertas de tempestade em outras regiões.",
+      "validade": "2026-12-16T23:59:00-03:00"
     },
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
@@ -37,16 +37,6 @@
       "tema": "chuva",
       "regiao": "Minas Gerais",
       "impacto": "A chuva da noite de terça causou enchentes e enxurradas em Caratinga e Manhuaçu."
-    },
-    {
-      "titulo": "Inmet: previsão do tempo entre os dias 7 e 14 de dezembro de 2026",
-      "fonte": "Revista Cultivar",
-      "data": "07/12/2026",
-      "url": "https://revistacultivar.com.br/noticias/inmet-previsao-do-tempo-entre-os-dias-7-e-14-de-dezembro-de-2026",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "A previsão indica mais de 150 mm na Zona da Mata e no sul mineiro, 40 a 70 mm no Triângulo e volumes inexpressivos nos vales do Jequitinhonha e do Mucuri.",
-      "validade": "2026-12-14T23:59:00-03:00"
     },
     {
       "titulo": "Chuva em BH chega a 20% do esperado em dezembro; metade de MG em alerta",
