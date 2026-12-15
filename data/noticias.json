@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-14T13:17:00-03:00",
+  "atualizadoEm": "2026-12-15T13:54:00-03:00",
   "itens": [
+    {
+      "titulo": "Feijão cede 0,33% em Minas; grãos e café têm leve baixa",
+      "fonte": "O Tempo",
+      "data": "15/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/15/cotacoes-do-agro-em-minas-15-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja ficou em R$ 155,00, milho em R$ 61,50, café em R$ 1.740,00 e feijão em R$ 340,65 por saca.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Café recua 0,84% em Minas; feijão mantém patamar elevado no agro",
       "fonte": "O Tempo",
@@ -170,15 +179,6 @@
       "url": "https://folhaagricola.com.br/2026/12/07/precos-do-milho-recuam-no-inicio-de-dezembro-com-demanda-enfraquecida/",
       "tema": "graos",
       "impacto": "Segundo o Cepea, compradores abastecidos esperam preços menores para voltar a negociar, e a liquidez segue baixa.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Arroba do boi experimenta altas comedidas à espera de pico de demanda interna",
-      "fonte": "Floresta Notícias",
-      "data": "07/12/2026",
-      "url": "https://www.florestanoticias.com/2026/12/07/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/",
-      "tema": "boi",
-      "impacto": "Em Uberaba, a arroba a prazo fechou a semana em R$ 393, alta de 0,77%, com disputa de preço entre frigoríficos e pecuaristas.",
       "regiao": "Brasil"
     }
   ]
