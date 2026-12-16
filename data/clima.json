@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-15T13:54:00-03:00",
+  "atualizadoEm": "2026-12-16T13:42:00-03:00",
   "noticias": [
+    {
+      "titulo": "Alertas de calor e chuva em Minas Gerais",
+      "fonte": "O Tempo/INMET",
+      "data": "16/12/2026",
+      "url": "https://www.otempo.com.br/cidades/2026/12/16/vai-chover-em-bh-nesta-quarta-confira-a-previsao-do-tempo",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Minas Gerais segue sob atenção para onda de calor e há possibilidade de pancadas de chuva forte, raios e rajadas de vento em algumas regiões.",
+      "validade": "2026-12-16T23:59:00-03:00"
+    },
     {
       "titulo": "Onda de calor e alertas de tempestade em Minas Gerais",
       "fonte": "O Tempo/INMET",
