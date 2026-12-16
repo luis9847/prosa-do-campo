@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-15T13:54:00-03:00",
+  "atualizadoEm": "2026-12-16T13:42:00-03:00",
   "itens": [
+    {
+      "titulo": "Soja cai 1,65% em Uberlândia e Uberaba; café sobe 0,77% em Minas",
+      "fonte": "O Tempo",
+      "data": "16/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/16/cotacoes-do-agro-em-minas-16-12-2026",
+      "tema": "mercado",
+      "impacto": "A soja foi a R$ 152,00/sc, o café a R$ 1.775,00/sc, o milho a R$ 61,75/sc e o feijão a R$ 341,47/sc.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Feijão cede 0,33% em Minas; grãos e café têm leve baixa",
       "fonte": "O Tempo",
@@ -171,15 +180,6 @@
       "tema": "mercado",
       "impacto": "Segundo o IBGE, Minas colheu 63,1 mil toneladas em 2025, com ganho de produtividade e cerca de 71% do total concentrado no Norte e no Centro do estado.",
       "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Preços do milho recuam no início de dezembro com demanda enfraquecida",
-      "fonte": "Folha Agrícola",
-      "data": "07/12/2026",
-      "url": "https://folhaagricola.com.br/2026/12/07/precos-do-milho-recuam-no-inicio-de-dezembro-com-demanda-enfraquecida/",
-      "tema": "graos",
-      "impacto": "Segundo o Cepea, compradores abastecidos esperam preços menores para voltar a negociar, e a liquidez segue baixa.",
-      "regiao": "Brasil"
     }
   ]
 }
