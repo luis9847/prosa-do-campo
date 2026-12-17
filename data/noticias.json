@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-16T13:42:00-03:00",
+  "atualizadoEm": "2026-12-17T13:50:00-03:00",
   "itens": [
+    {
+      "titulo": "Café recua 0,06% em Minas; feijão sustenta forte alta em 12 meses",
+      "fonte": "O Tempo",
+      "data": "17/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja, milho e feijão ficaram estáveis; café fechou em R$ 1.775,00 e frango em R$ 5,30/kg.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Soja cai 1,65% em Uberlândia e Uberaba; café sobe 0,77% em Minas",
       "fonte": "O Tempo",
@@ -170,15 +179,6 @@
       "url": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026",
       "tema": "graos",
       "impacto": "No resumo de 07/12, a soja aparece a R$ 154,50 e o milho a R$ 62 por saca em Uberlândia e Uberaba, com o feijão estável em R$ 340,96.",
-      "regiao": "Minas Gerais"
-    },
-    {
-      "titulo": "Produção de melancia em Minas cresce 47,6% em sete anos",
-      "fonte": "TV Sim Brasil",
-      "data": "07/12/2026",
-      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/07/producao-melancia-minas-cresce-47-6-sete-anos",
-      "tema": "mercado",
-      "impacto": "Segundo o IBGE, Minas colheu 63,1 mil toneladas em 2025, com ganho de produtividade e cerca de 71% do total concentrado no Norte e no Centro do estado.",
       "regiao": "Minas Gerais"
     }
   ]
