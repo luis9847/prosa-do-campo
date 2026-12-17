@@ -1,25 +1,15 @@
 {
-  "atualizadoEm": "2026-12-16T13:42:00-03:00",
+  "atualizadoEm": "2026-12-17T13:50:00-03:00",
   "noticias": [
     {
-      "titulo": "Alertas de calor e chuva em Minas Gerais",
+      "titulo": "Alerta de tempestade no Triângulo Mineiro e Alto Paranaíba",
       "fonte": "O Tempo/INMET",
-      "data": "16/12/2026",
-      "url": "https://www.otempo.com.br/cidades/2026/12/16/vai-chover-em-bh-nesta-quarta-confira-a-previsao-do-tempo",
+      "data": "17/12/2026",
+      "url": "https://www.otempo.com.br/tempo/2026/12/16/granizo-e-ventos-de-ate-60-km-h-inmet-poe-uberlandia-e-regiao-em-alerta-amarelo-de-tempestade",
       "tema": "chuva",
       "regiao": "Minas Gerais",
-      "impacto": "Minas Gerais segue sob atenção para onda de calor e há possibilidade de pancadas de chuva forte, raios e rajadas de vento em algumas regiões.",
-      "validade": "2026-12-16T23:59:00-03:00"
-    },
-    {
-      "titulo": "Onda de calor e alertas de tempestade em Minas Gerais",
-      "fonte": "O Tempo/INMET",
-      "data": "15/12/2026",
-      "url": "https://www.otempo.com.br/tempo/2026/12/15/onda-de-calor-com-alerta-vermelho-pode-castigar-147-cidades-ate-quarta-16-veja-se-a-sua-esta-na-lista",
-      "tema": "calor",
-      "regiao": "Minas Gerais",
-      "impacto": "Alerta vermelho de onda de calor atinge 20 cidades mineiras até quarta-feira (16); também há alertas de tempestade em outras regiões.",
-      "validade": "2026-12-16T23:59:00-03:00"
+      "impacto": "Alerta amarelo válido em 17/12, com possibilidade de ventos de até 60 km/h e granizo em Uberlândia e cidades da região.",
+      "validade": "2026-12-17T23:59:00-03:00"
     },
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
