@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T13:50:00-03:00",
+  "atualizadoEm": "2026-12-18T13:50:00-03:00",
   "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original.",
   "dolar": {
     "valor": 5.709,
@@ -70,43 +70,59 @@
     },
     {
       "k": "Soja MG",
-      "v": "152,00",
+      "v": "151,00",
       "u": "R$/sc",
-      "d": "17/12",
-      "dir": 0,
+      "d": "18/12",
+      "dir": -1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
       },
       "comparacao": {
         "produto": "Soja MG",
         "unidade": "R$/sc",
         "fonte": "BBM via O Tempo",
-        "data": "17/12",
-        "atual": "152,00",
+        "data": "18/12",
+        "atual": "151,00",
         "anterior": 152
       }
     },
     {
       "k": "Milho MG",
-      "v": "61,75",
+      "v": "61,50",
       "u": "R$/sc",
-      "d": "17/12",
-      "dir": 0,
+      "d": "18/12",
+      "dir": 1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
+      },
+      "comparacao": {
+        "produto": "Milho MG",
+        "unidade": "R$/sc",
+        "fonte": "BBM via O Tempo",
+        "data": "18/12",
+        "atual": "61,50",
+        "anterior": 61.75
       }
     },
     {
       "k": "Café MG (BBM)",
-      "v": "1.775,00",
+      "v": "1.785,00",
       "u": "R$/sc",
-      "d": "17/12",
+      "d": "18/12",
       "dir": -1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
+      },
+      "comparacao": {
+        "produto": "Café MG (BBM)",
+        "unidade": "R$/sc",
+        "fonte": "BBM via O Tempo",
+        "data": "18/12",
+        "atual": "1.785,00",
+        "anterior": 1775
       }
     },
     {
@@ -139,20 +155,20 @@
     },
     {
       "k": "Feijão",
-      "v": "341,47",
+      "v": "340,78",
       "u": "R$/sc",
-      "d": "17/12",
-      "dir": 0,
+      "d": "18/12",
+      "dir": -1,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
       },
       "comparacao": {
-        "produto": "Feijão MG",
+        "produto": "Feijão",
         "unidade": "R$/sc",
         "fonte": "BBM via O Tempo",
-        "data": "17/12",
-        "atual": "341,47",
+        "data": "18/12",
+        "atual": "340,78",
         "anterior": 341.47
       }
     },
@@ -171,11 +187,19 @@
       "k": "Frango MG",
       "v": "5,30",
       "u": "R$/kg",
-      "d": "17/12",
+      "d": "18/12",
       "dir": 0,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+        "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
+      },
+      "comparacao": {
+        "produto": "Frango MG",
+        "unidade": "R$/kg",
+        "fonte": "BBM via O Tempo",
+        "data": "18/12",
+        "atual": "5,30",
+        "anterior": 5.3
       }
     }
   ],
@@ -462,12 +486,12 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "152,00",
+                "t": "151,00",
                 "cls": "val"
               },
-              "estável",
+              "−0,66%",
               {
-                "t": "17/12",
+                "t": "18/12",
                 "cls": "dt"
               }
             ],
@@ -477,12 +501,12 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "61,75",
+                "t": "61,50",
                 "cls": "val"
               },
-              "estável",
+              "−0,40%",
               {
-                "t": "17/12",
+                "t": "18/12",
                 "cls": "dt"
               }
             ],
@@ -492,21 +516,21 @@
                 "s": "Paracatu e Unaí"
               },
               {
-                "t": "341,47",
+                "t": "340,78",
                 "cls": "val"
               },
-              "estável",
+              "−0,20%",
               {
-                "t": "17/12",
+                "t": "18/12",
                 "cls": "dt"
               }
             ]
           ],
-          "nota": "Referência de 17/12, segundo a BBM via O Tempo. Soja, milho e feijão ficaram estáveis no dia.",
+          "nota": "Referência de 18/12, segundo a BBM via O Tempo. Soja, milho e feijão recuaram no dia.",
           "fontes": [
             {
-              "t": "O Tempo, com dados da BBM (17/12)",
-              "u": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026"
+              "t": "O Tempo, com dados da BBM (18/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
             }
           ]
         }
@@ -536,7 +560,7 @@
               },
               "estável",
               {
-                "t": "15/12",
+                "t": "18/12",
                 "cls": "dt"
               }
             ],
@@ -589,11 +613,11 @@
               }
             ]
           ],
-          "nota": "Frango (Avimig), algodão (Conab) e banana (CeasaMinas): referências de 09/12 do O Tempo; algodão e banana com o mesmo valor de 08/12. Suíno vivo: indicador Cepea de 09/12 (R$ 5,04 em 08/12).",
+          "nota": "Frango: referência de 18/12 do O Tempo, com dados da Avimig. Os demais produtos permanecem na última data confirmada.",
           "fontes": [
             {
-              "t": "O Tempo (14/12), frango e algodão",
-              "u": "https://www.otempo.com.br/agro/2026/12/14/cotacoes-do-agro-em-minas-14-12-2026"
+              "t": "O Tempo (18/12), frango",
+              "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
             }
           ]
         }
