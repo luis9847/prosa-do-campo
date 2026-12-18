@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-17T13:50:00-03:00",
+  "atualizadoEm": "2026-12-18T13:50:00-03:00",
   "itens": [
+    {
+      "titulo": "Café recua 0,44% em Minas e lidera as quedas do agro nesta sexta",
+      "fonte": "O Tempo",
+      "data": "18/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja foi a R$ 151,00/sc, milho a R$ 61,50/sc, café a R$ 1.785,00/sc, feijão a R$ 340,78/sc e frango a R$ 5,30/kg.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Café recua 0,06% em Minas; feijão sustenta forte alta em 12 meses",
       "fonte": "O Tempo",
@@ -171,15 +180,6 @@
       "tema": "mercado",
       "impacto": "A Lei 15.577/2026 abre crédito para renegociar dívidas de quem teve perdas em pelo menos duas safras, com juros de 5% a 12% ao ano, conforme regras ainda a regulamentar.",
       "regiao": "Brasil"
-    },
-    {
-      "titulo": "Agro em Minas: milho cai 0,64% e soja e café também recuam",
-      "fonte": "O Tempo",
-      "data": "07/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/7/cotacoes-do-agro-em-minas-07-12-2026",
-      "tema": "graos",
-      "impacto": "No resumo de 07/12, a soja aparece a R$ 154,50 e o milho a R$ 62 por saca em Uberlândia e Uberaba, com o feijão estável em R$ 340,96.",
-      "regiao": "Minas Gerais"
     }
   ]
 }
