@@ -1,16 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T13:50:00-03:00",
+  "atualizadoEm": "2026-12-18T13:50:00-03:00",
   "noticias": [
-    {
-      "titulo": "Alerta de tempestade no Triângulo Mineiro e Alto Paranaíba",
-      "fonte": "O Tempo/INMET",
-      "data": "17/12/2026",
-      "url": "https://www.otempo.com.br/tempo/2026/12/16/granizo-e-ventos-de-ate-60-km-h-inmet-poe-uberlandia-e-regiao-em-alerta-amarelo-de-tempestade",
-      "tema": "chuva",
-      "regiao": "Minas Gerais",
-      "impacto": "Alerta amarelo válido em 17/12, com possibilidade de ventos de até 60 km/h e granizo em Uberlândia e cidades da região.",
-      "validade": "2026-12-17T23:59:00-03:00"
-    },
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
       "fonte": "Rede 98",
