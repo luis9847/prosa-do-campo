@@ -238,7 +238,7 @@
             [
               "Triângulo",
               {
-                "t": "391,00",
+                "t": "389,00",
                 "cls": "val"
               },
               "395,00",
@@ -247,7 +247,7 @@
                 "s": "09/12"
               },
               {
-                "t": "08/12",
+                "t": "18/12",
                 "cls": "dt"
               }
             ],
@@ -297,7 +297,7 @@
               }
             ]
           ],
-          "nota": "Preços em R$ por arroba, brutos. Praças: Scot Consultoria, boi gordo de 08/12 e vaca gorda de 09/12 (a tabela do boi de 09/12 não abriu). Há outras metodologias, com valores diferentes: a Safras & Mercado traz a média de Minas de R$ 390,35 em 09/12 (R$ 392,64 em 08/12, queda de 0,58%), sem informar a modalidade; a Faemg, publicada pelo O Tempo, traz R$ 389,00 em 09/12 no Triângulo Mineiro (negócios de R$ 383,00 a R$ 389,00).",
+          "nota": "Preços em R$ por arroba, brutos. Praças: Scot Consultoria, boi gordo de 08/12 e vaca gorda de 09/12 (a tabela do boi de 09/12 não abriu). Há outras metodologias, com valores diferentes: a Safras & Mercado traz a média de Minas de R$ 390,35 em 09/12 (R$ 392,64 em 08/12, queda de 0,58%), sem informar a modalidade; a Faemg, publicada pelo O Tempo, traz R$ 389,00 em 09/12 no Triângulo Mineiro (negócios de R$ 383,00 a R$ 389,00). O Tempo/FAEMG registrou R$ 389,00/@ no Triângulo em 18/12; a média Safras de Minas permanece na última data confirmada por ser outra metodologia.",
           "fontes": [
             {
               "t": "Scot Consultoria, boi gordo (08/12)",
@@ -314,6 +314,10 @@
             {
               "t": "O Tempo, dado da Faemg (09/12)",
               "u": "https://www.otempo.com.br/agro/2026/12/9/cotacoes-do-agro-em-minas-09-12-2026"
+            },
+            {
+              "t": "O Tempo, dado da Faemg (18/12)",
+              "u": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026"
             }
           ]
         },
