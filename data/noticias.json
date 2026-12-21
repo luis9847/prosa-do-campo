@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-18T13:50:00-03:00",
+  "atualizadoEm": "2026-12-21T13:10:00-03:00",
   "itens": [
+    {
+      "titulo": "Feijão sobe 3,77% em Minas e lidera alta do agro nesta segunda",
+      "fonte": "O Tempo",
+      "data": "21/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/21/cotacoes-do-agro-em-minas-21-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja ficou em R$ 151,00/sc, milho em R$ 61,50/sc, café em R$ 1.800,00/sc, feijão em R$ 353,63/sc e frango em R$ 5,30/kg.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Emater-MG orienta como estimar peso de bovinos sem uso de balança",
+      "fonte": "Secretaria de Agricultura de Minas Gerais",
+      "data": "18/12/2026",
+      "url": "https://www.mg.gov.br/agricultura",
+      "tema": "pecuaria",
+      "impacto": "Cartilha orienta o uso de fita de pesagem e aplicação de medicamentos nos animais.",
+      "regiao": "Minas Gerais"
+    },
     {
       "titulo": "Café recua 0,44% em Minas e lidera as quedas do agro nesta sexta",
       "fonte": "O Tempo",
@@ -162,24 +180,6 @@
       "tema": "mercado",
       "impacto": "Pesquisa liderada pela Epamig busca comprovar a influência do terroir do Sul de Minas nos vinhos, com conclusão prevista para 2028.",
       "regiao": "Sul de Minas"
-    },
-    {
-      "titulo": "Dólar sobe forte e deve sustentar mercado brasileiro de soja",
-      "fonte": "SAFRAS & Mercado",
-      "data": "08/12/2026",
-      "url": "https://safras.com.br/dolar-sobe-forte-e-deve-sustentar-mercado-brasileiro-de-soja",
-      "tema": "graos",
-      "impacto": "A alta do câmbio tende a dar suporte à soja no mercado interno, enquanto o setor espera o relatório do USDA na quinta (10/12).",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Dívidas de produtores rurais podem ser renegociadas em nova linha de crédito",
-      "fonte": "O Tempo",
-      "data": "08/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/8/dividas-de-produtores-rurais-podem-ser-renegociadas-em-nova-linha-de-credito",
-      "tema": "mercado",
-      "impacto": "A Lei 15.577/2026 abre crédito para renegociar dívidas de quem teve perdas em pelo menos duas safras, com juros de 5% a 12% ao ano, conforme regras ainda a regulamentar.",
-      "regiao": "Brasil"
     }
   ]
 }
