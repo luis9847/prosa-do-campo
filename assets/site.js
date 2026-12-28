@@ -15,6 +15,7 @@ var AREAS = { cafe: "Café", milho: "Milho", soja: "Soja", feijao: "Feijão", ge
 
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 function safeUrl(u) { return typeof u === "string" && u.indexOf("https://") === 0 ? u : ""; }
+function safeImage(u) { return safeUrl(u) ? u : "assets/hero-sul-de-minas.jpg"; }
 function link(t, u) { var s = safeUrl(u); return s ? '<a href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(t) + "</a>" : esc(t); }
 function $(id) { return document.getElementById(id); }
 function getJson(url) {
@@ -130,22 +131,8 @@ function noticia(n) {
   var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
   return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
 }
+function destaqueCard(n) { var tema = TEMAS[n.tema] || n.categoria || "Agro"; return '<article class="featured-card"><a href="' + esc(safeUrl(n.url) || "#") + '" target="_blank" rel="noopener"><img src="' + esc(safeImage(n.imagem)) + '" alt="' + esc(n.titulo) + '" loading="lazy"><div class="featured-body"><div class="meta">' + esc(tema + " · " + (n.regiao || "") + " · " + (n.data || "")) + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '</div></a></article>'; }
 function newsList(items, lead) { return items.length ? items.map(function (n, i) { var h = noticia(n); return lead && i === 0 ? h.replace("<li>", '<li class="lead">') : h; }).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
-/* Filtros em botões (chips) sobre uma lista */
-function chipFilter(chipsId, listId, items, keyFn, labels, renderFn, onSel) {
-  var box = $(chipsId), list = $(listId);
-  if (!box || !list) return;
-  var keys = [], seen = {};
-  items.forEach(function (n) { var k = keyFn(n); if (k && !seen[k]) { seen[k] = 1; keys.push(k); } });
-  function draw(sel) {
-    list.innerHTML = renderFn(sel === "todas" ? items : items.filter(function (n) { return keyFn(n) === sel; }));
-    if (onSel) onSel(sel);
-    Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel ? "true" : "false"); });
-  }
-  box.innerHTML = ['todas'].concat(keys).map(function (k) { return '<button type="button" data-k="' + esc(k) + '" aria-pressed="false">' + esc(k === "todas" ? "Todas" : (labels[k] || k)) + "</button>"; }).join("");
-  Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { draw(b.getAttribute("data-k")); }); });
-  draw("todas");
-}
 
 /* Dicas e artigos */
 function dicaCard(d) {
@@ -238,7 +225,7 @@ function loadNoticias() {
     var itens = (d.itens || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
-    if (PAGE === "inicio") setHtml("home-news", newsList(itens.slice(0, 6), true));
+    if (PAGE === "inicio") { setHtml("home-featured-news", itens.slice(0, 3).map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.slice(3, 9), true)); }
     if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
@@ -293,6 +280,7 @@ function loadClimaDados() {
     if (PAGE === "inicio") setHtml("home-clima-news", newsList(itens.slice(0, 3)));
     if (PAGE === "clima") {
       chipFilter("clima-chips", "clima-news", itens, function (n) { return n.regiao; }, {}, newsList);
+      if ($("clima-historico")) setHtml("clima-historico", newsList((d.historico || []).slice().sort(byDateDesc)) || '<li class="sub">Nenhum alerta encerrado.</li>');
       setHtml("clima-links", (d.links || []).map(function (l) {
         var u = safeUrl(l.url);
         return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener"><strong>' + esc(l.nome) + "</strong><span>" + esc(l.serve_para) + "</span></a>" : "";
@@ -309,6 +297,7 @@ function loadClimaDados() {
 
 /* Dicas e artigos técnicos */
 var AREA_GRUPOS = { lavoura: ["cafe", "milho", "soja", "feijao", "geral"], pecuaria: ["corte", "recria", "leite"] };
+function loadRegional() { if (PAGE !== "inicio" || !$("home-regional")) return; getJson("data/regional.json").then(function(d) { setHtml("home-regional", (d.itens || []).map(function(x) { return '<article class="regional-card"><div class="meta">' + esc(x.tipo) + '</div><h3>' + esc(x.titulo) + '</h3><p>' + esc(x.texto) + '</p><span class="tag">' + esc(x.status) + '</span></article>'; }).join("") || '<p class="empty">Conteúdo regional em preparação.</p>'); }).catch(function() { setHtml("home-regional", '<p class="empty">Conteúdo regional em preparação.</p>'); }); }
 function loadDicas() {
   getJson("data/dicas.json").then(function (d) {
     var dicas = d.dicas || [], artigos = (d.artigos || []);
@@ -660,6 +649,7 @@ function loadCeasa() {
   if (PAGE === "inicio" || PAGE === "noticias" || PAGE === "cotacoes") loadNoticias();
   if (PAGE === "inicio" || PAGE === "clima") loadClimaDados();
   if (PAGE === "inicio" || PAGE === "dicas" || PAGE === "noticias") loadDicas();
+  loadRegional();
   loadAnuncios();
   loadRegioes();
   restoreCity(); loadBanner(); initInstall();
