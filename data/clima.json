@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T13:10:00-03:00",
+  "atualizadoEm": "2026-12-28T13:00:00-03:00",
   "noticias": [
     {
       "titulo": "Sobe para cinco o número de mortes no período chuvoso em Minas",
@@ -65,5 +65,17 @@
     "fonte": "INMET, Boletim Agroclimatológico de novembro de 2026",
     "url": "https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/Boletim_AGRO_Novembro_2026.pdf",
     "data": "novembro de 2026"
-  }
+  },
+  "historico": [
+    {
+      "titulo": "Alerta amarelo de tempestade no Triângulo Mineiro e Alto Paranaíba",
+      "fonte": "O Tempo/INMET",
+      "data": "17/12/2026",
+      "url": "https://www.otempo.com.br/tempo/2026/12/16/granizo-e-ventos-de-ate-60-km-h-inmet-poe-uberlandia-e-regiao-em-alerta-amarelo-de-tempestade",
+      "tema": "chuva",
+      "regiao": "Minas Gerais",
+      "impacto": "Alerta encerrado em 17/12, com possibilidade de ventos de até 60 km/h e granizo.",
+      "validade": "2026-12-17T23:59:00-03:00"
+    }
+  ]
 }
