@@ -1,14 +1,15 @@
 {
-  "atualizadoEm": "2026-12-21T13:10:00-03:00",
+  "atualizadoEm": "2026-12-28T13:00:00-03:00",
   "itens": [
     {
-      "titulo": "Feijão sobe 3,77% em Minas e lidera alta do agro nesta segunda",
+      "titulo": "Feijão sobe 3,81% em Paracatu e Unaí e lidera agro em Minas",
       "fonte": "O Tempo",
-      "data": "21/12/2026",
-      "url": "https://www.otempo.com.br/agro/2026/12/21/cotacoes-do-agro-em-minas-21-12-2026",
+      "data": "27/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026",
       "tema": "mercado",
-      "impacto": "Soja ficou em R$ 151,00/sc, milho em R$ 61,50/sc, café em R$ 1.800,00/sc, feijão em R$ 353,63/sc e frango em R$ 5,30/kg.",
-      "regiao": "Minas Gerais"
+      "impacto": "Soja ficou em R$ 149,50/sc, milho em R$ 62,00/sc, café em R$ 1.835,00/sc, feijão em R$ 354,00/sc e frango em R$ 5,30/kg.",
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-maos-seguram-graos-feijao-02.jpg"
     },
     {
       "titulo": "Emater-MG orienta como estimar peso de bovinos sem uso de balança",
@@ -16,8 +17,18 @@
       "data": "18/12/2026",
       "url": "https://www.mg.gov.br/agricultura",
       "tema": "pecuaria",
-      "impacto": "Cartilha orienta o uso de fita de pesagem e aplicação de medicamentos nos animais.",
+      "impacto": "Cartilha gratuita orienta o uso de fita de pesagem e aplicação de medicamentos nos animais.",
       "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Feijão sobe 3,77% em Minas e lidera alta do agro nesta segunda",
+      "fonte": "O Tempo",
+      "data": "21/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/21/cotacoes-do-agro-em-minas-21-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja ficou em R$ 151,00/sc, milho em R$ 61,50/sc, café em R$ 1.800,00/sc, feijão em R$ 353,63/sc e frango em R$ 5,30/kg.",
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Café recua 0,44% em Minas e lidera as quedas do agro nesta sexta",
@@ -26,7 +37,8 @@
       "url": "https://www.otempo.com.br/agro/2026/12/18/cotacoes-do-agro-em-minas-18-12-2026",
       "tema": "mercado",
       "impacto": "Soja foi a R$ 151,00/sc, milho a R$ 61,50/sc, café a R$ 1.785,00/sc, feijão a R$ 340,78/sc e frango a R$ 5,30/kg.",
-      "regiao": "Minas Gerais"
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Café recua 0,06% em Minas; feijão sustenta forte alta em 12 meses",
@@ -35,7 +47,8 @@
       "url": "https://www.otempo.com.br/agro/2026/12/17/cotacoes-do-agro-em-minas-17-12-2026",
       "tema": "mercado",
       "impacto": "Soja, milho e feijão ficaram estáveis; café fechou em R$ 1.775,00 e frango em R$ 5,30/kg.",
-      "regiao": "Minas Gerais"
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Soja cai 1,65% em Uberlândia e Uberaba; café sobe 0,77% em Minas",
@@ -44,7 +57,8 @@
       "url": "https://www.otempo.com.br/agro/2026/12/16/cotacoes-do-agro-em-minas-16-12-2026",
       "tema": "mercado",
       "impacto": "A soja foi a R$ 152,00/sc, o café a R$ 1.775,00/sc, o milho a R$ 61,75/sc e o feijão a R$ 341,47/sc.",
-      "regiao": "Minas Gerais"
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Feijão cede 0,33% em Minas; grãos e café têm leve baixa",
@@ -53,7 +67,8 @@
       "url": "https://www.otempo.com.br/agro/2026/12/15/cotacoes-do-agro-em-minas-15-12-2026",
       "tema": "mercado",
       "impacto": "Soja ficou em R$ 155,00, milho em R$ 61,50, café em R$ 1.740,00 e feijão em R$ 340,65 por saca.",
-      "regiao": "Minas Gerais"
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Café recua 0,84% em Minas; feijão mantém patamar elevado no agro",
@@ -62,7 +77,8 @@
       "url": "https://www.otempo.com.br/agro/2026/12/14/cotacoes-do-agro-em-minas-14-12-2026",
       "tema": "mercado",
       "impacto": "A saca de café ficou em R$ 1.775,00; soja subiu 0,16%, milho ficou estável e feijão recuou 0,06% nas referências mineiras.",
-      "regiao": "Minas Gerais"
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-banca-feijao-granel-precos-07.jpg"
     },
     {
       "titulo": "Café sobe 1,12% em Minas e lidera o agro nesta quinta-feira",
@@ -171,15 +187,6 @@
       "tema": "cafe",
       "impacto": "O indicador Cepea do arábica subiu 0,87%, para R$ 1.655,89 a saca, e o do robusta caiu 0,73%.",
       "regiao": "Brasil"
-    },
-    {
-      "titulo": "Vinhos de inverno de Minas avançam em pesquisa para obter Denominação de Origem",
-      "fonte": "Diário do Comércio",
-      "data": "08/12/2026",
-      "url": "https://diariodocomercio.com.br/agronegocio/vinhos-inverno-minas-denominacao-origem/",
-      "tema": "mercado",
-      "impacto": "Pesquisa liderada pela Epamig busca comprovar a influência do terroir do Sul de Minas nos vinhos, com conclusão prevista para 2028.",
-      "regiao": "Sul de Minas"
     }
   ]
 }
