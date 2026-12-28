@@ -131,6 +131,8 @@ function noticia(n) {
   var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
   return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
 }
+function destaqueProduto(n) { var s = (n.titulo || "").toLowerCase(); if (/feijão/.test(s)) return "feijao"; if (/café/.test(s)) return "cafe"; if (/soja/.test(s)) return "soja"; if (/milho/.test(s)) return "milho"; if (/boi|bovino|pecuária|pecuario/.test(s)) return "pecuaria"; return n.tema || "geral"; }
+function selecionarDestaques(items) { var out = [], seen = {}; items.forEach(function (n) { var k = destaqueProduto(n); if (out.length < 3 && !seen[k]) { seen[k] = true; out.push(n); } }); if (out.length < 3) items.forEach(function (n) { if (out.indexOf(n) < 0 && out.length < 3) out.push(n); }); return out; }
 function destaqueCard(n) { var tema = TEMAS[n.tema] || n.categoria || "Agro"; return '<article class="featured-card"><a href="' + esc(safeUrl(n.url) || "#") + '" target="_blank" rel="noopener"><img src="' + esc(safeImage(n.imagem)) + '" alt="' + esc(n.titulo) + '" loading="lazy"><div class="featured-body"><div class="meta">' + esc(tema + " · " + (n.regiao || "") + " · " + (n.data || "")) + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '</div></a></article>'; }
 function newsList(items, lead) { return items.length ? items.map(function (n, i) { var h = noticia(n); return lead && i === 0 ? h.replace("<li>", '<li class="lead">') : h; }).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 
@@ -225,7 +227,7 @@ function loadNoticias() {
     var itens = (d.itens || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
-    if (PAGE === "inicio") { setHtml("home-featured-news", itens.slice(0, 3).map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.slice(3, 9), true)); }
+    if (PAGE === "inicio") { setHtml("home-featured-news", selecionarDestaques(itens).map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.slice(3, 9), true)); }
     if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
@@ -297,7 +299,7 @@ function loadClimaDados() {
 
 /* Dicas e artigos técnicos */
 var AREA_GRUPOS = { lavoura: ["cafe", "milho", "soja", "feijao", "geral"], pecuaria: ["corte", "recria", "leite"] };
-function loadRegional() { if (PAGE !== "inicio" || !$("home-regional")) return; getJson("data/regional.json").then(function(d) { setHtml("home-regional", (d.itens || []).map(function(x) { return '<article class="regional-card"><div class="meta">' + esc(x.tipo) + '</div><h3>' + esc(x.titulo) + '</h3><p>' + esc(x.texto) + '</p><span class="tag">' + esc(x.status) + '</span></article>'; }).join("") || '<p class="empty">Conteúdo regional em preparação.</p>'); }).catch(function() { setHtml("home-regional", '<p class="empty">Conteúdo regional em preparação.</p>'); }); }
+function loadRegional() { if (PAGE !== "inicio" || !$("home-regional")) return; getJson("data/regional.json").then(function(d) { setHtml("home-regional", (d.itens || []).map(function(x) { var a = safeUrl(x.url) ? '<a class="more" href="' + esc(x.url) + '" target="_blank" rel="noopener">Ler fonte / confirmar agenda →</a>' : ""; return '<article class="regional-card"><div class="meta">' + esc(x.tipo + (x.regiao ? " · " + x.regiao : "")) + '</div><h3>' + esc(x.titulo) + '</h3><p>' + esc(x.texto) + '</p><span class="tag">' + esc(x.status) + '</span>' + a + '</article>'; }).join("") || '<p class="empty">Conteúdo regional em preparação.</p>'); }).catch(function() { setHtml("home-regional", '<p class="empty">Conteúdo regional em preparação.</p>'); }); }
 function loadDicas() {
   getJson("data/dicas.json").then(function (d) {
     var dicas = d.dicas || [], artigos = (d.artigos || []);
