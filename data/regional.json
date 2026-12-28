@@ -1,0 +1,23 @@
+{
+  "atualizadoEm": "2026-12-28T13:00:00-03:00",
+  "itens": [
+    {
+      "tipo": "Pecuária",
+      "titulo": "Pautas próprias sobre a pecuária mineira",
+      "texto": "Entrevistas, manejo, arroba, sanidade e histórias de produtores da região.",
+      "status": "Em produção"
+    },
+    {
+      "tipo": "Leilões",
+      "titulo": "Calendário e resultados de leilões",
+      "texto": "Agenda regional com data, local, organizador e link oficial, sempre com confirmação.",
+      "status": "Em produção"
+    },
+    {
+      "tipo": "Eventos",
+      "titulo": "Eventos do campo em Minas",
+      "texto": "Feiras, dias de campo, encontros e cursos com informações verificadas.",
+      "status": "Em produção"
+    }
+  ]
+}
