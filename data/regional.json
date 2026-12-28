@@ -3,21 +3,35 @@
   "itens": [
     {
       "tipo": "Pecuária",
-      "titulo": "Pautas próprias sobre a pecuária mineira",
-      "texto": "Entrevistas, manejo, arroba, sanidade e histórias de produtores da região.",
-      "status": "Em produção"
+      "titulo": "Boi gordo perde força antes do Natal; média de MG fica em R$ 385,53",
+      "texto": "Levantamento da Safras & Mercado divulgado pelo Canal Rural registra a média estadual de 23/12.",
+      "status": "23/12/2026",
+      "regiao": "Minas Gerais",
+      "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/"
+    },
+    {
+      "tipo": "Campo Belo",
+      "titulo": "Município debate prioridades da agricultura familiar para 2027",
+      "texto": "Audiência pública tratou do planejamento, assistência técnica da Emater e Serviço de Inspeção.",
+      "status": "23/11/2026",
+      "regiao": "Campo Belo",
+      "url": "https://www.campobelo.mg.gov.br/portal/noticias/0/3/5100/Planejamento-da-agricultura-familiar-e-prioridades-para-2027"
     },
     {
       "tipo": "Leilões",
-      "titulo": "Calendário e resultados de leilões",
-      "texto": "Agenda regional com data, local, organizador e link oficial, sempre com confirmação.",
-      "status": "Em produção"
+      "titulo": "Baia Leilões mantém agenda semanal em Campo Belo",
+      "texto": "O canal informa leilões virtuais às quintas-feiras, a partir das 17h. Confirme cada edição antes de participar.",
+      "status": "Agenda permanente",
+      "regiao": "Campo Belo",
+      "url": "https://www.youtube.com/@baialeiloes"
     },
     {
-      "tipo": "Eventos",
-      "titulo": "Eventos do campo em Minas",
-      "texto": "Feiras, dias de campo, encontros e cursos com informações verificadas.",
-      "status": "Em produção"
+      "tipo": "Aguanil",
+      "titulo": "22ª Cavalgada e 11ª Festa do Peão de Aguanil",
+      "texto": "Registro do evento realizado em 05/09/2026, mantido como referência do calendário rural local.",
+      "status": "Arquivo local",
+      "regiao": "Aguanil",
+      "url": "https://www.aguanil.mg.gov.br/"
     }
   ]
 }
