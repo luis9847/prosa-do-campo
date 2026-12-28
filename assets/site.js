@@ -320,31 +320,55 @@ function loadDicas() {
 
 /* Anúncios do Meu Gado (data/anuncios.json), sempre marcados como anúncio */
 var adTopPronto = false, adSecaoPronta = false, adGadoOk = false;
-/* Anúncios do Meu Gado: faixa do cabeçalho e seção de Dicas aparecem em todas as abas */
+function adUrl(u, placement) {
+  var s = safeUrl(u); if (!s) return "";
+  try {
+    var x = new URL(s);
+    x.searchParams.set("utm_source", "prosa-do-campo");
+    x.searchParams.set("utm_medium", "anuncio");
+    x.searchParams.set("utm_campaign", "meu-gado");
+    x.searchParams.set("prosa_placement", placement);
+    x.searchParams.set("prosa_click_id", "pc_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8));
+    return x.toString();
+  } catch (e) { return s; }
+}
+function trackAdClicks(root) {
+  if (!root) return;
+  Array.prototype.forEach.call(root.querySelectorAll("a[data-ad-placement]"), function (a) {
+    a.addEventListener("click", function () {
+      var p = { event: "meu_gado_anuncio_clique", placement: a.getAttribute("data-ad-placement"), url: a.href, source: "prosa-do-campo" };
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(p);
+      if (typeof window.gtag === "function") window.gtag("event", "meu_gado_anuncio_clique", p);
+    });
+  });
+}
 function anuncioDicas(area) {
   adGadoOk = area === "corte" || area === "recria" || area === "leite";
   aplicaAnuncios();
 }
 function aplicaAnuncios() {
   var a = $("ad-top"), s = $("meu-gado");
-  if (a && adTopPronto) a.hidden = false; /* a faixa do cabeçalho fica em todas as páginas */
+  if (a && adTopPronto) a.hidden = false;
   if (s && adSecaoPronta) s.hidden = false;
 }
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
     var t = d.topo;
     if (t && safeUrl(t.url) && $("ad-top")) {
-      setHtml("ad-top", '<a class="ad-banner wrap" href="' + esc(safeUrl(t.url)) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
+      setHtml("ad-top", '<a class="ad-banner wrap" data-ad-placement="topo" href="' + esc(adUrl(t.url, "topo")) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
+      trackAdClicks($("ad-top"));
       adTopPronto = true;
       aplicaAnuncios();
     }
     var cards = (d.cards || []).filter(function (c) { return safeUrl(c.url); });
     if (!cards.length || !$("meu-gado")) return;
     setHtml("ads-cards", cards.map(function (c) {
-      return '<article class="tip-card ad-card"><div class="meta">Anúncio · ' + esc(c.tag) + "</div><h3>" + esc(c.titulo) + "</h3><p>" + esc(c.texto) + '</p><a class="btn" href="' + esc(safeUrl(c.url)) + '" target="_blank" rel="sponsored noopener">' + esc(c.botao) + "</a></article>";
+      return '<article class="tip-card ad-card"><div class="meta">Anúncio · ' + esc(c.tag) + "</div><h3>" + esc(c.titulo) + "</h3><p>" + esc(c.texto) + '</p><a class="btn" data-ad-placement="card" href="' + esc(adUrl(c.url, "card")) + '" target="_blank" rel="sponsored noopener">' + esc(c.botao) + "</a></article>";
     }).join(""));
     var x = d.destaque;
-    if (x && safeUrl(x.url)) setHtml("ads-destaque", '<div class="ad-wide"><div><div class="meta">Anúncio · ' + esc(d.marca || "Meu Gado") + "</div><h3>" + esc(x.titulo) + "</h3><p>" + esc(x.texto) + '</p></div><a class="btn" href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="sponsored noopener">' + esc(x.botao) + "</a></div>");
+    if (x && safeUrl(x.url)) setHtml("ads-destaque", '<div class="ad-wide"><div><div class="meta">Anúncio · ' + esc(d.marca || "Meu Gado") + "</div><h3>" + esc(x.titulo) + "</h3><p>" + esc(x.texto) + '</p></div><a class="btn" data-ad-placement="destaque" href="' + esc(adUrl(x.url, "destaque")) + '" target="_blank" rel="sponsored noopener">' + esc(x.botao) + "</a></div>");
+    trackAdClicks($("meu-gado"));
     adSecaoPronta = true;
     aplicaAnuncios();
   }).catch(function () {});
