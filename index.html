@@ -6,7 +6,7 @@
 <title>Prosa do Campo</title>
 <meta name="description" content="Notícias, clima e cotações do campo em Minas Gerais, em todo o estado.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=davi-20261207">
+<link rel="stylesheet" href="assets/site.css?v=20261229-editorial1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#174596">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -35,6 +35,11 @@
         <p id="today">Notícias, clima e cotações para o produtor mineiro</p>
       </div>
     </a>
+      <form class="header-search" action="noticias.html" method="get" role="search" aria-label="Buscar notícias">
+      <label class="sr" for="header-q">Buscar notícias</label>
+      <input id="header-q" type="search" name="q" placeholder="Buscar notícias…" required maxlength="120">
+      <button type="submit">Buscar</button>
+    </form>
   </div>
 </header>
 
@@ -50,31 +55,27 @@
   </div>
 </nav>
 <div class="wx-banner" id="wx-banner" hidden></div>
-<div class="wrap">
-  <figure class="hero hero-cover">
-    <img src="assets/hero-sul-de-minas.jpg" width="1600" height="900" alt="Cafezal com frutos maduros em primeiro plano e gado pastando nas montanhas de Minas Gerais">
-    <div class="hero-cta">
-      <span class="hero-kicker">PORTAL AGRO DE MINAS</span>
-      <h2>Notícias, clima e mercado do campo</h2>
-      <p>Informação diária para quem vive da produção rural: cotações, clima e notícias de Minas Gerais.</p>
-      <a class="btn-milho" href="#h-news">Ver as notícias de hoje →</a>
-    </div>
-  </figure>
-</div>
-<div class="wrap">
-  <nav class="home-editorias" aria-label="Editorias do portal">
-    <span class="home-editorias-label">Editorias</span>
-    <a href="noticias.html">Mercado</a>
-    <a href="cotacoes.html">Cotações</a>
-    <a href="clima.html">Clima</a>
-    <a href="dicas.html">Produção rural</a>
-  </nav>
-</div>
-<section class="wrap featured-section" aria-labelledby="h-featured"><header><div><h2 id="h-featured">Destaques do campo</h2><p class="section-deck">As principais notícias com contexto para o produtor.</p></div><span class="tag live">EM DESTAQUE</span></header><div class="featured-grid" id="home-featured-news"><p class="empty">Carregando…</p></div></section>
-<main class="wrap">
+<div class="data-freshness" id="data-freshness" role="status" hidden><div class="wrap">Sem atualização da rede: exibindo a última versão disponível. Confira as datas de referência.</div></div>
+<main class="wrap editorial-home" id="conteudo">
+  <div class="editorial-bar">
+    <p class="editorial-intro">Notícias, clima e mercado do campo em Minas Gerais</p>
+    <nav class="home-editorias" aria-label="Editorias do portal">
+      <a href="noticias.html?editoria=pecuaria">Pecuária</a>
+      <a href="noticias.html?editoria=agricultura">Agricultura</a>
+      <a href="noticias.html?editoria=mercado">Mercado</a>
+      <a href="noticias.html?editoria=tecnologia">Tecnologia</a>
+      <a href="noticias.html?editoria=clima">Clima</a>
+      <a href="noticias.html?editoria=regional">Prosa Regional</a>
+    </nav>
+  </div>
+  <section class="featured-section" aria-labelledby="h-featured">
+    <header class="editorial-section-header"><h2 id="h-featured">Destaques do campo</h2><a class="section-link" href="noticias.html">Todas as notícias →</a></header>
+    <div class="featured-grid" id="home-featured-news" aria-live="polite"><p class="empty">Carregando notícias…</p></div>
+  </section>
 
-  <section aria-labelledby="h-hoje" style="margin-top:24px">
-    <header><div><h2 id="h-hoje">O que importa hoje</h2><p class="section-deck">Clima e preços para acompanhar a lida.</p></div><span class="tag live">ATUALIZADO DIARIAMENTE</span></header>
+
+  <section aria-labelledby="h-hoje">
+    <header><div><h2 id="h-hoje">O que importa hoje</h2><p class="section-deck">Clima e preços para acompanhar a lida.</p></div><span class="tag" id="home-cot-stamp">Carregando referências</span></header>
     <div class="home-top">
       <div class="panel now" aria-live="polite">
         <h3>Clima</h3>
@@ -95,15 +96,8 @@
 
   <div class="ad-top ad-home" id="ad-top" hidden></div>
 
-  <section aria-labelledby="h-reg" id="regioes" hidden>
-    <header><h2 id="h-reg">Minas por região</h2><span class="tag live" id="reg-sub"></span></header>
-    <div class="panel" id="reg-panel"></div>
-  </section>
-
-  <section aria-labelledby="h-regional" class="regional-section"><header><div><h2 id="h-regional">Prosa regional</h2><p class="section-deck">Pecuária, leilões e eventos com apuração local.</p></div><span class="tag">CONTEÚDO PRÓPRIO</span></header><div class="regional-grid" id="home-regional"><p class="empty">Carregando…</p></div></section>
-
   <section aria-labelledby="h-news">
-    <header><div><h2 id="h-news">Últimas notícias do agro</h2><p class="section-deck">Mercado, clima e produção em Minas Gerais.</p></div><span class="tag live">ÚLTIMAS ATUALIZAÇÕES</span></header>
+    <header><div><h2 id="h-news">Últimas notícias do agro</h2><p class="section-deck">Mercado, clima e produção em Minas Gerais.</p></div><span class="tag" id="home-news-stamp">Carregando referências</span></header>
     <div class="cols">
       <div class="panel">
         <ul class="news" id="home-news"><li class="sub">Carregando…</li></ul>
@@ -124,6 +118,15 @@
     </div>
   </section>
 
+
+  <section aria-labelledby="h-regional" class="regional-section"><header><div><h2 id="h-regional">Prosa regional</h2><p class="section-deck">Notícias, serviços e agenda de Aguanil, Campo Belo e região.</p></div><a class="section-link" href="noticias.html?editoria=regional">Ver notícias regionais →</a></header><div class="regional-grid" id="home-regional"><p class="empty">Carregando…</p></div></section>
+
+  <section aria-labelledby="h-reg" id="regioes" hidden>
+    <header><h2 id="h-reg">Minas por região</h2><span class="tag live" id="reg-sub"></span></header>
+    <div class="panel" id="reg-panel"></div>
+  </section>
+
+
 </main>
 
 <footer>
@@ -132,6 +135,7 @@
     <div class="install" id="install-box" hidden></div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261229-editorial1"></script>
 </body>
 </html>
+

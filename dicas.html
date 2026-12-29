@@ -6,7 +6,7 @@
 <title>Dicas do campo · Prosa do Campo</title>
 <meta name="description" content="Dicas práticas para lavoura e pecuária de Minas Gerais, com a fonte técnica de cada uma.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261229-editorial1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#174596">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -36,6 +36,11 @@
         <p id="today">Notícias, clima e cotações para o produtor mineiro</p>
       </div>
     </a>
+      <form class="header-search" action="noticias.html" method="get" role="search" aria-label="Buscar notícias">
+      <label class="sr" for="header-q">Buscar notícias</label>
+      <input id="header-q" type="search" name="q" placeholder="Buscar notícias…" required maxlength="120">
+      <button type="submit">Buscar</button>
+    </form>
   </div>
 </header>
 
@@ -51,6 +56,7 @@
   </div>
 </nav>
 <div class="wx-banner" id="wx-banner" hidden></div>
+<div class="data-freshness" id="data-freshness" role="status" hidden><div class="wrap">Sem atualização da rede: exibindo a última versão disponível. Confira as datas de referência.</div></div>
 
 <main class="wrap">
 
@@ -72,7 +78,7 @@
 
   <section aria-labelledby="h-lt">
     <header><h2 id="h-lt">Para ler com calma</h2></header>
-    <div class="cols" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="cols news-reading">
       <div class="panel"><h3>Lavoura</h3><ul class="news" id="artigos-lav"><li class="sub">Carregando…</li></ul></div>
       <div class="panel"><h3>Pecuária</h3><ul class="news" id="artigos-pec"><li class="sub">Carregando…</li></ul></div>
     </div>
@@ -86,6 +92,7 @@
     <div class="install" id="install-box" hidden></div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261229-editorial1"></script>
 </body>
 </html>
+

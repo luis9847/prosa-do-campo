@@ -84,3 +84,10 @@ Para mostrar a diferença em reais, preencha também `comparacao` no item do tic
 - Notícias: elimine duplicidades entre Destaques e Últimas notícias, retire itens com mais de 15 dias da lista ativa (podem ser preservados em historico), use título, fonte, data e link específico. Use imagens próprias/ilustrativas já autorizadas; imagens externas exigem licença confirmada e imagemAutorizada: true.
 - Alertas: use alerta: true e validade ISO confirmada pela fonte oficial. Alertas sem validade confirmada não entram na capa. Os encerrados vão para data/clima.json historico. Atualize as notícias meteorológicas sem inventar avisos vigentes.
 - Prosa Regional: revisar data/regional.json diariamente; priorize Aguanil, Campo Belo e vizinhos. Distinguir agenda futura confirmada, serviço rural e arquivo. Não anunciar eventos sem confirmação.
+
+
+## Capa editorial e busca (29/12/2026)
+- A capa mostra uma manchete principal e duas secundárias com diversidade de editorias; títulos, fontes, datas e links continuam vindos de `data/noticias.json`. Use temas existentes (`boi`, `leite`, `cafe`, `graos`, `hortifruti`, `producao`, `mercado`, `tecnologia`). Notícias do clima e Prosa Regional são carregadas de seus arquivos, sem reclassificar arquivo como notícia nova. Os filtros e a busca usam esses dados; não invente conteúdo para preencher uma seção.
+- As imagens locais são ilustrativas; a imagem de pecuária `assets/editorial-pecuaria.webp` foi gerada por IA e deve permanecer identificada como ilustração. Imagens externas só com autorização confirmada e `imagemAutorizada: true`; não use imagem que sugira registro fotográfico do fato sem essa confirmação.
+- O portal informa quando está sem atualização da rede. Dados JSON são buscados sem cache HTTP; quando offline, uma resposta válida da mesma rota pode ser exibida com aviso. Não remover datas de referência nem confundir a hora da coleta com a data de cada preço.
+- Ao mudar o frontend, altere a versão dos recursos CSS/JS e a versão do cache do service worker de modo coordenado. Nunca apague caches de outros projetos no mesmo domínio. A automação diária atualiza apenas os dados editoriais previstos neste manual.

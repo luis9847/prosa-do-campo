@@ -6,7 +6,7 @@
 <title>Notícias · Prosa do Campo</title>
 <meta name="description" content="Notícias do mercado agropecuário: boi, leite, café, grãos e leituras para produzir melhor na lavoura e na pecuária.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261229-editorial1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#174596">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -36,6 +36,11 @@
         <p id="today">Notícias, clima e cotações para o produtor mineiro</p>
       </div>
     </a>
+      <form class="header-search" action="noticias.html" method="get" role="search" aria-label="Buscar notícias">
+      <label class="sr" for="header-q">Buscar notícias</label>
+      <input id="header-q" type="search" name="q" placeholder="Buscar notícias…" required maxlength="120">
+      <button type="submit">Buscar</button>
+    </form>
   </div>
 </header>
 
@@ -51,23 +56,37 @@
   </div>
 </nav>
 <div class="wx-banner" id="wx-banner" hidden></div>
+<div class="data-freshness" id="data-freshness" role="status" hidden><div class="wrap">Sem atualização da rede: exibindo a última versão disponível. Confira as datas de referência.</div></div>
 
 <main class="wrap">
 
   <div class="page-head">
     <h2>Notícias do campo</h2>
-    <p>Mercado do boi, do leite, do café e dos grãos, em títulos e links dos veículos originais. Cada item traz um resumo de por que importa para quem produz em Minas.</p>
+    <p>Encontre notícias por assunto ou região, com fontes, datas e contexto para o produtor.</p>
   </div>
-  <section aria-labelledby="h-nt" style="margin-top:20px">
-    <header><h2 id="h-nt">Mercado agropecuário</h2><span class="tag live" id="news-stamp">Notícias recentes</span></header>
-    <div class="chips" id="news-chips" role="group" aria-label="Filtrar por tema"></div>
-    <div class="chips" id="news-reg-chips" role="group" aria-label="Filtrar por região"></div>
-    <div class="panel"><ul class="news" id="news-list"><li class="sub">Carregando…</li></ul></div>
+  <section aria-labelledby="h-nt" class="news-directory">
+    <header class="editorial-section-header"><h2 id="h-nt">Notícias e editorias</h2><span class="tag" id="news-stamp">Notícias recentes</span></header>
+    <form id="news-search" class="news-search" role="search" aria-label="Pesquisar no acervo de notícias">
+      <label for="news-q">Pesquisar notícias</label>
+      <div class="news-search-row">
+        <input type="search" id="news-q" name="q" placeholder="Ex.: café, boi, Aguanil…" maxlength="120">
+        <button type="submit">Buscar</button>
+      </div>
+    </form>
+    <div class="chips editorial-chips" id="news-chips" role="group" aria-label="Filtrar por editoria"></div>
+    <div class="news-filters">
+      <label for="news-theme">Assunto<select id="news-theme"><option value="todas">Todos os assuntos</option></select></label>
+      <label for="news-region">Região<select id="news-region"><option value="todas">Todas as regiões</option></select></label>
+      <button type="button" id="news-clear" class="news-clear">Limpar filtros</button>
+    </div>
+    <p id="news-count" class="sub" role="status" aria-live="polite">Carregando notícias…</p>
+    <p id="news-partial" class="sub" role="status" hidden></p>
+    <div class="panel"><ul class="news directory-list" id="news-list"><li class="sub">Carregando…</li></ul></div>
   </section>
 
   <section aria-labelledby="h-pm">
     <header><h2 id="h-pm">Para produzir melhor</h2><a href="dicas.html">Dicas do campo</a></header>
-    <div class="cols" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="cols news-reading">
       <div class="panel"><h3>Lavoura: café, milho, soja e feijão</h3><ul class="news" id="prod-lav"><li class="sub">Carregando…</li></ul></div>
       <div class="panel"><h3>Pecuária: corte, recria e leite</h3><ul class="news" id="prod-pec"><li class="sub">Carregando…</li></ul></div>
     </div>
@@ -81,6 +100,7 @@
     <div class="install" id="install-box" hidden></div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261229-editorial1"></script>
 </body>
 </html>
+

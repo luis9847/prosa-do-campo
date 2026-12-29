@@ -15,12 +15,25 @@ var AREAS = { cafe: "Café", milho: "Milho", soja: "Soja", feijao: "Feijão", ge
 
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 function safeUrl(u) { return typeof u === "string" && u.indexOf("https://") === 0 ? u : ""; }
-function safeImage(u) { return safeUrl(u) ? u : "assets/hero-sul-de-minas.jpg"; }
+function safeImage(u) { return safeUrl(u) || (typeof u === "string" && /^assets\/[a-z0-9_-]+\.(?:jpg|jpeg|png|webp|avif)$/i.test(u) ? u : ""); }
 function link(t, u) { var s = safeUrl(u); return s ? '<a href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(t) + "</a>" : esc(t); }
 function $(id) { return document.getElementById(id); }
+var DATA_VERSION = "20261229-editorial1";
+function cachedNotice() { var box = $("data-freshness"); if (box) box.hidden = false; }
 function getJson(url) {
-  var u = PREVIEW ? url : url + "?t=" + Math.floor(Date.now() / 600000);
-  return fetch(u).then(function (r) { if (!r.ok) throw new Error("http"); return r.json(); });
+  var u = PREVIEW ? url : url + "?v=" + DATA_VERSION + "&t=" + Date.now();
+  return fetch(u, { cache: "no-store" }).then(function (r) {
+    if (!r.ok) throw new Error("http");
+    if (r.headers.get("X-Prosa-Cache") === "offline") cachedNotice();
+    return r.json();
+  });
+}
+function editStamp(id, iso, type) {
+  var box = $(id), st = stampText(iso);
+  if (!box) return;
+  box.textContent = st ? (st.ageH > 30 ? "Dados de " : "Atualizado em ") + st.text : "Data de atualização indisponível";
+  box.className = "tag" + (st && st.ageH <= 30 ? " live" : "");
+  if (st && st.ageH > 30) box.title = type + ": confira as datas de referência.";
 }
 function parseBR(s) { var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(s || ""); return m ? +m[3] * 10000 + +m[2] * 100 + +m[1] : 0; }
 function byDateDesc(a, b) { return parseBR(b.data) - parseBR(a.data); }
@@ -144,8 +157,9 @@ function noticiaVigente(n, agora) {
   return !alertaEditorial(n);
 }
 function recentes(items, agora) {
-  var limite = new Date(agora - 15 * 86400000).toISOString().slice(0, 10).replace(/-/g, "");
-  var hoje = new Date(agora).toISOString().slice(0, 10).replace(/-/g, "");
+  var fmt = new Intl.DateTimeFormat("pt-BR", {timeZone:"America/Sao_Paulo", day:"2-digit", month:"2-digit", year:"numeric"});
+  var limite = parseBR(fmt.format(new Date(agora - 15 * 86400000)));
+  var hoje = parseBR(fmt.format(new Date(agora)));
   return items.filter(function(n) { var d = parseBR(n.data); return d >= +limite && d <= +hoje; });
 }
 function noticiasUnicas(items) {
@@ -155,9 +169,54 @@ function noticiasUnicas(items) {
   });
 }
 function destaqueProduto(n) { var s = (n.titulo || "").toLowerCase(); if (/^feijão/.test(s)) return "feijao"; if (/^café/.test(s)) return "cafe"; if (/^soja/.test(s)) return "soja"; if (/^milho/.test(s)) return "milho"; if (/boi|bovino/.test(s)) return "boi"; return n.tema || "geral"; }
-function selecionarDestaques(items) { var out = [], seen = {}; noticiasUnicas(items).slice().sort(function(a,b) { return (a.tipo === "boletim") - (b.tipo === "boletim"); }).forEach(function (n) { var k = destaqueProduto(n); if (out.length < 3 && !seen[k]) { seen[k] = true; out.push(n); } }); return out; }
-function destaqueImagem(n) { return n.tema === "boi" || n.tema === "leite" ? "assets/hero-cotacoes.jpg" : n.tema === "tecnologia" || n.tema === "producao" ? "assets/hero-dicas.jpg" : "assets/hero-sul-de-minas.jpg"; }
-function destaqueCard(n) { var tema = TEMAS[n.tema] || n.categoria || "Agro"; return '<article class="featured-card"><a href="' + esc(safeUrl(n.url) || "#") + '" target="_blank" rel="noopener"><img src="' + esc(n.imagemAutorizada === true ? safeImage(n.imagem) : destaqueImagem(n)) + '" alt="Imagem ilustrativa" loading="lazy"><div class="featured-body"><div class="meta">' + [tema, n.regiao, n.fonte, n.data].filter(Boolean).map(esc).join(" · ") + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '</div></a></article>'; }
+function selecionarDestaques(items) {
+  var ranked = noticiasUnicas(items).slice().sort(function(a,b){return (a.tipo === "boletim") - (b.tipo === "boletim");});
+  var out = [], cats = new Set(), products = new Set();
+  ranked.forEach(function(n) {
+    var c = editorialCategory(n);
+    if (out.length < 3 && !cats.has(c)) { cats.add(c); products.add(destaqueProduto(n)); out.push(n); }
+  });
+  ranked.forEach(function(n) {
+    var p = destaqueProduto(n);
+    if (out.length < 3 && !products.has(p) && out.indexOf(n) < 0) { products.add(p); out.push(n); }
+  });
+  return out;
+}
+function destaqueImagem(n) {
+  var tema = n.tema, t = (n.titulo || "").toLowerCase();
+  if (tema === "boi" || tema === "pecuaria" || tema === "leite") return { src:"assets/editorial-pecuaria.webp", alt:"Rebanho de bovinos em pastagem", credit:"Ilustração gerada por IA" };
+  if (tema === "cafe") return { src:"assets/hero-sul-de-minas.jpg", alt:"Cafezal e paisagem rural mineira" };
+  if (["chuva","geada","seca","calor","clima"].indexOf(tema) >= 0) return { src:"assets/hero-clima.jpg", alt:"Paisagem agrícola e pluviômetro" };
+  if (tema === "tecnologia" || tema === "producao") return { src:"assets/hero-dicas.jpg", alt:"Produtor examinando o solo de uma lavoura" };
+  if (tema === "graos" || tema === "hortifruti" || tema === "mercado" || /exportaç/.test(t)) return { src:"assets/hero-cotacoes.jpg", alt:"Grãos, café e bovinos: atividades do agro mineiro" };
+  return { src:"assets/hero-noticias.jpg", alt:"Cena rural ilustrativa" };
+}
+function destaqueCard(n, index) {
+  var tema = TEMAS[n.tema] || n.categoria || "Agro", ill = destaqueImagem(n);
+  var auth = n.imagemAutorizada === true ? safeImage(n.imagem) : "";
+  var href = safeUrl(n.url), category = editorialCategory(n);
+  var media = '<div class="featured-media"><img src="' + esc(auth || ill.src) + '" data-fallback="' + esc(ill.src) + '" data-credit="' + esc(ill.credit || "Imagem ilustrativa") + '" alt="" width="1600" height="900" decoding="async"' + (index === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="photo-credit">' + (auth ? "Imagem autorizada" : (ill.credit || "Imagem ilustrativa")) + '</span></div>';
+  var body = '<div class="featured-body"><div class="featured-category">' + esc(EDITORIAS[category] || tema) + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '<div class="meta">' + [n.fonte, n.regiao, n.data].filter(Boolean).map(esc).join(" · ") + '</div></div>';
+  return '<article class="featured-card' + (index === 0 ? ' is-lead' : '') + '">' + (href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + media + body + '</a>' : media + body) + '</article>';
+}
+function renderFeatured(items) {
+  var box = $("home-featured-news");
+  if (!box) return;
+  box.innerHTML = items.map(destaqueCard).join("") || '<p class="empty">Nenhum destaque recente disponível.</p>';
+  box.classList.toggle("featured-single", items.length === 1);
+  box.classList.toggle("featured-two", items.length === 2);
+  Array.prototype.forEach.call(box.querySelectorAll("img"), function(img) {
+    function fallback() {
+      var next = img.getAttribute("data-fallback");
+      if (next && img.getAttribute("src") !== next) {
+        img.setAttribute("src", next);
+        img.parentNode.querySelector(".photo-credit").textContent = img.getAttribute("data-credit") || "Imagem ilustrativa";
+      } else { img.hidden = true; img.parentNode.querySelector(".photo-credit").hidden = true; }
+    }
+    img.addEventListener("error", fallback);
+    if (img.complete && img.naturalWidth === 0) fallback();
+  });
+}
 function newsList(items, lead) { return items.length ? items.map(function (n, i) { var h = noticia(n); return lead && i === 0 ? h.replace("<li>", '<li class="lead">') : h; }).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 
 /* Dicas e artigos */
@@ -222,6 +281,7 @@ function loadCotacoes() {
     showDollar({ valor: data.dolar.valor, variacaoPct: data.dolar.variacaoPct, hora: data.dolar.hora, data: data.dolar.data, tipo: data.dolar.tipo, ptax: data.dolar.ptax, fonte: data.dolar.fonte, live: false });
     liveDollar(data.dolar);
     var st = stampText(data.atualizadoEm), tag = $("cot-tag");
+    editStamp("home-cot-stamp", data.atualizadoEm, "Cotações");
     if (tag && st) {
       if (st.ageH > 30) { tag.textContent = "Preços de " + st.text + ", podem estar desatualizados"; tag.className = "tag"; }
       else { tag.textContent = "Atualizado em " + st.text; tag.className = "tag live"; }
@@ -241,47 +301,119 @@ function loadCotacoes() {
     if ($("panel-agro")) setHtml("cot-tool", '<p class="empty">Cotações indisponíveis agora.</p>');
     if ($("cot-tag")) { setText("cot-tag", "Indisponível"); $("cot-tag").className = "tag"; }
     if ($("home-stats")) fail("home-stats", "Preços indisponíveis agora.");
+    setText("home-cot-stamp", "Cotações indisponíveis");
   });
 }
 
 /* Notícias do mercado */
+var EDITORIAS = { todas:"Todas", pecuaria:"Pecuária", agricultura:"Agricultura", mercado:"Mercado", tecnologia:"Tecnologia", clima:"Clima", regional:"Prosa Regional" };
+function editorialCategory(n) {
+  if (n._editoria) return n._editoria;
+  var t = n.tema;
+  if (["boi","leite","pecuaria","corte","recria"].indexOf(t) >= 0) return "pecuaria";
+  if (["cafe","graos","hortifruti","producao","agricultura"].indexOf(t) >= 0) return "agricultura";
+  if (["tecnologia"].indexOf(t) >= 0) return "tecnologia";
+  if (["chuva","geada","seca","calor","clima"].indexOf(t) >= 0) return "clima";
+  return "mercado";
+}
+function activeNews(d, now) {
+  return noticiasUnicas(recentes((d.itens || []).filter(function(n) { return noticiaVigente(n,now); }),now).sort(byDateDesc));
+}
 function loadNoticias() {
+  if (PAGE === "noticias") { loadNewsDirectory(); return; }
   getJson("data/noticias.json").then(function (d) {
-    var agora = Date.now();
-    var itens = noticiasUnicas(recentes((d.itens || []).filter(function(n) { return noticiaVigente(n, agora); }), agora).sort(byDateDesc));
-    var st = stampText(d.atualizadoEm);
-    if (st) setText("news-stamp", "Atualizado em " + st.text);
-    if (PAGE === "inicio") { var destaques = selecionarDestaques(itens); setHtml("home-featured-news", destaques.map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.filter(function(n) { return destaques.indexOf(n) < 0; }).slice(0, 6), true)); }
-    if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
+    var itens = activeNews(d, Date.now());
+    editStamp("home-news-stamp", d.atualizadoEm, "Notícias");
+    if (PAGE === "inicio") {
+      var destaques = selecionarDestaques(itens);
+      renderFeatured(destaques);
+      setHtml("home-news", newsList(itens.filter(function(n) { return destaques.indexOf(n) < 0; }).slice(0, 6), true));
+    }
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
-    ["home-news", "news-list", "cot-news"].forEach(function (id) { if ($(id)) setHtml(id, '<li class="sub">Notícias indisponíveis agora. Atualize a página em instantes.</li>'); });
+    ["home-news", "cot-news"].forEach(function (id) { if ($(id)) setHtml(id, '<li class="sub">Notícias indisponíveis agora. Atualize a página em instantes.</li>'); });
+    fail("home-featured-news", "Não foi possível carregar os destaques agora.");
+    setText("home-news-stamp", "Notícias indisponíveis");
   });
 }
-
-/* Notícias: filtro por tema e por região ao mesmo tempo */
-function dualFilter(temaId, regId, listId, items) {
-  var bt = $(temaId), br = $(regId), list = $(listId);
-  if (!bt || !list) return;
-  var sel = { t: "todas", r: "todas" };
-  function chaves(fn) { var out = [], seen = {}; items.forEach(function (n) { var k = fn(n); if (k && !seen[k]) { seen[k] = 1; out.push(k); } }); return out; }
-  function monta(box, tipo, keys, labels, rotuloTodas) {
-    if (!box) return;
-    if (keys.length < 2) { box.hidden = true; return; }
-    box.innerHTML = ["todas"].concat(keys).map(function (k) { return '<button type="button" data-k="' + esc(k) + '" aria-pressed="false">' + esc(k === "todas" ? rotuloTodas : (labels[k] || k)) + "</button>"; }).join("");
-    Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.addEventListener("click", function () { sel[tipo] = b.getAttribute("data-k"); draw(); }); });
+function fold(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
+function regionSource(u) {
+  try { return new URL(safeUrl(u)).hostname.replace(/^www\./,""); } catch(e) { return "Fonte regional"; }
+}
+function regionalNews(n) {
+  return { titulo:n.titulo, impacto:n.texto, tema:"regional", categoria:n.tipo || "Regional", regiao:n.regiao, fonte:n.fonte || regionSource(n.url), url:n.url, data:n.data || "", status:n.status, _editoria:"regional" };
+}
+function loadNewsDirectory() {
+  var paths = ["data/noticias.json","data/clima.json","data/regional.json"];
+  Promise.all(paths.map(function(path){return getJson(path).catch(function(){return null;});})).then(function (data) {
+    var now = Date.now(), items=[];
+    if (data[0]) { items = activeNews(data[0],now); editStamp("news-stamp",data[0].atualizadoEm,"Notícias"); }
+    if (data[1]) items = items.concat(recentes((data[1].noticias || []).filter(function(n){return noticiaVigente(n,now);}),now).map(function(n){return Object.assign({},n,{_editoria:"clima"});}));
+    if (data[2]) items = items.concat((data[2].itens || []).map(regionalNews));
+    items = noticiasUnicas(items).sort(byDateDesc);
+    if (data.some(function(d){return !d;})) {
+      var p = $("news-partial"); p.hidden = false;
+      p.textContent = data.every(function(d){return !d;}) ? "Não foi possível carregar o acervo. Tente novamente ao atualizar a página." : "Parte das notícias está temporariamente indisponível.";
+      if (!data[0]) setText("news-stamp","Atualização indisponível");
+    }
+    newsDirectory(items);
+  });
+}
+function newsDirectory(items) {
+  var q=$("news-q"), box=$("news-chips"), theme=$("news-theme"), reg=$("news-region"), list=$("news-list");
+  if (!q || !box || !theme || !reg || !list) return;
+  var params=new URLSearchParams(location.search);
+  var category=Object.prototype.hasOwnProperty.call(EDITORIAS,params.get("editoria")) ? params.get("editoria") : "todas";
+  q.value=(params.get("q") || "").slice(0,120);
+  function unique(fn){return Array.from(new Set(items.map(fn).filter(Boolean))).sort(function(a,b){return a.localeCompare(b,"pt-BR");});}
+  function option(v,t){return '<option value="' + esc(v) + '">' + esc(t) + '</option>';}
+  theme.innerHTML=option("todas","Todos os assuntos")+unique(function(n){return n.tema;}).map(function(t){return option(t,TEMAS[t] || (t === "regional" ? "Regional" : t));}).join("");
+  reg.innerHTML=option("todas","Todas as regiões")+unique(function(n){return n.regiao;}).map(function(r){return option(r,r);}).join("");
+  if (Array.from(theme.options).some(function(o){return o.value===params.get("tema");})) theme.value=params.get("tema");
+  if (Array.from(reg.options).some(function(o){return o.value===params.get("regiao");})) reg.value=params.get("regiao");
+  box.innerHTML=Object.keys(EDITORIAS).map(function(k){return '<button type="button" data-k="' + k + '" aria-pressed="false">' + esc(EDITORIAS[k]) + '</button>';}).join("");
+  function draw(sync) {
+    var words=fold(q.value.trim()).split(/\s+/).filter(Boolean);
+    var found=items.filter(function(n){
+      var text=fold([n.titulo,n.impacto,n.fonte,n.regiao,n.data,n.status,n.categoria,TEMAS[n.tema],EDITORIAS[editorialCategory(n)]].join(" "));
+      return (category==="todas" || editorialCategory(n)===category) && (theme.value==="todas" || n.tema===theme.value) && (reg.value==="todas" || n.regiao===reg.value) && words.every(function(w){return text.indexOf(w)>=0;});
+    });
+    list.innerHTML=newsList(found,false);
+    setText("news-count",found.length + (found.length === 1 ? " resultado" : " resultados") + (q.value.trim() ? ' para “' + q.value.trim() + '”' : ""));
+    Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-k")===category));});
+    if(sync) {
+      var p=new URLSearchParams();
+      if(q.value.trim()) p.set("q",q.value.trim());
+      if(category!=="todas") p.set("editoria",category);
+      if(theme.value!=="todas") p.set("tema",theme.value);
+      if(reg.value!=="todas") p.set("regiao",reg.value);
+      try { history.replaceState(null,"",location.pathname+(p.toString()?"?"+p.toString():"")); } catch(e) {}
+    }
   }
-  function marca(box, tipo) { if (box) Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel[tipo] ? "true" : "false"); }); }
-  function draw() {
-    list.innerHTML = newsList(items.filter(function (n) { return (sel.t === "todas" || n.tema === sel.t) && (sel.r === "todas" || n.regiao === sel.r); }), sel.t === "todas" && sel.r === "todas");
-    marca(bt, "t"); marca(br, "r");
-  }
-  var regs = chaves(function (n) { return n.regiao; }).sort(function (a, b) { return a === "Brasil" ? 1 : b === "Brasil" ? -1 : a === "Minas Gerais" ? -1 : b === "Minas Gerais" ? 1 : a.localeCompare(b); });
-  monta(bt, "t", chaves(function (n) { return n.tema; }), TEMAS, "Todos os temas");
-  monta(br, "r", regs, {}, "Todas as regiões");
-  draw();
+  Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){b.addEventListener("click",function(){category=b.getAttribute("data-k");theme.value="todas";reg.value="todas";draw(true);});});
+  $("news-search").addEventListener("submit",function(e){e.preventDefault();draw(true);});
+  q.addEventListener("input",function(){draw(true);});
+  theme.addEventListener("change",function(){draw(true);}); reg.addEventListener("change",function(){draw(true);});
+  $("news-clear").addEventListener("click",function(){q.value="";category="todas";theme.value="todas";reg.value="todas";draw(true);q.focus();});
+  draw(false);
 }
 
+function chipFilter(chipsId, targetId, items, groupKey, labels, render, onChange) {
+  var box = $(chipsId), target = $(targetId);
+  if (!box || !target) return;
+  var keys = Array.from(new Set(items.map(groupKey).filter(Boolean)));
+  var selected = "todas";
+  box.innerHTML = ["todas"].concat(keys).map(function(k){
+    return '<button type="button" data-k="' + esc(k) + '" aria-pressed="false">' + esc(k === "todas" ? "Todos" : labels[k] || k) + '</button>';
+  }).join("");
+  function draw() {
+    target.innerHTML = render(selected === "todas" ? items : items.filter(function(n){return groupKey(n) === selected;}));
+    Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-k") === selected));});
+    if (onChange) onChange(selected);
+  }
+  Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){b.addEventListener("click",function(){selected=b.getAttribute("data-k");draw();});});
+  draw();
+}
 /* Minas por região (data/regioes.json) */
 function loadRegioes() {
   if (PAGE !== "inicio" || !$("regioes")) return;
@@ -568,7 +700,7 @@ function loadBanner() {
 var instalar = null;
 function initInstall() {
   var box = $("install-box");
-  try { if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
+  try { if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(function () {}); } catch (e) {}
   if (!box) return;
   var standalone = window.matchMedia && window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   if (standalone) return;
@@ -694,7 +826,8 @@ function loadCeasa() {
 }
 
 (function init() {
-  setText("today", new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date()));
+  setText("today", new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "America/Sao_Paulo" }).format(new Date()));
+  if (navigator.onLine === false) cachedNotice();
   loadCotacoes();
   if (PAGE === "inicio" || PAGE === "noticias" || PAGE === "cotacoes") loadNoticias();
   if (PAGE === "inicio" || PAGE === "clima") loadClimaDados();
@@ -707,3 +840,4 @@ function loadCeasa() {
   if (PAGE === "inicio" || PAGE === "clima") { restoreCity(); if (PAGE === "clima") initCityControls(); loadWeather(); }
   if (PAGE === "cotacoes") initTabs();
 })();
+

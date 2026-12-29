@@ -308,8 +308,9 @@
     function iso(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
     $("f-de").value = iso(ini); $("f-ate").value = iso(hoje);
     ligar(); render();
-    fetch("data/historico.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (h) { hist = h && h.series ? h : { series: {} }; render(); histTab(); }).catch(function () {});
+    getJson("data/historico.json").then(function (h) { hist = h && h.series ? h : { series: {} }; render(); histTab(); }).catch(function () {});
     var visto = false; try { visto = localStorage.getItem("prosa-cot-tour") === "1"; } catch (e) {}
     if (!visto && !location.hash) setTimeout(iniciarTour, 800);
   };
 })();
+
