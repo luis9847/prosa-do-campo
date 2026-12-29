@@ -1,6 +1,16 @@
 {
-  "atualizadoEm": "2026-12-28T13:46:00-03:00",
+  "atualizadoEm": "2026-12-29T13:00:00-03:00",
   "itens": [
+    {
+      "titulo": "Feijão recua 3,73% em Minas e lidera as quedas do agro nesta terça",
+      "fonte": "O Tempo",
+      "data": "29/12/2026",
+      "url": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026",
+      "tema": "mercado",
+      "impacto": "Soja ficou em R$ 149,50/sc, milho em R$ 61,75/sc, café em R$ 1.840,00/sc, feijão em R$ 340,78/sc e frango em R$ 5,30/kg.",
+      "regiao": "Minas Gerais",
+      "imagem": "https://www.otempo.com.br/content/dam/automatizadas/agro/fotos/agro-feijao-maos-seguram-graos-feijao-02.jpg"
+    },
     {
       "titulo": "Feijão sobe 3,81% em Paracatu e Unaí e lidera agro em Minas",
       "fonte": "O Tempo",
@@ -177,15 +187,6 @@
       "url": "https://www.canalrural.com.br/pecuaria/preco-da-arroba-do-boi-gordo-tem-dia-de-queda-generalizada/",
       "tema": "boi",
       "impacto": "Pela Safras & Mercado, a média da arroba em Minas caiu para R$ 390,35 na quarta, ante R$ 392,64 no dia anterior.",
-      "regiao": "Brasil"
-    },
-    {
-      "titulo": "Café arábica, açúcar cristal e milho avançam no fechamento",
-      "fonte": "Brasil 61",
-      "data": "09/12/2026",
-      "url": "https://brasil61.com/n/cafe-arabica-acucar-cristal-e-milho-avancam-no-fechamento-pagr266701",
-      "tema": "cafe",
-      "impacto": "O indicador Cepea do arábica subiu 0,87%, para R$ 1.655,89 a saca, e o do robusta caiu 0,73%.",
       "regiao": "Brasil"
     }
   ]
