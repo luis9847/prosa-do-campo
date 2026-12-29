@@ -555,3 +555,41 @@ nav.sections .links a { min-height: 28px; display: flex; align-items: center; }
   .featured-card:not(.is-lead) > a { grid-template-columns: 1fr; }
   .featured-card:not(.is-lead) .featured-media { aspect-ratio: 16 / 9; }
 }
+
+/* Consolidação jornalística: leitura, fontes, agenda e páginas institucionais. */
+.brand .brand-name { display:block; font-family:var(--font-display); font-size:1.9rem; font-weight:800; line-height:1.1; letter-spacing:-.02em; }
+.footer-links { display:flex; flex-wrap:wrap; gap:12px 20px; margin-top:15px; padding-top:12px; border-top:1px solid var(--line); font-weight:600; }
+.footer-links a { text-decoration:none; }
+.footer-links a:hover { text-decoration:underline; }
+.article-main { max-width:1000px; }
+.article-reading { margin:0 auto; max-width:860px; padding:30px clamp(16px,4vw,40px); background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow-wrap:anywhere; }
+.article-crumb { color:var(--muted); font-size:.82rem; margin-bottom:24px; }
+.article-crumb a { font-weight:600; }
+.article-kicker { font-size:.78rem; text-transform:uppercase; font-weight:800; letter-spacing:.07em; color:var(--good); margin-bottom:9px; }
+.article-reading h1 { font-size:clamp(1.8rem,4vw,3rem); line-height:1.12; text-wrap:pretty; }
+.article-deck { font-size:clamp(1.05rem,2vw,1.32rem); line-height:1.55; color:var(--muted); margin:16px 0; }
+.article-byline { font-size:.83rem; font-weight:600; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; }
+.article-photo { margin:22px 0; }
+.article-photo img,.institution-photo img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:7px; }
+.article-photo figcaption,.institution-photo figcaption { margin-top:5px; color:var(--muted); font-size:.75rem; }
+.article-prose { font-size:1.05rem; line-height:1.76; }
+.article-prose p { margin:0 0 17px; }
+.article-sources { padding:18px; border:1px solid var(--line); border-left:4px solid var(--good); border-radius:6px; background:var(--bg); margin:24px 0; }
+.article-sources h3 { font-size:1.14rem; }
+.article-sources ul { margin:10px 0 0; padding-left:20px; }
+.article-sources li+li { margin-top:7px; }
+.article-actions { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+.article-copy { border:1px solid var(--line); background:var(--surface); color:var(--accent); font:inherit; font-weight:600; padding:10px 14px; border-radius:6px; cursor:pointer; }
+.article-ethics { font-size:.82rem; border-top:1px solid var(--line); padding-top:12px; color:var(--muted); }
+.editorial-page { max-width:1000px; }
+.institution-photo { margin:0; max-width:100%; }
+.policy-content { line-height:1.7; }
+.policy-content h3 { margin-top:20px; }
+.policy-content h2 + h3 { margin-top:16px; }
+.agenda-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.agenda-grid .empty { grid-column:1/-1; border:1px solid var(--line); background:var(--surface); padding:18px; border-radius:7px; }
+.agenda-filters { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:15px; }
+.agenda-filters label { display:flex; flex-direction:column; gap:5px; font-weight:600; }
+.agenda-event { border-left:4px solid var(--good); }
+.agenda-event .meta { color:var(--muted); font-weight:700; font-size:.8rem; margin-bottom:8px; }
+@media(max-width:760px){.brand .brand-name{font-size:1.6rem}.article-reading{padding:18px 16px}.article-main{padding-top:16px}.agenda-grid{grid-template-columns:1fr}.agenda-filters label{flex:1 1 145px}.article-actions .btn,.article-copy{min-height:44px}}

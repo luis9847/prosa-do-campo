@@ -3,11 +3,46 @@
   "itens": [
     {
       "tipo": "Serviço rural",
+      "titulo": "Produtor de Aguanil: onde buscar apoio técnico para a safra",
+      "texto": "A lista de serviços da Prefeitura de Aguanil inclui o escritório da Emater. Confira como procurar orientação antes de planejar a produção.",
+      "data": "29/12/2026",
+      "status": "Serviço · referência consultada em 29/12/2026",
+      "regiao": "Aguanil",
+      "fonte": "Prefeitura de Aguanil",
+      "url": "https://www.aguanil.mg.gov.br/portal/telefones",
+      "editorial": true,
+      "corpo": [
+        "O cadastro municipal de telefones úteis identifica a Emater em Aguanil. É uma referência para localizar atendimento técnico local, sem depender de contatos informais.",
+        "Antes de procurar orientação, reúna as informações da propriedade: cultura ou atividade pecuária, área, disponibilidade de água e dúvidas que precisam ser resolvidas. Confirme os horários e a disponibilidade diretamente com o escritório.",
+        "Para planejar o plantio, também consulte o Zoneamento Agrícola de Risco Climático do Ministério da Agricultura. A consulta pública permite escolher parâmetros da produção e verificar as janelas indicadas."
+      ],
+      "fontes": [
+        {
+          "nome": "Painel oficial do ZARC — MAPA",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/riscos-seguro/programa-nacional-de-zoneamento-agricola-de-risco-climatico/painel-de-indicacao-de-riscos-1"
+        }
+      ]
+    },
+    {
+      "tipo": "Serviço rural",
       "titulo": "Aguanil: consulte o calendário de plantio por cultura e solo",
       "texto": "O calendário local do zoneamento agrícola organiza as janelas da safra 2026/27. Consulte a cultura, o solo, a cultivar e as regras vigentes antes de plantar.",
       "status": "21 a 31/12/2026 · serviço",
       "regiao": "Aguanil",
-      "url": "https://agenciasertao.com/agro/aguanil-mg/"
+      "url": "https://agenciasertao.com/agro/aguanil-mg/",
+      "data": "29/12/2026",
+      "fonte": "Agência Sertão",
+      "corpo": [
+        "Antes de definir a janela de plantio, identifique a cultura, o tipo de solo e o ciclo da cultivar. O calendário local é um ponto de partida, não uma recomendação única para todas as propriedades.",
+        "No painel oficial do ZARC, selecione Minas Gerais e Aguanil. Compare o período indicado com o planejamento de insumos e com a assistência técnica."
+      ],
+      "fontes": [
+        {
+          "nome": "Painel de Indicação de Riscos do ZARC — MAPA",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/riscos-seguro/programa-nacional-de-zoneamento-agricola-de-risco-climatico/painel-de-indicacao-de-riscos-1"
+        }
+      ],
+      "editorial": true
     },
     {
       "tipo": "Serviço rural",
@@ -15,7 +50,20 @@
       "texto": "Consulte as janelas locais do zoneamento para milho, feijão e outras culturas. Confirme as condições da propriedade e o calendário oficial com a assistência técnica.",
       "status": "21 a 31/12/2026 · serviço",
       "regiao": "Campo Belo",
-      "url": "https://agenciasertao.com/agro/campo-belo-mg/"
+      "url": "https://agenciasertao.com/agro/campo-belo-mg/",
+      "data": "29/12/2026",
+      "fonte": "Agência Sertão",
+      "corpo": [
+        "O calendário por município ajuda a organizar a compra de sementes e o preparo do solo. Em uma mesma propriedade, diferentes áreas podem exigir escolhas distintas de cultivar e época de semeadura.",
+        "Consulte o sistema oficial antes de decidir o plantio; as janelas dependem da cultura, do solo e do ciclo."
+      ],
+      "fontes": [
+        {
+          "nome": "Aplicativo Plantio Certo — MAPA",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/riscos-seguro/programa-nacional-de-zoneamento-agricola-de-risco-climatico/plantio-certo"
+        }
+      ],
+      "editorial": true
     },
     {
       "tipo": "Campo Belo",
@@ -23,7 +71,19 @@
       "texto": "Audiência pública tratou do planejamento, assistência técnica da Emater e Serviço de Inspeção.",
       "status": "23/11/2026",
       "regiao": "Campo Belo",
-      "url": "https://www.campobelo.mg.gov.br/portal/noticias/0/3/5100/Planejamento-da-agricultura-familiar-e-prioridades-para-2027"
+      "url": "https://www.campobelo.mg.gov.br/portal/noticias/0/3/5100/Planejamento-da-agricultura-familiar-e-prioridades-para-2027",
+      "data": "24/11/2026",
+      "fonte": "Prefeitura de Campo Belo",
+      "corpo": [
+        "O encontro de 23 de novembro deu continuidade ao diálogo com os produtores sobre o planejamento municipal para 2027. Entre os temas abordados estão apoio técnico da Emater e demandas de inspeção.",
+        "Para produtores familiares, vale acompanhar os próximos comunicados do município e reunir as dúvidas sobre assistência e comercialização para apresentar às equipes responsáveis. A reunião não equivale à abertura de um programa ou benefício."
+      ],
+      "fontes": [
+        {
+          "nome": "Primeira audiência pública — Prefeitura de Campo Belo",
+          "url": "https://www.campobelo.mg.gov.br/portal/noticias/0/3/5086/audiencia-publica-reune-produtores-rurais-e-poder-publico-para-fortalecer-a-agricultura-familiar-local"
+        }
+      ]
     },
     {
       "tipo": "Leilões",

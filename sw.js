@@ -1,6 +1,6 @@
 /* Dados e páginas: rede primeiro, sem reutilizar o cache HTTP do navegador.
    Offline: última resposta válida da mesma rota, nunca HTML para um JSON. */
-var CACHE = "prosa-v2-editorial";
+var CACHE = "prosa-v3-editorial";
 var ROOT = new URL("./", self.location.href);
 function cacheKey(r, u, data, nav) {
   if (data || nav) {
