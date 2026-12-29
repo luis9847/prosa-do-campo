@@ -10,7 +10,7 @@ var ICONS = {
   cesta: '<path d="M5 13h22l-2 13H7z"/><path d="M11 13l5-8 5 8"/>',
   folha: '<path d="M16 28c-6-4-9-9-9-14 5 0 9 3 9 8 0-5 4-8 9-8 0 5-3 10-9 14z"/>'
 };
-var TEMAS = { boi: "Boi e reposição", leite: "Leite", cafe: "Café", graos: "Grãos", mercado: "Mercado", geada: "Geada", chuva: "Chuva", calor: "Calor", seca: "Seca", geral: "Geral" };
+var TEMAS = { boi: "Boi e reposição", leite: "Leite", cafe: "Café", graos: "Grãos", mercado: "Mercado", hortifruti: "Hortifrúti", tecnologia: "Tecnologia", producao: "Produção rural", pecuaria: "Pecuária", geada: "Geada", chuva: "Chuva", calor: "Calor", seca: "Seca", geral: "Geral" };
 var AREAS = { cafe: "Café", milho: "Milho", soja: "Soja", feijao: "Feijão", geral: "Geral", corte: "Gado de corte", recria: "Recria", leite: "Gado de leite" };
 
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -39,7 +39,7 @@ function fail(id, msg) { setHtml(id, '<p class="empty">' + esc(msg) + "</p>"); }
 function tickerHtml(items, dup) {
   return items.map(function (t) {
     var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta">▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda">▼</span>' : t.dir === 0 ? '<span class="d">estável</span>' : "";
-    return '<div class="tk' + (dup ? " tk-dup" : "") + '"' + (dup ? ' aria-hidden="true"' : "") + '><span class="k">' + esc(t.k) + '</span><span class="v">' + esc(t.v) + '</span><span class="u">' + esc(t.u) + "</span>" + arrow + '<span class="d">' + esc(t.d) + "</span></div>";
+    return '<div class="tk' + (dup ? " tk-dup" : "") + '"' + (dup ? ' aria-hidden="true"' : "") + '><span class="k">' + esc(t.k) + '</span><span class="v">' + esc(t.v) + '</span><span class="u">' + esc(t.u) + "</span>" + arrow + '<span class="d">' + esc(t.d) + (t.revisao ? " · a confirmar" : "") + "</span></div>";
   }).join("");
 }
 
@@ -54,12 +54,14 @@ function bloco(b) {
     b.linhas.map(function (l) { return "<tr>" + l.map(cell).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
   var fs = b.fontes || [];
   var nota = fs.map(function (f) { return link(f.t, f.u); }).join(" · ");
+  if (b.nota) h += '<p class="sub" style="margin:10px 0 0">' + esc(b.nota) + "</p>";
   if (nota) h += '<p class="sub" style="margin:10px 0 0">' + nota + "</p>";
   return h;
 }
 /* Cartão de preço da página inicial: o quê, onde, quanto e de quando */
 var UNIDADES = { "R$/@": "por arroba", "R$/sc": "por saca", "R$/litro": "por litro", "R$/kg": "por kg" };
 function statLabel(k) {
+  if (/^Boi Minas.*prazo/i.test(k)) return "Boi gordo · média de Minas a prazo";
   if (/^Boi Minas/i.test(k)) return "Boi gordo · média de Minas";
   if (/^Caf. Guaxup/i.test(k)) return "Café arábica · Guaxupé";
   return /^Boi Sul de Minas/i.test(k) ? "Boi à vista · Sul de Minas" : k;
@@ -75,7 +77,8 @@ function statData(d) {
   }
   var m = d.match(/^(\d{2})\/(\d{2})(?:,\s*fech\.?)?$/);
   if (!m) return { txt: d ? "Referência: " + d : "Sem data", old: false };
-  var dt = new Date(2026, +m[2] - 1, +m[1]), now = new Date();
+  var now = new Date(), dt = new Date(now.getFullYear(), +m[2] - 1, +m[1]);
+  if (dt.getTime() > now.getTime() + 86400000) dt.setFullYear(dt.getFullYear() - 1);
   var dias = Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - dt) / 86400000);
   var data = m[1] + "/" + m[2];
   return { txt: (/fech/.test(d) ? "Fechamento em " : "Última cotação em ") + data, old: dias >= 4 };
@@ -93,6 +96,7 @@ function destaquesHome(t) {
 }
 function variacaoEmReais(t) {
   var par = t.comparacao;
+  if (t.revisao || !par || !par.dataAnterior) return "";
   if (!par || !t.fonte || par.fonte !== t.fonte.t || par.produto !== t.k ||
       par.unidade !== t.u || par.data !== t.d || par.atual !== t.v ||
       !Number.isFinite(par.anterior) || par.anterior <= 0) return "";
@@ -107,10 +111,10 @@ function statCard(t) {
   var arrow = t.dir > 0 ? '<span class="up" aria-label="em alta"> ▲</span>' : t.dir < 0 ? '<span class="down" aria-label="em queda"> ▼</span>' : "";
   var fonte = t.fonte && t.fonte.t && safeUrl(t.fonte.u)
     ? '<div class="u">Fonte: ' + link(t.fonte.t, t.fonte.u) + "</div>" : "";
-  var variacao = variacaoEmReais(t);
+  var variacao = t.revisao ? "" : variacaoEmReais(t);
   var detalhe = variacao ? '<div class="u">' + esc(variacao) + "</div>" : "";
   var dd = statData(t.d), un = UNIDADES[t.u] || t.u;
-  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + "</div>" + detalhe + fonte + "</div>";
+  return '<div class="stat"><div class="k"><span class="ic" aria-hidden="true">' + iconeDe(t.k) + "</span> " + esc(statLabel(t.k)) + '</div><div class="v">R$ ' + esc(t.v) + arrow + '</div><div class="u">' + esc(un) + '</div><div class="d' + (dd.old ? " old" : "") + '">' + esc(dd.txt) + (t.revisao ? " · reconfirmação pendente" : "") + "</div>" + detalhe + fonte + "</div>";
 }
 function painel(p) {
   var h = '<div class="panel q' + (p.wide ? " wide" : "") + '"><h3><span class="ttl"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true">' + (ICONS[p.icone] || "") + "</svg>" + esc(p.titulo) + "</span>" + (p.sub ? ' <span class="sub">' + esc(p.sub) + "</span>" : "") + "</h3>";
@@ -126,14 +130,34 @@ function painel(p) {
 function noticia(n) {
   var tema = TEMAS[n.tema] || n.categoria || "";
   var val = n.validade && !isNaN(Date.parse(n.validade)) ? "válido até " + new Date(n.validade).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }).replace(",", "") : "";
-  var meta = [tema, n.regiao, n.fonte, n.data, val].filter(Boolean).map(esc).join(" · ");
+  var meta = [tema, n.regiao, n.fonte, n.data, n.status, val].filter(Boolean).map(esc).join(" · ");
   var why = n.impacto || n.impacto_mg;
   var wa = safeUrl(n.url) ? ' <a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(n.titulo + " " + n.url) + '" aria-label="Enviar esta notícia no WhatsApp">Enviar no WhatsApp</a>' : "";
   return '<li><div class="meta">' + meta + "</div>" + link(n.titulo, n.url) + (why ? '<span class="why"><b>Por que importa:</b> ' + esc(why) + "</span>" : "") + (wa ? '<div class="share">' + wa + "</div>" : "") + "</li>";
 }
-function destaqueProduto(n) { var s = (n.titulo || "").toLowerCase(); if (/feijão/.test(s)) return "feijao"; if (/café/.test(s)) return "cafe"; if (/soja/.test(s)) return "soja"; if (/milho/.test(s)) return "milho"; if (/boi|bovino|pecuária|pecuario/.test(s)) return "pecuaria"; return n.tema || "geral"; }
-function selecionarDestaques(items) { var out = [], seen = {}; items.forEach(function (n) { var k = destaqueProduto(n); if (out.length < 3 && !seen[k]) { seen[k] = true; out.push(n); } }); if (out.length < 3) items.forEach(function (n) { if (out.indexOf(n) < 0 && out.length < 3) out.push(n); }); return out; }
-function destaqueCard(n) { var tema = TEMAS[n.tema] || n.categoria || "Agro"; return '<article class="featured-card"><a href="' + esc(safeUrl(n.url) || "#") + '" target="_blank" rel="noopener"><img src="' + esc(safeImage(n.imagem)) + '" alt="' + esc(n.titulo) + '" loading="lazy"><div class="featured-body"><div class="meta">' + esc(tema + " · " + (n.regiao || "") + " · " + (n.data || "")) + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '</div></a></article>'; }
+function alertaEditorial(n) {
+  return n.alerta === true || /\balerta(s)?\b|\baviso(s)? meteorol[oó]gico(s)?\b/i.test(n.titulo || "");
+}
+function noticiaVigente(n, agora) {
+  var v = n.validade ? Date.parse(n.validade) : NaN;
+  if (!isNaN(v)) return v >= agora;
+  return !alertaEditorial(n);
+}
+function recentes(items, agora) {
+  var limite = new Date(agora - 15 * 86400000).toISOString().slice(0, 10).replace(/-/g, "");
+  var hoje = new Date(agora).toISOString().slice(0, 10).replace(/-/g, "");
+  return items.filter(function(n) { var d = parseBR(n.data); return d >= +limite && d <= +hoje; });
+}
+function noticiasUnicas(items) {
+  var seen = {}; return items.filter(function(n) {
+    var k = (n.url || n.titulo || "").trim().toLowerCase().replace(/\/$/, "");
+    if (!k || seen[k]) return false; seen[k] = true; return true;
+  });
+}
+function destaqueProduto(n) { var s = (n.titulo || "").toLowerCase(); if (/^feijão/.test(s)) return "feijao"; if (/^café/.test(s)) return "cafe"; if (/^soja/.test(s)) return "soja"; if (/^milho/.test(s)) return "milho"; if (/boi|bovino/.test(s)) return "boi"; return n.tema || "geral"; }
+function selecionarDestaques(items) { var out = [], seen = {}; noticiasUnicas(items).slice().sort(function(a,b) { return (a.tipo === "boletim") - (b.tipo === "boletim"); }).forEach(function (n) { var k = destaqueProduto(n); if (out.length < 3 && !seen[k]) { seen[k] = true; out.push(n); } }); return out; }
+function destaqueImagem(n) { return n.tema === "boi" || n.tema === "leite" ? "assets/hero-cotacoes.jpg" : n.tema === "tecnologia" || n.tema === "producao" ? "assets/hero-dicas.jpg" : "assets/hero-sul-de-minas.jpg"; }
+function destaqueCard(n) { var tema = TEMAS[n.tema] || n.categoria || "Agro"; return '<article class="featured-card"><a href="' + esc(safeUrl(n.url) || "#") + '" target="_blank" rel="noopener"><img src="' + esc(n.imagemAutorizada === true ? safeImage(n.imagem) : destaqueImagem(n)) + '" alt="Imagem ilustrativa" loading="lazy"><div class="featured-body"><div class="meta">' + [tema, n.regiao, n.fonte, n.data].filter(Boolean).map(esc).join(" · ") + '</div><h3>' + esc(n.titulo) + '</h3>' + (n.impacto ? '<p>' + esc(n.impacto) + '</p>' : "") + '</div></a></article>'; }
 function newsList(items, lead) { return items.length ? items.map(function (n, i) { var h = noticia(n); return lead && i === 0 ? h.replace("<li>", '<li class="lead">') : h; }).join("") : '<li class="sub">Nenhuma notícia neste filtro.</li>'; }
 
 /* Dicas e artigos */
@@ -164,7 +188,7 @@ function showDollar(d) {
   setText("nav-v", v);
   setText("nav-pct", arrow + Math.abs(d.variacaoPct).toFixed(2).replace(".", ",") + "%");
   if ($("nav-pct")) $("nav-pct").className = dir;
-  setText("nav-t", d.hora);
+  setText("nav-t", d.live ? d.hora : d.data.slice(0, 5) + " · " + d.hora);
   if ($("nav-usd")) $("nav-usd").title = "Dólar à vista às " + d.hora + " de " + d.data + ". " + (d.live ? "Atualizado ao abrir a página." : "Fonte: " + d.fonte + ".");
   if (!$("usd-val")) return;
   setText("usd-val", v);
@@ -224,10 +248,10 @@ function loadCotacoes() {
 function loadNoticias() {
   getJson("data/noticias.json").then(function (d) {
     var agora = Date.now();
-    var itens = (d.itens || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
+    var itens = noticiasUnicas(recentes((d.itens || []).filter(function(n) { return noticiaVigente(n, agora); }), agora).sort(byDateDesc));
     var st = stampText(d.atualizadoEm);
     if (st) setText("news-stamp", "Atualizado em " + st.text);
-    if (PAGE === "inicio") { setHtml("home-featured-news", selecionarDestaques(itens).map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.slice(3, 9), true)); }
+    if (PAGE === "inicio") { var destaques = selecionarDestaques(itens); setHtml("home-featured-news", destaques.map(destaqueCard).join("") || '<p class="empty">Nenhum destaque disponível.</p>'); setHtml("home-news", newsList(itens.filter(function(n) { return destaques.indexOf(n) < 0; }).slice(0, 6), true)); }
     if (PAGE === "noticias") dualFilter("news-chips", "news-reg-chips", "news-list", itens);
     if (PAGE === "cotacoes") setHtml("cot-news", newsList(itens.filter(function (n) { return n.tema !== "geral"; }).slice(0, 6)));
   }).catch(function () {
@@ -278,11 +302,11 @@ function loadRegioes() {
 function loadClimaDados() {
   getJson("data/clima.json").then(function (d) {
     var agora = Date.now();
-    var itens = (d.noticias || []).filter(function (n) { var v = n.validade ? Date.parse(n.validade) : NaN; return isNaN(v) || v >= agora; }).slice().sort(byDateDesc);
+    var itens = (d.noticias || []).filter(function(n) { return noticiaVigente(n, agora); }).slice().sort(byDateDesc);
     if (PAGE === "inicio") setHtml("home-clima-news", newsList(itens.slice(0, 3)));
     if (PAGE === "clima") {
       chipFilter("clima-chips", "clima-news", itens, function (n) { return n.regiao; }, {}, newsList);
-      if ($("clima-historico")) setHtml("clima-historico", newsList((d.historico || []).slice().sort(byDateDesc)) || '<li class="sub">Nenhum alerta encerrado.</li>');
+      if ($("clima-historico")) setHtml("clima-historico", newsList(noticiasUnicas((d.historico || []).concat((d.noticias || []).filter(function(n) { return !noticiaVigente(n, agora); }))).sort(byDateDesc)) || '<li class="sub">Nenhum alerta encerrado.</li>');
       setHtml("clima-links", (d.links || []).map(function (l) {
         var u = safeUrl(l.url);
         return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener"><strong>' + esc(l.nome) + "</strong><span>" + esc(l.serve_para) + "</span></a>" : "";

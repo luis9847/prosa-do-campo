@@ -40,11 +40,11 @@
             if (bi === 0) {
               var base = txt(l[4]);
               var media = /^Média de Minas/.test(txt(l[0]));
-              [[1, media ? "Boi gordo (média de Minas)" : "Boi à vista"], [2, "Boi a prazo (30 dias)"], [3, "Vaca gorda à vista"]].forEach(function (x) {
+              [[1, media ? "Boi gordo (média de Minas)" : "Boi à vista"], [2, media ? "Boi gordo (média de Minas a prazo)" : "Boi a prazo (30 dias)"], [3, "Vaca gorda à vista"]].forEach(function (x) {
                 var c = l[x[0]], v = num(txt(c));
                 if (v == null) return;
                 var dt = sub(c) || base;
-                add({ cultura: "Boi gordo", produto: x[1], praca: media ? "Minas Gerais" : txt(l[0]), unidade: "R$/@", preco: v, precoTxt: txt(c), vari: { t: "", k: "" }, dataTxt: (dt.match(/\d{2}\/\d{2}/) || [""])[0], iso: iso(dt, ref), fontes: fontes });
+                add({ cultura: "Boi gordo", produto: x[1], praca: media ? "Minas Gerais" : txt(l[0]), unidade: "R$/@", preco: v, precoTxt: txt(c), vari: { t: "", k: "" }, dataTxt: (dt.match(/\d{2}\/\d{2}/) || [""])[0] + (l[4] && l[4].revisao && !sub(c) ? " · a confirmar" : ""), iso: iso(dt, ref), revisao: !!(l[4] && l[4].revisao && !sub(c)), fontes: fontes });
               });
             } else if (bi === 1) {
               add({ cultura: "Boi gordo", produto: "Boi à vista (faixa de negócios)", praca: txt(l[0]).replace(/ \(faixa de negócios\)/, ""), unidade: "R$/@", preco: null, precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]), iso: iso(txt(l[3]), ref), fontes: fontes });
@@ -54,10 +54,10 @@
           } else if (t.indexOf("leite") === 0) {
             add({ cultura: "Leite", produto: txt(l[0]), praca: "Minas Gerais", unidade: "R$/litro", preco: num(txt(l[1])), precoTxt: txt(l[1]), vari: { t: "", k: "" }, dataTxt: txt(l[2]), iso: null, fontes: fontes });
           } else if (t.indexOf("grãos") === 0) {
-            add({ cultura: txt(l[0]), produto: txt(l[0]), praca: sub(l[0]), unidade: "R$/saca", preco: num(txt(l[1])), precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]), iso: iso(txt(l[3]), ref), fontes: fontes });
+            add({ cultura: txt(l[0]), produto: txt(l[0]), praca: sub(l[0]), unidade: "R$/saca", preco: num(txt(l[1])), precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]) + (l[3] && l[3].revisao ? " · a confirmar" : ""), iso: iso(txt(l[3]), ref), revisao: !!(l[3] && l[3].revisao), fontes: fontes });
           } else if (t.indexOf("outros") === 0) {
             var s = sub(l[0]), un = (s.match(/R\$ por (\w+)/) || [])[1];
-            add({ cultura: txt(l[0]), produto: txt(l[0]), praca: "Minas Gerais", unidade: un ? "R$/" + un : "R$", preco: num(txt(l[1])), precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]), iso: iso(txt(l[3]), ref), fontes: fontes });
+            add({ cultura: txt(l[0]), produto: txt(l[0]), praca: "Minas Gerais", unidade: un ? "R$/" + un : "R$", preco: num(txt(l[1])), precoTxt: txt(l[1]), vari: variacao(l[2]), dataTxt: txt(l[3]) + (l[3] && l[3].revisao ? " · a confirmar" : ""), iso: iso(txt(l[3]), ref), revisao: !!(l[3] && l[3].revisao), fontes: fontes });
           } else if (t.indexOf("café") === 0) {
             if (bi < 2) {
               var parts = sub(l[0]).split(" · "), dd = parts[parts.length - 1], coop = parts[0];

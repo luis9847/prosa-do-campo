@@ -1,64 +1,55 @@
 {
-  "atualizadoEm": "2026-12-29T13:00:00-03:00",
-  "aviso": "Preços de praças de Minas Gerais, reunidos de portais do setor (BBM, Conseleite-MG, Cepea, Avimig, Conab, CeasaMinas e cooperativas de café). A data de cada preço aparece na linha, e alguns são de dias anteriores. Antes de fechar negócio, confirme na fonte original. Atualização diária de 29/12/2026 confirmada no O TEMPO.",
+  "atualizadoEm": "2026-12-29T18:20:36.576Z",
+  "aviso": "Cada cotação tem sua própria data, fonte e modalidade. Revisão de 29/12: preços do boi a prazo, leite, café, hortaliças, frango resfriado, suíno e dólar reconferidos; soja, milho e feijão atribuídos a O Tempo no registro anterior aguardam reconfirmação. Confirme os preços antes de negociar.",
   "dolar": {
-    "valor": 5.709,
-    "variacaoPct": 0.43,
-    "hora": "9h11",
-    "data": "10/12/2026",
+    "valor": 5.6735,
+    "variacaoPct": -0.12,
+    "hora": "13h15",
+    "data": "29/12/2026",
     "tipo": "Pregão (estimativa)",
-    "ptax": "R$ 5,6853 (09/12)",
-    "fonte": "IstoÉ Dinheiro (pregão de 10/12) e Piranot (PTAX de 09/12)",
-    "url": "https://istoedinheiro.com.br/dolar-hoje-10-12-2026-fed-copom-pacote-fiscal",
-    "nota": "Pregão de 10/12, às 9h11: R$ 5,709, valor que pode mudar até o fechamento. A variação de +0,43% é sobre o fechamento de 09/12 (R$ 5,6843); a IstoÉ Dinheiro e a BPMoney informam +0,40% para a mesma cotação, e a TV Sim Brasil registrou R$ 5,72 na abertura. A PTAX mostrada ainda é a de 09/12.",
+    "ptax": "R$ 5,6797 (29/12)",
+    "fonte": "UOL Economia (pregão) e Mesa do Dólar / BCB (PTAX)",
+    "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm",
+    "nota": "Pregão de 29/12 às 13h15: R$ 5,6735, segundo UOL, contra R$ 5,6805 no fechamento anterior. A PTAX é taxa de referência distinta da cotação comercial.",
     "linhas": [
       {
-        "hora": "9h11 (pregão)",
-        "sub": "10/12",
-        "valor": "R$ 5,709",
-        "variacao": "+0,43%",
-        "cls": "up",
-        "fonte": "IstoÉ Dinheiro",
-        "url": "https://istoedinheiro.com.br/dolar-hoje-10-12-2026-fed-copom-pacote-fiscal"
+        "hora": "13h15 (pregão)",
+        "sub": "29/12",
+        "valor": "R$ 5,6735",
+        "variacao": "−0,12%",
+        "cls": "down",
+        "fonte": "UOL Economia",
+        "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm"
       },
       {
         "hora": "fechamento",
-        "sub": "09/12",
-        "valor": "R$ 5,6843",
-        "variacao": "−0,70%",
-        "cls": "down",
-        "fonte": "Antena1",
-        "url": "https://www.antena1.com.br/noticias/dolar-a-vista-fecha-em-baixa-de-070-a-r56843-na-venda"
+        "sub": "28/12",
+        "valor": "R$ 5,6805",
+        "variacao": "—",
+        "fonte": "UOL Economia",
+        "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm"
       },
       {
-        "hora": "PTAX (venda)",
-        "sub": "09/12",
-        "valor": "R$ 5,6853",
-        "variacao": "−1,51%",
-        "cls": "down",
-        "fonte": "Piranot (Banco Central)",
-        "url": "https://www.piranot.com.br/2026/12/09/noticias/economia/dolar-ptax-fecha-em-r-56853-nesta-quarta-feira-09-12-2026-veja-a/"
+        "hora": "13h07 (PTAX venda)",
+        "sub": "29/12",
+        "valor": "R$ 5,6797",
+        "variacao": "+0,19%",
+        "cls": "up",
+        "fonte": "Mesa do Dólar / BCB",
+        "url": "https://mesadodolar.com.br/ptax/2026/12/29"
       }
     ]
   },
   "ticker": [
     {
-      "k": "Boi Minas (média)",
-      "v": "389,00",
+      "k": "Boi Minas (média a prazo)",
+      "v": "385,53",
       "u": "R$/@",
-      "d": "29/12",
-      "dir": 0,
+      "d": "23/12",
+      "dir": null,
       "fonte": {
-        "t": "FAEMG via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
-      },
-      "comparacao": {
-        "produto": "Boi Minas (média)",
-        "unidade": "R$/@",
-        "fonte": "FAEMG via O Tempo",
-        "data": "29/12",
-        "atual": "389,00",
-        "anterior": 385.53
+        "t": "Safras & Mercado via Compre Rural",
+        "u": "https://www.comprerural.com/preco-da-arroba-do-boi-gordo-janeiro/"
       }
     },
     {
@@ -73,133 +64,97 @@
       "v": "149,50",
       "u": "R$/sc",
       "d": "29/12",
-      "dir": 0,
+      "dir": null,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
         "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
       },
-      "comparacao": {
-        "produto": "Soja MG",
-        "unidade": "R$/sc",
-        "fonte": "BBM via O Tempo",
-        "data": "29/12",
-        "atual": "149,50",
-        "anterior": 149.5
-      }
+      "revisao": true
     },
     {
       "k": "Milho MG",
       "v": "61,75",
       "u": "R$/sc",
       "d": "29/12",
+      "dir": null,
+      "fonte": {
+        "t": "BBM/FAEMG/Avimig via O Tempo",
+        "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
+      },
+      "revisao": true
+    },
+    {
+      "k": "Café Varginha (Minasul, tipo 6)",
+      "v": "1.770,00",
+      "u": "R$/sc",
+      "d": "28/12",
       "dir": -1,
       "fonte": {
-        "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
-      },
-      "comparacao": {
-        "produto": "Milho MG",
-        "unidade": "R$/sc",
-        "fonte": "BBM via O Tempo",
-        "data": "29/12",
-        "atual": "61,75",
-        "anterior": 62
+        "t": "Notícias Agrícolas · Minasul",
+        "u": "https://www.noticiasagricolas.com.br/cotacoes/cafe"
       }
-    },
-    {
-      "k": "Café MG (BBM)",
-      "v": "1.840,00",
-      "u": "R$/sc",
-      "d": "29/12",
-      "dir": 1,
-      "fonte": {
-        "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
-      },
-      "comparacao": {
-        "produto": "Café MG (BBM)",
-        "unidade": "R$/sc",
-        "fonte": "BBM via O Tempo",
-        "data": "29/12",
-        "atual": "1.840,00",
-        "anterior": 1835
-      }
-    },
-    {
-      "k": "Café Varginha",
-      "v": "1.720,00",
-      "u": "R$/sc",
-      "d": "09/12",
-      "dir": 1
     },
     {
       "k": "Café Poços",
       "v": "1.680,00",
       "u": "R$/sc",
       "d": "09/12",
-      "dir": 1
+      "dir": null
     },
     {
       "k": "Café Machado",
-      "v": "1.730,00",
+      "v": "1.810,00",
       "u": "R$/sc",
-      "d": "09/12",
-      "dir": 1
+      "d": "28/12",
+      "dir": -1,
+      "fonte": {
+        "t": "Notícias Agrícolas · tipo 6",
+        "u": "https://www.noticiasagricolas.com.br/cotacoes/cafe"
+      }
     },
     {
       "k": "Café Araguari",
-      "v": "1.800,00",
+      "v": "1.830,00",
       "u": "R$/sc",
-      "d": "09/12",
-      "dir": 1
+      "d": "28/12",
+      "dir": -1,
+      "fonte": {
+        "t": "Notícias Agrícolas · tipo 6",
+        "u": "https://www.noticiasagricolas.com.br/cotacoes/cafe"
+      }
     },
     {
       "k": "Feijão",
       "v": "340,78",
       "u": "R$/sc",
       "d": "29/12",
-      "dir": -1,
+      "dir": null,
       "fonte": {
         "t": "BBM/FAEMG/Avimig via O Tempo",
         "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
       },
-      "comparacao": {
-        "produto": "Feijão",
-        "unidade": "R$/sc",
-        "fonte": "BBM via O Tempo",
-        "data": "29/12",
-        "atual": "340,78",
-        "anterior": 354
-      }
+      "revisao": true
     },
     {
       "k": "Leite MG",
-      "v": "2,81",
+      "v": "2,72",
       "u": "R$/litro",
-      "d": "out/26",
-      "dir": null,
+      "d": "nov/26",
+      "dir": -1,
       "fonte": {
-        "t": "Conseleite-MG via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026"
+        "t": "Conseleite-MG / Seapa-MG",
+        "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf"
       }
     },
     {
-      "k": "Frango MG",
-      "v": "5,30",
+      "k": "Frango resfriado MG",
+      "v": "8,70",
       "u": "R$/kg",
-      "d": "29/12",
+      "d": "28/12",
       "dir": 0,
       "fonte": {
-        "t": "BBM/FAEMG/Avimig via O Tempo",
-        "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
-      },
-      "comparacao": {
-        "produto": "Frango MG",
-        "unidade": "R$/kg",
-        "fonte": "Avimig via O Tempo",
-        "data": "29/12",
-        "atual": "5,30",
-        "anterior": 5.3
+        "t": "Avimig / Seapa-MG",
+        "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf"
       }
     }
   ],
@@ -248,7 +203,8 @@
               },
               {
                 "t": "27/12",
-                "cls": "dt"
+                "cls": "dt",
+                "revisao": true
               }
             ],
             [
@@ -285,19 +241,19 @@
             ],
             [
               "Média de Minas (Safras & Mercado)",
+              "sem dado",
               {
-                "t": "390,35",
+                "t": "385,53",
                 "cls": "val"
               },
               "sem dado",
-              "sem dado",
               {
-                "t": "09/12",
+                "t": "23/12",
                 "cls": "dt"
               }
             ]
           ],
-          "nota": "Preços em R$ por arroba, brutos. Praças: Scot Consultoria, boi gordo de 08/12 e vaca gorda de 09/12 (a tabela do boi de 09/12 não abriu). Há outras metodologias, com valores diferentes: a Safras & Mercado traz a média de Minas de R$ 390,35 em 09/12 (R$ 392,64 em 08/12, queda de 0,58%), sem informar a modalidade; a Faemg, publicada pelo O Tempo, traz R$ 389,00 em 09/12 no Triângulo Mineiro (negócios de R$ 383,00 a R$ 389,00). O Tempo/FAEMG registrou R$ 389,00/@ no Triângulo em 18/12; a média Safras de Minas permanece na última data confirmada por ser outra metodologia. A média estadual da Safras & Mercado foi atualizada para R$ 385,53/@ em 23/12, segundo o Canal Rural.",
+          "nota": "As praças Scot têm referências antigas (boi 08/12 e vaca 09/12); os preços à vista e a prazo não são intercambiáveis. A média estadual a prazo da Safras & Mercado de 23/12 foi publicada pelo Canal Rural e republicada pelo Compre Rural em 28/12. Não há comparação direta confirmada com o indicador histórico sem modalidade especificada. A referência FAEMG do Triângulo não é média estadual. A data registrada para o Triângulo (27/12, domingo) permanece pendente de reconfirmação.",
           "fontes": [
             {
               "t": "Scot Consultoria, boi gordo (08/12)",
@@ -322,6 +278,10 @@
             {
               "t": "Canal Rural/Safras & Mercado (23/12)",
               "u": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/"
+            },
+            {
+              "t": "Compre Rural / Safras & Mercado (média a prazo, 23/12)",
+              "u": "https://www.comprerural.com/preco-da-arroba-do-boi-gordo-janeiro/"
             }
           ]
         },
@@ -373,15 +333,15 @@
                 "s": "R$ por arroba, à vista"
               },
               {
-                "t": "395,80",
+                "t": "396,00",
                 "cls": "val"
               },
               {
-                "t": "−0,42%",
-                "cls": "down"
+                "t": "alta",
+                "cls": "up"
               },
               {
-                "t": "09/12",
+                "t": "28/12",
                 "cls": "dt"
               }
             ],
@@ -412,9 +372,13 @@
             {
               "t": "Brasil 61 (Cepea/Esalq, 09/12)",
               "u": "https://brasil61.com/n/boi-gordo-frango-resfriado-e-suino-vivo-recuam-no-pais-pagr266700"
+            },
+            {
+              "t": "Seapa-MG, cotações pecuárias (28/12)",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf"
             }
           ],
-          "nota": "Indicador Cepea/Esalq: R$ 395,80 em 09/12 (R$ 397,45 em 08/12). Contrato de dezembro da B3: segue o fechamento de 08/12 (R$ 393,20, queda de 1,21%, segundo o Canal Rural). Para 09/12, o Notícias Agrícolas mostra R$ 392,80 e −0,27%, números que não batem com o fechamento anterior, por isso não foram usados."
+          "nota": "Indicador Cepea/Esalq B3, referência nacional de 28/12, divulgado pela Seapa-MG em 29/12. O contrato B3 de dezembro permanece no último registro disponível (08/12)."
         }
       ]
     },
@@ -433,11 +397,11 @@
             [
               "Conseleite-MG, valor de referência",
               {
-                "t": "2,81",
+                "t": "2,72",
                 "cls": "val"
               },
               {
-                "t": "leite de outubro",
+                "t": "leite de novembro, pago em dezembro",
                 "cls": "dt"
               }
             ],
@@ -453,8 +417,12 @@
               }
             ]
           ],
-          "nota": "São dois indicadores diferentes, por isso os valores não são comparáveis entre si. Cepea: R$ 2,71 por litro no pagamento de novembro (leite entregue em outubro), queda de 5,9% sobre os R$ 2,88 de outubro (Diário do Comércio, 06/12). Conseleite-MG: o valor em reais segue o do leite de outubro; para o leite entregue em novembro, projeta ajuste de −R$ 0,0822 por litro (MilkPoint, 26/11), e o eDairy News (01/12) fala em queda de 2,93%. O leite spot (negociado entre indústrias) ficou em R$ 2,75 em Minas na média de outubro (Portal do Agronegócio, 04/12); não é preço pago ao produtor.",
+          "nota": "Conseleite-MG: referência média de R$ 2,72/litro para o leite entregue em novembro e pago em dezembro, publicada pela Seapa-MG em 29/12. Cepea: R$ 2,71/litro pago em novembro (leite entregue em outubro), último registro disponível; indicadores distintos.",
           "fontes": [
+            {
+              "t": "Seapa-MG / Conseleite-MG (novembro/2026)",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf"
+            },
             {
               "t": "O Tempo (Conseleite-MG, 08/12)",
               "u": "https://www.otempo.com.br/agro/2026/12/8/cotacoes-do-agro-em-minas-08-12-2026"
@@ -497,10 +465,11 @@
                 "t": "149,50",
                 "cls": "val"
               },
-              "−0,52%",
+              "a confirmar",
               {
-                "t": "27/12",
-                "cls": "dt"
+                "t": "29/12",
+                "cls": "dt",
+                "revisao": true
               }
             ],
             [
@@ -509,13 +478,14 @@
                 "s": "Uberlândia e Uberaba"
               },
               {
-                "t": "62,00",
+                "t": "61,75",
                 "cls": "val"
               },
-              "+0,20%",
+              "a confirmar",
               {
-                "t": "27/12",
-                "cls": "dt"
+                "t": "29/12",
+                "cls": "dt",
+                "revisao": true
               }
             ],
             [
@@ -524,18 +494,23 @@
                 "s": "Paracatu e Unaí"
               },
               {
-                "t": "354,00",
+                "t": "340,78",
                 "cls": "val"
               },
-              "+3,81%",
+              "a confirmar",
               {
-                "t": "27/12",
-                "cls": "dt"
+                "t": "29/12",
+                "cls": "dt",
+                "revisao": true
               }
             ]
           ],
-          "nota": "Referência de 27/12, segundo a BBM via O Tempo. Soja recuou, milho teve leve alta e feijão subiu.",
+          "nota": "Valores e datas registrados em 29/12 na versão anterior do portal, atribuídos à BBM/O Tempo. A página original não pôde ser reaberta nesta revisão; os valores, praças e data de referência aguardam reconfirmação. Não calcular variações ou guardar novos pontos históricos até validar a fonte.",
           "fontes": [
+            {
+              "t": "O Tempo / BBM (registro de 29/12; reconfirmação pendente)",
+              "u": "https://www.otempo.com.br/agro/2026/12/29/cotacoes-do-agro-em-minas-29-12-2026"
+            },
             {
               "t": "O Tempo, com dados da BBM (27/12)",
               "u": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026"
@@ -559,7 +534,22 @@
           "linhas": [
             [
               {
-                "t": "Frango",
+                "t": "Frango resfriado",
+                "s": "R$ por kg, Avimig"
+              },
+              {
+                "t": "8,70",
+                "cls": "val"
+              },
+              "estável",
+              {
+                "t": "28/12",
+                "cls": "dt"
+              }
+            ],
+            [
+              {
+                "t": "Frango (referência anterior)",
                 "s": "R$ por kg, Avimig"
               },
               {
@@ -569,7 +559,8 @@
               "estável",
               {
                 "t": "27/12",
-                "cls": "dt"
+                "cls": "dt",
+                "revisao": true
               }
             ],
             [
@@ -578,15 +569,12 @@
                 "s": "R$ por kg, posto, Minas, Cepea"
               },
               {
-                "t": "5,05",
+                "t": "5,85",
                 "cls": "val"
               },
+              "estável",
               {
-                "t": "+0,20%",
-                "cls": "up"
-              },
-              {
-                "t": "09/12",
+                "t": "28/12",
                 "cls": "dt"
               }
             ],
@@ -602,7 +590,8 @@
               "sem dado",
               {
                 "t": "27/12",
-                "cls": "dt"
+                "cls": "dt",
+                "revisao": true
               }
             ],
             [
@@ -621,8 +610,12 @@
               }
             ]
           ],
-          "nota": "Frango e algodão: referências de 27/12 do O Tempo, com dados da Avimig e Conab. Banana segue em R$ 4,50/kg, última referência confirmada.",
+          "nota": "Frango resfriado e suíno vivo: indicadores Avimig e Cepea de 28/12 publicados pela Seapa-MG em 29/12. Não confundir frango resfriado com frango vivo. Algodão e banana mantidos com as datas registradas anteriormente, aguardando reconfirmação. A antiga referência de frango de R$ 5,30/kg não teve modalidade reconfirmada; preservada separadamente.",
           "fontes": [
+            {
+              "t": "Seapa-MG, cotações pecuárias (28/12)",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf"
+            },
             {
               "t": "O Tempo (27/12), frango e algodão",
               "u": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026"
@@ -639,7 +632,7 @@
       "duasColunas": true,
       "blocos": [
         {
-          "titulo": "Arábica tipo 6, bebida dura (bica corrida) · 09/12",
+          "titulo": "Arábica tipo 6, bebida dura (bica corrida)",
           "colunas": [
             "Praça",
             "Preço",
@@ -677,76 +670,80 @@
             [
               {
                 "t": "Varginha",
-                "s": "Minasul · Sul de Minas · 09/12"
+                "s": "Minasul · Sul de Minas · 28/12"
               },
               {
-                "t": "1.720,00",
+                "t": "1.770,00",
                 "cls": "val"
               },
               {
-                "t": "+1,18%",
-                "cls": "up"
+                "t": "−2,75%",
+                "cls": "down"
               }
             ],
             [
               {
                 "t": "Machado",
-                "s": "Coopama · Sul de Minas · 09/12"
+                "s": "Coopama · Sul de Minas · 28/12"
               },
               {
-                "t": "1.730,00",
+                "t": "1.810,00",
                 "cls": "val"
               },
               {
-                "t": "+1,76%",
-                "cls": "up"
+                "t": "−1,63%",
+                "cls": "down"
               }
             ],
             [
               {
                 "t": "Campos Gerais",
-                "s": "Coopercam · Sul de Minas · 09/12"
+                "s": "Coopercam · Sul de Minas · 28/12"
               },
               {
-                "t": "1.710,00",
+                "t": "1.811,00",
                 "cls": "val"
               },
               {
-                "t": "+2,09%",
-                "cls": "up"
+                "t": "−1,31%",
+                "cls": "down"
               }
             ],
             [
               {
                 "t": "Araguari",
-                "s": "Coocacer · Cerrado Mineiro · 09/12"
+                "s": "Coocacer · Cerrado Mineiro · 28/12"
               },
               {
-                "t": "1.775,00",
+                "t": "1.830,00",
                 "cls": "val"
               },
               {
-                "t": "−0,84%",
-                "cls": "up"
+                "t": "−1,08%",
+                "cls": "down"
               }
             ],
             [
               {
                 "t": "Patrocínio",
-                "s": "Expocaccer · Cerrado Mineiro · 09/12"
+                "s": "Expocaccer · Cerrado Mineiro · 28/12"
               },
               {
-                "t": "1.795,00",
+                "t": "1.830,00",
                 "cls": "val"
               },
               {
-                "t": "+3,16%",
+                "t": "+0,55%",
                 "cls": "up"
               }
             ]
           ],
-          "nota": "Fechamento de 09/12 do Café em Foco. A variação é sobre 08/12; em Varginha, sem cotação em 08/12, é sobre 07/12. Há divergências com o Cotação do Café (09/12, 17h): ele trazia Poços de Caldas a R$ 1.670,00 e Patrocínio a R$ 1.740,00; a BBM, no O Tempo, também trazia R$ 1.740,00 em Patrocínio.",
+          "nota": "Notícias Agrícolas de 28/12 (16h06), tipo 6, saca de 60 kg. Guaxupé e Poços estavam sem cotação nova; conservam as últimas referências registradas de 09/12.",
           "fontes": [
+            {
+              "t": "Notícias Agrícolas, mercado físico (28/12)",
+              "u": "https://www.noticiasagricolas.com.br/cotacoes/cafe"
+            },
             {
               "t": "Café em Foco, Muzambinho.com (09/12)",
               "u": "https://muzambinho.com.br/2026/12/09/cafe-em-foco-09-12-26-cotacoes-e-informacoes-da-cafeicultura/"
@@ -762,7 +759,7 @@
           ]
         },
         {
-          "titulo": "Cereja descascado · fechamento de 09/12",
+          "titulo": "Cereja descascado · mercado físico",
           "colunas": [
             "Praça",
             "Preço",
@@ -800,33 +797,37 @@
             [
               {
                 "t": "Varginha",
-                "s": "Minasul · 09/12"
+                "s": "Minasul · 28/12"
               },
               {
-                "t": "1.800,00",
+                "t": "1.850,00",
                 "cls": "val"
               },
               {
-                "t": "+1,12%",
-                "cls": "up"
+                "t": "−2,63%",
+                "cls": "down"
               }
             ],
             [
               {
                 "t": "Patrocínio",
-                "s": "Expocaccer · 09/12"
+                "s": "Expocaccer · 28/12"
               },
               {
-                "t": "1.835,00",
+                "t": "1.850,00",
                 "cls": "val"
               },
               {
-                "t": "+5,16%",
-                "cls": "up"
+                "t": "−0,27%",
+                "cls": "down"
               }
             ]
           ],
           "fontes": [
+            {
+              "t": "Notícias Agrícolas, cereja descascado (28/12)",
+              "u": "https://www.noticiasagricolas.com.br/cotacoes/cafe"
+            },
             {
               "t": "Café em Foco, Muzambinho.com (09/12)",
               "u": "https://muzambinho.com.br/2026/12/09/cafe-em-foco-09-12-26-cotacoes-e-informacoes-da-cafeicultura/"
@@ -836,7 +837,7 @@
               "u": "https://muzambinho.com.br/2026/12/07/cafe-em-foco-07-12-26-cotacoes-e-informacoes-da-cafeicultura/"
             }
           ],
-          "nota": "Fechamento de 09/12 (Café em Foco). A variação é sobre 08/12; em Varginha, sem cotação em 08/12, é sobre os R$ 1.780,00 de 07/12."
+          "nota": "Mercado físico em 28/12 (16h06), Notícias Agrícolas; valores sem nova cotação permanecem com a data antiga."
         },
         {
           "titulo": "Referências nacionais, não são de Minas",
@@ -850,15 +851,15 @@
             [
               "Arábica Cepea/Esalq",
               {
-                "t": "1.655,89",
+                "t": "1.721,83",
                 "cls": "val"
               },
               {
-                "t": "+0,87%",
-                "cls": "up"
+                "t": "queda",
+                "cls": "down"
               },
               {
-                "t": "09/12",
+                "t": "28/12",
                 "cls": "dt"
               }
             ],
@@ -880,6 +881,10 @@
           ],
           "fontes": [
             {
+              "t": "Seapa-MG, cotações agrícolas (28/12)",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-agricolas/cotacoes-agricolas-89.pdf"
+            },
+            {
               "t": "Brasil 61, Cepea (09/12)",
               "u": "https://brasil61.com/n/cafe-arabica-acucar-cristal-e-milho-avancam-no-fechamento-pagr266701"
             },
@@ -888,7 +893,7 @@
               "u": "https://muzambinho.com.br/2026/12/09/cafe-em-foco-09-12-26-cotacoes-e-informacoes-da-cafeicultura/"
             }
           ],
-          "nota": "Indicador Cepea/Esalq de 09/12. Arábica: R$ 1.641,64 em 08/12 para R$ 1.655,89 (+0,87%). Robusta: R$ 846,21 para R$ 840,06 (−0,73%). O Cotação do Café mostrava R$ 1.660,09 para o arábica; foi usado o valor em que o Brasil 61 e o Café em Foco concordam."
+          "nota": "Arábica Cepea/Esalq de 28/12, referência de São Paulo divulgada pela Seapa-MG em 29/12. Robusta (conilon) permanece no registro de 09/12; não se trata de cotação de Minas Gerais."
         }
       ],
       "rodape": "Ainda sem preço confirmado de Minas para café bebida mole, rio, riado, natural fino e cafés especiais, nem para conilon em praça mineira."
@@ -896,113 +901,143 @@
     {
       "icone": "folha",
       "titulo": "Hortifrúti na Ceasa Minas",
-      "sub": "média semanal, 16 a 20 de novembro",
+      "sub": "Média semanal, 18/12 a 23/12/2026",
       "wide": true,
       "blocos": [
         {
           "colunas": [
             "Produto",
-            "R$ por kg",
-            "Semana anterior",
+            "18/12 a 23/12",
+            "14/12 a 16/12",
             "Variação"
           ],
           "linhas": [
             [
               "Tomate longa vida extra AA",
               {
-                "t": "14,17",
+                "t": "8,58",
                 "cls": "val"
               },
-              "12,00",
+              "10,25",
               {
-                "t": "+18,06%",
-                "cls": "up"
-              }
-            ],
-            [
-              "Batata lisa Ágata especial",
-              {
-                "t": "4,00",
-                "cls": "val"
-              },
-              "5,20",
-              {
-                "t": "−23,08%",
+                "t": "−16,26%",
                 "cls": "down"
               }
             ],
             [
               "Cebola amarela mineira",
               {
-                "t": "7,83",
+                "t": "6,33",
                 "cls": "val"
               },
-              "8,00",
+              "7,00",
               {
-                "t": "−2,08%",
+                "t": "−9,52%",
                 "cls": "down"
               }
             ],
             [
-              "Cenoura extra A",
-              {
-                "t": "2,17",
-                "cls": "val"
-              },
-              "2,17",
-              "estável"
-            ],
-            [
-              "Alho brasileiro nº 5/6",
+              "Alho brasileiro n.º 5/6",
               {
                 "t": "18,00",
                 "cls": "val"
               },
               "18,00",
-              "estável"
+              {
+                "t": "estável",
+                "cls": ""
+              }
             ],
             [
-              "Chuchu extra",
+              "Batata lisa Ágata especial",
               {
-                "t": "1,98",
+                "t": "5,73",
                 "cls": "val"
               },
-              "1,97",
+              "4,80",
               {
-                "t": "+0,34%",
+                "t": "+19,44%",
                 "cls": "up"
               }
             ],
             [
-              "Pimentão verde extra",
+              "Cenoura extra A",
               {
-                "t": "2,03",
+                "t": "3,92",
                 "cls": "val"
               },
-              "3,70",
+              "3,63",
               {
-                "t": "−45,05%",
-                "cls": "down"
+                "t": "+8,05%",
+                "cls": "up"
               }
             ],
             [
               "Quiabo extra",
               {
-                "t": "5,41",
+                "t": "2,63",
                 "cls": "val"
               },
-              "7,22",
+              "3,96",
               {
-                "t": "−25,02%",
+                "t": "−33,42%",
                 "cls": "down"
+              }
+            ],
+            [
+              "Pimentão verde extra",
+              {
+                "t": "4,44",
+                "cls": "val"
+              },
+              "2,77",
+              {
+                "t": "+60,29%",
+                "cls": "up"
+              }
+            ],
+            [
+              "Abobrinha italiana extra",
+              {
+                "t": "2,59",
+                "cls": "val"
+              },
+              "2,50",
+              {
+                "t": "+3,60%",
+                "cls": "up"
+              }
+            ],
+            [
+              "Abóbora moganga",
+              {
+                "t": "3,33",
+                "cls": "val"
+              },
+              "4,00",
+              {
+                "t": "−16,65%",
+                "cls": "down"
+              }
+            ],
+            [
+              "Chuchu extra",
+              {
+                "t": "2,01",
+                "cls": "val"
+              },
+              "0,63",
+              {
+                "t": "+219,05%",
+                "cls": "up"
               }
             ]
           ],
-          "nota": "Mantidos os últimos valores confirmados; o portal da Seapa-MG já lista novos boletins de hortaliças e frutas de 09/12, mas os preços detalhados ainda não foram incorporados sem conferência do PDF.",
+          "nota": "Médias das datas de coleta indicadas nas tabelas do boletim de 28/12. Preços de atacado, sem frete. Percentuais conforme publicados pela Seapa-MG.",
           "fontes": [
             {
-              "t": "Seapa-MG, Agrodados (boletim mais recente disponível)",
-              "u": "https://www.mg.gov.br/agricultura/agrodados/agricultura"
+              "t": "Seapa-MG / Hortifruti Cepea e Ceasa Minas (28/12)",
+              "u": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-14-12-26.pdf"
             }
           ]
         }

@@ -124,7 +124,7 @@
     rs.forEach(function (r) {
       var g = r.iso ? br(r.iso) : "Referências mensais e semanais";
       if (g !== last) { h += '<tr class="grp"><td colspan="7">' + esc(g) + "</td></tr>"; last = g; }
-      h += "<tr>" + btns(r) + '<td class="c-prod">' + esc(r.produto) + '<span class="unit">' + esc(r.unidade) + "</span></td><td>" + esc(r.praca) + "</td><td class=\"val\">" + precoHtml(r) + "</td><td class=\"vr\">" + varHtml(r.vari) + "</td><td class=\"dt\">" + esc(r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>" + verBtn(r) + "</tr>";
+      h += "<tr>" + btns(r) + '<td class="c-prod">' + esc(r.produto) + '<span class="unit">' + esc(r.unidade) + "</span></td><td>" + esc(r.praca) + "</td><td class=\"val\">" + precoHtml(r) + "</td><td class=\"vr\">" + varHtml(r.vari) + "</td><td class=\"dt\">" + esc(r.revisao ? r.dataTxt : r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>" + verBtn(r) + "</tr>";
     });
     return h + "</tbody></table></div>";
   }
@@ -144,7 +144,7 @@
       lst.forEach(function (r) {
         var s = hist.series[r.id], mapa = {}; if (s) s.p.forEach(function (x) { mapa[x[0]] = x[1]; });
         h += "<tr>" + btns(r) + "<td>" + esc(r.praca) + "</td>";
-        if (semHist) h += '<td class="val"><strong>' + esc(r.precoTxt) + '</strong></td><td class="dt">' + esc(r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>";
+        if (semHist) h += '<td class="val"><strong>' + esc(r.precoTxt) + '</strong></td><td class="dt">' + esc(r.revisao ? r.dataTxt : r.iso ? brCurto(r.iso) : r.dataTxt) + "</td>";
         else h += datas.map(function (d) { return '<td class="val">' + (mapa[d] != null ? esc(money(mapa[d])) : '<span class="dt">—</span>') + "</td>"; }).join("");
         h += verBtn(r) + "</tr>";
       });

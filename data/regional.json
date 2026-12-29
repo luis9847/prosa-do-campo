@@ -1,13 +1,21 @@
 {
-  "atualizadoEm": "2026-12-28T13:00:00-03:00",
+  "atualizadoEm": "2026-12-29T18:20:36.576Z",
   "itens": [
     {
-      "tipo": "Pecuária",
-      "titulo": "Boi gordo perde força antes do Natal; média de MG fica em R$ 385,53",
-      "texto": "Levantamento da Safras & Mercado divulgado pelo Canal Rural registra a média estadual de 23/12.",
-      "status": "23/12/2026",
-      "regiao": "Minas Gerais",
-      "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/"
+      "tipo": "Serviço rural",
+      "titulo": "Aguanil: consulte o calendário de plantio por cultura e solo",
+      "texto": "O calendário local do zoneamento agrícola organiza as janelas da safra 2026/27. Consulte a cultura, o solo, a cultivar e as regras vigentes antes de plantar.",
+      "status": "21 a 31/12/2026 · serviço",
+      "regiao": "Aguanil",
+      "url": "https://agenciasertao.com/agro/aguanil-mg/"
+    },
+    {
+      "tipo": "Serviço rural",
+      "titulo": "Campo Belo: calendário agrícola da virada do ano",
+      "texto": "Consulte as janelas locais do zoneamento para milho, feijão e outras culturas. Confirme as condições da propriedade e o calendário oficial com a assistência técnica.",
+      "status": "21 a 31/12/2026 · serviço",
+      "regiao": "Campo Belo",
+      "url": "https://agenciasertao.com/agro/campo-belo-mg/"
     },
     {
       "tipo": "Campo Belo",

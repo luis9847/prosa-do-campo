@@ -1,6 +1,119 @@
 {
-  "atualizadoEm": "2026-12-29T13:00:00-03:00",
+  "atualizadoEm": "2026-12-29T18:20:36.576Z",
   "itens": [
+    {
+      "titulo": "Cotações Pecuárias",
+      "fonte": "Seapa-MG",
+      "data": "29/12/2026",
+      "url": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf",
+      "tema": "leite",
+      "impacto": "Boletim confirma a referência de R$ 2,72/litro do Conseleite para leite de novembro, pago em dezembro.",
+      "regiao": "Minas Gerais",
+      "tipo": "boletim"
+    },
+    {
+      "titulo": "Cotações Agrícolas",
+      "fonte": "Seapa-MG",
+      "data": "29/12/2026",
+      "url": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-agricolas/cotacoes-agricolas-89.pdf",
+      "tema": "graos",
+      "impacto": "O boletim de indicadores de 28/12 traz referências nacionais e informa ausência de cotação do feijão carioca em Minas.",
+      "regiao": "Minas Gerais",
+      "tipo": "boletim"
+    },
+    {
+      "titulo": "Exportações do agro mineiro somam US$ 17 bilhões no período de janeiro a novembro",
+      "fonte": "Agência Minas",
+      "data": "28/12/2026",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/exportacoes-do-agro-mineiro-somam-us-17-bilhoes-no-periodo-de-janeiro-a-novembro",
+      "tema": "mercado",
+      "impacto": "A receita recuou em relação a 2025, mas o volume embarcado cresceu.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Boi gordo: frigoríficos reduzem abates na última semana do ano e arroba pode voltar a subir em janeiro",
+      "fonte": "Compre Rural",
+      "data": "28/12/2026",
+      "url": "https://www.comprerural.com/preco-da-arroba-do-boi-gordo-janeiro/",
+      "tema": "boi",
+      "impacto": "A redução das escalas no fim do ano limita a demanda imediata; eventual recuperação em janeiro depende das compras da indústria.",
+      "regiao": "Brasil"
+    },
+    {
+      "titulo": "Boletim Semanal de Hortaliças",
+      "fonte": "Seapa-MG",
+      "data": "28/12/2026",
+      "url": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-14-12-26.pdf",
+      "tema": "hortifruti",
+      "impacto": "Os preços do chuchu subiram, enquanto o quiabo e o tomate recuaram nas médias publicadas.",
+      "regiao": "Minas Gerais",
+      "tipo": "boletim"
+    },
+    {
+      "titulo": "Epamig encerra 2026 com mais de 300 projetos de pesquisa em andamento",
+      "fonte": "Diário do Comércio",
+      "data": "26/12/2026",
+      "url": "https://diariodocomercio.com.br/agronegocio/epamig-encerra-2026-300-projetos-pesquisa/",
+      "tema": "tecnologia",
+      "impacto": "A instituição termina o ano com 313 projetos em andamento e prevê ampliar o orçamento em 2027.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Minas conquista reconhecimento federal na inspeção de produtos de origem vegetal; cachaça e aguardente abrem a lista",
+      "fonte": "Agência Minas",
+      "data": "22/12/2026",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/minas-conquista-reconhecimento-federal-na-inspecao-de-produtos-de-origem-vegetal-cachaca-e-aguardente-abrem-a-lista",
+      "tema": "producao",
+      "impacto": "O reconhecimento amplia a atuação do IMA na inspeção de bebidas de origem vegetal.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "SeloVerde-MG ajuda produtores mineiros a se prepararem para novas exigências ambientais da União Europeia",
+      "fonte": "Agência Minas",
+      "data": "21/12/2026",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/seloverde-mg-ajuda-produtores-mineiros-a-se-prepararem-para-novas-exigencias-ambientais-da-uniao-europeia",
+      "tema": "mercado",
+      "impacto": "A plataforma estadual oferece informações ambientais para apoiar a rastreabilidade das propriedades.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Governo de Minas lança guia de exportação do café mineiro",
+      "fonte": "Agência Minas",
+      "data": "21/12/2026",
+      "url": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-lanca-guia-de-exportacao-do-cafe-mineiro",
+      "tema": "cafe",
+      "impacto": "O guia apresenta mercados internacionais e orientações para cooperativas e cafeicultores.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Emater-MG orienta como estimar peso de bovinos sem uso de balança",
+      "fonte": "Seapa-MG / Emater-MG",
+      "data": "18/12/2026",
+      "url": "https://www.mg.gov.br/agricultura/noticias/emater-mg-orienta-como-estimar-peso-de-bovinos-sem-uso-de-balanca",
+      "tema": "boi",
+      "impacto": "A cartilha apresenta métodos de acompanhamento do peso e recomenda organização dos registros sanitários.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Uvas PIWIs evidenciam novo marco na vitivinicultura do Sudeste brasileiro",
+      "fonte": "Seapa-MG / Epamig",
+      "data": "17/12/2026",
+      "url": "https://www.mg.gov.br/agricultura/noticias/uvas-piwis-evidenciam-novo-marco-na-vitivinicultura-do-sudeste-brasileiro",
+      "tema": "producao",
+      "impacto": "Pesquisas no Sul de Minas avaliam variedades resistentes a doenças e alternativas para vinhos de verão.",
+      "regiao": "Minas Gerais"
+    },
+    {
+      "titulo": "Quando a tecnologia leva sabor, qualidade e tradição à mesa de Natal",
+      "fonte": "Seapa-MG / Epamig",
+      "data": "15/12/2026",
+      "url": "https://www.mg.gov.br/agricultura/noticias/quando-tecnologia-leva-sabor-qualidade-e-tradicao-mesa-de-natal",
+      "tema": "tecnologia",
+      "impacto": "Pesquisas mineiras ajudam a desenvolver cafés, laticínios, azeites e vinhos com maior valor agregado.",
+      "regiao": "Minas Gerais"
+    }
+  ],
+  "historico": [
     {
       "titulo": "Feijão recua 3,73% em Minas e lidera as quedas do agro nesta terça",
       "fonte": "O Tempo",

@@ -12,7 +12,8 @@ try { hist = JSON.parse(fs.readFileSync(destino, "utf8")); } catch (e) {}
 hist.series = hist.series || {};
 function somar(d) {
   flatten(d).forEach(function (r) {
-    if (!r.iso || r.preco == null) return;
+    if (!r.iso || r.preco == null || r.revisao) return;
+    if ([0, 6].indexOf(new Date(r.iso + "T12:00:00Z").getUTCDay()) >= 0) return;
     const s = (hist.series[r.id] = hist.series[r.id] || { nome: r.produto + " · " + r.praca, un: r.unidade, p: [] });
     s.nome = r.produto + " · " + r.praca; s.un = r.unidade;
     const i = s.p.findIndex(function (x) { return x[0] === r.iso; });
