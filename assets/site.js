@@ -18,7 +18,7 @@ function safeUrl(u) { return typeof u === "string" && u.indexOf("https://") === 
 function safeImage(u) { return safeUrl(u) || (typeof u === "string" && /^assets\/[a-z0-9_-]+\.(?:jpg|jpeg|png|webp|avif)$/i.test(u) ? u : ""); }
 function link(t, u) { var s = safeUrl(u); return s ? '<a href="' + esc(s) + '" target="_blank" rel="noopener">' + esc(t) + "</a>" : esc(t); }
 function $(id) { return document.getElementById(id); }
-var DATA_VERSION = "20261229-editorial2";
+var DATA_VERSION = "20261230-growth3";
 function cachedNotice() { var box = $("data-freshness"); if (box) box.hidden = false; }
 function getJson(url) {
   var u = PREVIEW ? url : url + "?v=" + DATA_VERSION + "&t=" + Date.now();
@@ -509,20 +509,13 @@ function adUrl(u, placement) {
     x.searchParams.set("utm_medium", "anuncio");
     x.searchParams.set("utm_campaign", "meu-gado");
     x.searchParams.set("prosa_placement", placement);
-    x.searchParams.set("prosa_click_id", "pc_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8));
+    x.searchParams.set("utm_content", PAGE + "-" + placement);
+    x.searchParams.delete("prosa_click_id");
     return x.toString();
   } catch (e) { return s; }
 }
 function trackAdClicks(root) {
-  if (!root) return;
-  Array.prototype.forEach.call(root.querySelectorAll("a[data-ad-placement]"), function (a) {
-    a.addEventListener("click", function () {
-      var p = { event: "meu_gado_anuncio_clique", placement: a.getAttribute("data-ad-placement"), url: a.href, source: "prosa-do-campo" };
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push(p);
-      if (typeof window.gtag === "function") window.gtag("event", "meu_gado_anuncio_clique", p);
-    });
-  });
+  if (window.ProsaMetrics) window.ProsaMetrics.observeAds(root);
 }
 function anuncioDicas(area) {
   adGadoOk = area === "corte" || area === "recria" || area === "leite";
@@ -535,9 +528,9 @@ function aplicaAnuncios() {
 }
 function loadAnuncios() {
   getJson("data/anuncios.json").then(function (d) {
-    var t = d.topo;
+    var t = d.topo, pos = (PAGE === "materia" || PAGE === "materia-estatica") ? "materia" : "topo";
     if (t && safeUrl(t.url) && $("ad-top")) {
-      setHtml("ad-top", '<a class="ad-banner wrap" data-ad-placement="topo" href="' + esc(adUrl(t.url, "topo")) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
+      setHtml("ad-top", '<a class="ad-banner wrap" data-ad-placement="' + pos + '" href="' + esc(adUrl(t.url, pos)) + '" target="_blank" rel="sponsored noopener" aria-label="Anúncio: ' + esc(t.titulo) + '"><img class="ad-logo" src="assets/meu-gado-logo.png" width="96" height="96" alt="Meu Gado"><span class="ad-txt"><span class="ad-lab">Anúncio · Meu Gado</span><strong>' + esc(t.titulo) + "</strong><span class=\"ad-sub\">" + esc(t.texto) + '</span><span class="btn">' + esc(t.botao) + '</span></span><img class="ad-photo" src="assets/meu-gado-rebanho.jpg" width="626" height="418" alt="Rebanho nelore pastando em Minas Gerais"></a>');
       trackAdClicks($("ad-top"));
       adTopPronto = true;
       aplicaAnuncios();

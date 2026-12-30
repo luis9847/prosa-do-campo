@@ -4,109 +4,145 @@
       "path": "materias/cotacoes-pecuarias-1g2qqrn.html",
       "source": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-pecuarias/cotacoes-pecuarias-89.pdf",
       "published": "2026-12-29",
-      "title": "Cotações Pecuárias"
+      "title": "Cotações Pecuárias",
+      "description": "Boletim confirma a referência de R$ 2,72/litro do Conseleite para leite de novembro, pago em dezembro.",
+      "category": "Pecuária"
     },
     "cotacoes-agricolas-1xpppad": {
       "path": "materias/cotacoes-agricolas-1xpppad.html",
       "source": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/cotacoes/cotacoes-agricolas/cotacoes-agricolas-89.pdf",
       "published": "2026-12-29",
-      "title": "Cotações Agrícolas"
+      "title": "Cotações Agrícolas",
+      "description": "O boletim de indicadores de 28/12 traz referências nacionais e informa ausência de cotação do feijão carioca em Minas.",
+      "category": "Agricultura"
     },
     "exportacoes-do-agro-mineiro-somam-us-17-bilhoes-no-periodo-de-janeiro-a-novembro-qu04zl": {
       "path": "materias/exportacoes-do-agro-mineiro-somam-us-17-bilhoes-no-periodo-de-janeiro-a-novembro-qu04zl.html",
       "source": "https://www.agenciaminas.mg.gov.br/noticia/exportacoes-do-agro-mineiro-somam-us-17-bilhoes-no-periodo-de-janeiro-a-novembro",
       "published": "2026-12-29",
-      "title": "Exportações do agro mineiro somam US$ 17 bilhões no período de janeiro a novembro"
+      "title": "Exportações do agro mineiro somam US$ 17 bilhões no período de janeiro a novembro",
+      "description": "A receita recuou em relação a 2025, mas o volume embarcado cresceu.",
+      "category": "Mercado"
     },
     "boi-gordo-frigorificos-reduzem-abates-na-ultima-semana-do-ano-e-arroba-pode-voltar-a-sub-jo0ibk": {
       "path": "materias/boi-gordo-frigorificos-reduzem-abates-na-ultima-semana-do-ano-e-arroba-pode-voltar-a-sub-jo0ibk.html",
       "source": "https://www.comprerural.com/preco-da-arroba-do-boi-gordo-janeiro/",
       "published": "2026-12-29",
-      "title": "Boi gordo: frigoríficos reduzem abates na última semana do ano e arroba pode voltar a subir em janeiro"
+      "title": "Boi gordo: frigoríficos reduzem abates na última semana do ano e arroba pode voltar a subir em janeiro",
+      "description": "A redução das escalas no fim do ano limita a demanda imediata; eventual recuperação em janeiro depende das compras da indústria.",
+      "category": "Pecuária"
     },
     "boletim-semanal-de-hortalicas-1aaibf1": {
       "path": "materias/boletim-semanal-de-hortalicas-1aaibf1.html",
       "source": "https://www.mg.gov.br/system/files/media/agricultura/documento_detalhado/2026/dados-conjunturais/boletim-semanal-de-precos-hortalicas/precos-hortalicas-semanal-14-12-26.pdf",
       "published": "2026-12-29",
-      "title": "Boletim Semanal de Hortaliças"
+      "title": "Boletim Semanal de Hortaliças",
+      "description": "Os preços do chuchu subiram, enquanto o quiabo e o tomate recuaram nas médias publicadas.",
+      "category": "Agricultura"
     },
     "epamig-encerra-2026-com-mais-de-300-projetos-de-pesquisa-em-andamento-1igdor8": {
       "path": "materias/epamig-encerra-2026-com-mais-de-300-projetos-de-pesquisa-em-andamento-1igdor8.html",
       "source": "https://diariodocomercio.com.br/agronegocio/epamig-encerra-2026-300-projetos-pesquisa/",
       "published": "2026-12-29",
-      "title": "Epamig encerra 2026 com mais de 300 projetos de pesquisa em andamento"
+      "title": "Epamig encerra 2026 com mais de 300 projetos de pesquisa em andamento",
+      "description": "A instituição termina o ano com 313 projetos em andamento e prevê ampliar o orçamento em 2027.",
+      "category": "Tecnologia"
     },
     "minas-conquista-reconhecimento-federal-na-inspecao-de-produtos-de-origem-vegetal-cachaca-19eu2vt": {
       "path": "materias/minas-conquista-reconhecimento-federal-na-inspecao-de-produtos-de-origem-vegetal-cachaca-19eu2vt.html",
       "source": "https://www.agenciaminas.mg.gov.br/noticia/minas-conquista-reconhecimento-federal-na-inspecao-de-produtos-de-origem-vegetal-cachaca-e-aguardente-abrem-a-lista",
       "published": "2026-12-29",
-      "title": "Minas conquista reconhecimento federal na inspeção de produtos de origem vegetal; cachaça e aguardente abrem a lista"
+      "title": "Minas conquista reconhecimento federal na inspeção de produtos de origem vegetal; cachaça e aguardente abrem a lista",
+      "description": "O reconhecimento amplia a atuação do IMA na inspeção de bebidas de origem vegetal.",
+      "category": "Agricultura"
     },
     "seloverde-mg-ajuda-produtores-mineiros-a-se-prepararem-para-novas-exigencias-ambientais-qzpkee": {
       "path": "materias/seloverde-mg-ajuda-produtores-mineiros-a-se-prepararem-para-novas-exigencias-ambientais-qzpkee.html",
       "source": "https://www.agenciaminas.mg.gov.br/noticia/seloverde-mg-ajuda-produtores-mineiros-a-se-prepararem-para-novas-exigencias-ambientais-da-uniao-europeia",
       "published": "2026-12-29",
-      "title": "SeloVerde-MG ajuda produtores mineiros a se prepararem para novas exigências ambientais da União Europeia"
+      "title": "SeloVerde-MG ajuda produtores mineiros a se prepararem para novas exigências ambientais da União Europeia",
+      "description": "A plataforma estadual oferece informações ambientais para apoiar a rastreabilidade das propriedades.",
+      "category": "Mercado"
     },
     "governo-de-minas-lanca-guia-de-exportacao-do-cafe-mineiro-tc2rml": {
       "path": "materias/governo-de-minas-lanca-guia-de-exportacao-do-cafe-mineiro-tc2rml.html",
       "source": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-lanca-guia-de-exportacao-do-cafe-mineiro",
       "published": "2026-12-29",
-      "title": "Governo de Minas lança guia de exportação do café mineiro"
+      "title": "Governo de Minas lança guia de exportação do café mineiro",
+      "description": "O guia apresenta mercados internacionais e orientações para cooperativas e cafeicultores.",
+      "category": "Agricultura"
     },
     "emater-mg-orienta-como-estimar-peso-de-bovinos-sem-uso-de-balanca-1vrudwr": {
       "path": "materias/emater-mg-orienta-como-estimar-peso-de-bovinos-sem-uso-de-balanca-1vrudwr.html",
       "source": "https://www.mg.gov.br/agricultura/noticias/emater-mg-orienta-como-estimar-peso-de-bovinos-sem-uso-de-balanca",
       "published": "2026-12-29",
-      "title": "Emater-MG orienta como estimar peso de bovinos sem uso de balança"
+      "title": "Emater-MG orienta como estimar peso de bovinos sem uso de balança",
+      "description": "A cartilha apresenta métodos de acompanhamento do peso e recomenda organização dos registros sanitários.",
+      "category": "Pecuária"
     },
     "uvas-piwis-evidenciam-novo-marco-na-vitivinicultura-do-sudeste-brasileiro-1t160gm": {
       "path": "materias/uvas-piwis-evidenciam-novo-marco-na-vitivinicultura-do-sudeste-brasileiro-1t160gm.html",
       "source": "https://www.mg.gov.br/agricultura/noticias/uvas-piwis-evidenciam-novo-marco-na-vitivinicultura-do-sudeste-brasileiro",
       "published": "2026-12-29",
-      "title": "Uvas PIWIs evidenciam novo marco na vitivinicultura do Sudeste brasileiro"
+      "title": "Uvas PIWIs evidenciam novo marco na vitivinicultura do Sudeste brasileiro",
+      "description": "Pesquisas no Sul de Minas avaliam variedades resistentes a doenças e alternativas para vinhos de verão.",
+      "category": "Agricultura"
     },
     "quando-a-tecnologia-leva-sabor-qualidade-e-tradicao-a-mesa-de-natal-17q0irp": {
       "path": "materias/quando-a-tecnologia-leva-sabor-qualidade-e-tradicao-a-mesa-de-natal-17q0irp.html",
       "source": "https://www.mg.gov.br/agricultura/noticias/quando-tecnologia-leva-sabor-qualidade-e-tradicao-mesa-de-natal",
       "published": "2026-12-29",
-      "title": "Quando a tecnologia leva sabor, qualidade e tradição à mesa de Natal"
+      "title": "Quando a tecnologia leva sabor, qualidade e tradição à mesa de Natal",
+      "description": "Pesquisas mineiras ajudam a desenvolver cafés, laticínios, azeites e vinhos com maior valor agregado.",
+      "category": "Tecnologia"
     },
     "sobe-para-cinco-o-numero-de-mortes-no-periodo-chuvoso-em-minas-s5nhk6": {
       "path": "materias/sobe-para-cinco-o-numero-de-mortes-no-periodo-chuvoso-em-minas-s5nhk6.html",
       "source": "https://rede98.com.br/noticias/minas-gerais/sobe-para-cinco-o-numero-de-mortes-no-periodo-chuvoso-em-minas/",
       "published": "2026-12-29",
-      "title": "Sobe para cinco o número de mortes no período chuvoso em Minas"
+      "title": "Sobe para cinco o número de mortes no período chuvoso em Minas",
+      "description": "Segundo a Defesa Civil, são cinco mortes, 68 municípios em emergência e cerca de 503 mil pessoas afetadas no período chuvoso.",
+      "category": "Clima"
     },
     "mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce-8mma2g": {
       "path": "materias/mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce-8mma2g.html",
       "source": "https://www.em.com.br/gerais/2026/12/7551327-mg-temporal-alaga-ruas-de-cidades-da-zona-da-mata-e-vale-do-rio-doce.html",
       "published": "2026-12-29",
-      "title": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce"
+      "title": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce",
+      "description": "A chuva da noite de terça causou enchentes e enxurradas em Caratinga e Manhuaçu.",
+      "category": "Clima"
     },
     "produtor-de-aguanil-onde-buscar-apoio-tecnico-para-a-safra-121y5p9": {
       "path": "materias/produtor-de-aguanil-onde-buscar-apoio-tecnico-para-a-safra-121y5p9.html",
       "source": "https://www.aguanil.mg.gov.br/portal/telefones",
       "published": "2026-12-29",
-      "title": "Produtor de Aguanil: onde buscar apoio técnico para a safra"
+      "title": "Produtor de Aguanil: onde buscar apoio técnico para a safra",
+      "description": "A lista de serviços da Prefeitura de Aguanil inclui o escritório da Emater. Confira como procurar orientação antes de planejar a produção.",
+      "category": "Prosa Regional"
     },
     "aguanil-consulte-o-calendario-de-plantio-por-cultura-e-solo-15e41pn": {
       "path": "materias/aguanil-consulte-o-calendario-de-plantio-por-cultura-e-solo-15e41pn.html",
       "source": "https://agenciasertao.com/agro/aguanil-mg/",
       "published": "2026-12-29",
-      "title": "Aguanil: consulte o calendário de plantio por cultura e solo"
+      "title": "Aguanil: consulte o calendário de plantio por cultura e solo",
+      "description": "O calendário local do zoneamento agrícola organiza as janelas da safra 2026/27. Consulte a cultura, o solo, a cultivar e as regras vigentes antes de plantar.",
+      "category": "Prosa Regional"
     },
     "campo-belo-calendario-agricola-da-virada-do-ano-1itjbka": {
       "path": "materias/campo-belo-calendario-agricola-da-virada-do-ano-1itjbka.html",
       "source": "https://agenciasertao.com/agro/campo-belo-mg/",
       "published": "2026-12-29",
-      "title": "Campo Belo: calendário agrícola da virada do ano"
+      "title": "Campo Belo: calendário agrícola da virada do ano",
+      "description": "Consulte as janelas locais do zoneamento para milho, feijão e outras culturas. Confirme as condições da propriedade e o calendário oficial com a assistência técnica.",
+      "category": "Prosa Regional"
     },
     "municipio-debate-prioridades-da-agricultura-familiar-para-2027-1vkhhy": {
       "path": "materias/municipio-debate-prioridades-da-agricultura-familiar-para-2027-1vkhhy.html",
       "source": "https://www.campobelo.mg.gov.br/portal/noticias/0/3/5100/Planejamento-da-agricultura-familiar-e-prioridades-para-2027",
       "published": "2026-12-29",
-      "title": "Município debate prioridades da agricultura familiar para 2027"
+      "title": "Município debate prioridades da agricultura familiar para 2027",
+      "description": "Audiência pública tratou do planejamento, assistência técnica da Emater e Serviço de Inspeção.",
+      "category": "Prosa Regional"
     }
   }
 }

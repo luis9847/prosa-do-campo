@@ -97,3 +97,7 @@ Para mostrar a diferença em reais, preencha também `comparacao` no item do tic
 - As matérias são resumos editoriais ou serviços próprios, nunca reportagens exclusivas sem apuração. Mantenha os links específicos, datas de referência, indicação de ilustração e créditos. Para conteúdo próprio adicional, preencha `editorial: true`, `corpo` (parágrafos próprios) e `fontes` complementares conforme os exemplos de `data/regional.json`.
 - Revise `data/agenda.json`. Só inclua eventos futuros com status confirmado, data ISO (AAAA-MM-DD), município, categoria e URL do organizador. Programação recorrente sem próxima data confirmada deve permanecer em `recorrentes`; não invente datas nem divulgue evento vencido como próximo.
 - A página de sugestões está preparada sem contato oficial; nenhum formulário ou envio deve ser habilitado até o proprietário fornecer um canal.
+
+## Crescimento e monetização (30/12/2026)
+- Ao executar `node tools/gerar-materias.js`, inclua também `arquivo.html` e `feed.xml` (RSS) no commit, junto das matérias, índice e sitemap. Preserve as URLs do arquivo.
+- A configuração de métricas `assets/metrics-config.js` permanece desativada até o proprietário fornecer ID e autorizar ativação. Não invente números, contatos ou anúncios. Siga `CRESCIMENTO-MONETIZACAO.md`. A rotina diária continua em dias úteis às 13h.

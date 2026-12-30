@@ -593,3 +593,36 @@ nav.sections .links a { min-height: 28px; display: flex; align-items: center; }
 .agenda-event { border-left:4px solid var(--good); }
 .agenda-event .meta { color:var(--muted); font-weight:700; font-size:.8rem; margin-bottom:8px; }
 @media(max-width:760px){.brand .brand-name{font-size:1.6rem}.article-reading{padding:18px 16px}.article-main{padding-top:16px}.agenda-grid{grid-template-columns:1fr}.agenda-filters label{flex:1 1 145px}.article-actions .btn,.article-copy{min-height:44px}}
+
+/* Etapa 3: crescimento comercial e métricas opcionais */
+.brand-name {font-size:1.9rem;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.05}
+.commercial-hero {position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:28px;align-items:center;margin-top:24px;overflow:hidden}
+.commercial-hero h1 {font-size:clamp(1.8rem,4.4vw,3.1rem);line-height:1.05;margin:6px 0 12px;letter-spacing:-.035em}
+.commercial-hero img {width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:8px}
+.commercial-hero small {grid-column:2;color:var(--muted);margin-top:-24px;font-size:.75rem}
+.commercial-eyebrow,.commercial-type {font-size:.77rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.commercial-section {margin-block:22px}
+.commercial-section h2 {margin-bottom:10px}
+.commercial-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.commercial-grid h3 {margin-top:8px}
+.growth-links {display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-block:24px}
+.growth-links>div {padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--surface,#fff)}
+.growth-links h2 {font-size:1.18rem;margin-bottom:6px}
+.growth-links p {color:var(--muted);margin:4px 0 10px}
+.growth-actions {display:flex;gap:10px 18px;flex-wrap:wrap}
+.growth-links a,.archive-link a {font-weight:600}
+.archive-list {list-style:none;margin:0;padding:0}
+.archive-list li {display:flex;flex-direction:column;gap:6px;padding:14px 0;border-bottom:1px solid var(--line)}
+.archive-list li:last-child {border-bottom:0}
+.archive-list a {font-weight:700;font-size:1.05rem}
+.archive-link {margin:18px 0}
+.article-ad {margin:32px 0 12px}
+.footer-settings {border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.metrics-choice {position:fixed;bottom:14px;right:14px;left:auto;z-index:1000;max-width:440px;padding:18px;background:#fff;color:#16263b;border:1px solid #c8d2df;border-radius:12px;box-shadow:0 8px 30px #0b21402a}
+.metrics-choice p {font-size:.9rem;margin:6px 0 12px}
+.metrics-actions {display:flex;gap:10px;flex-wrap:wrap}
+.metrics-actions button {flex:1;min-height:44px;border:1px solid #174596;background:#fff;color:#174596;border-radius:6px;font-weight:700;cursor:pointer}
+.metrics-actions button:last-child {background:#174596;color:white}
+.metrics-actions button:focus-visible,.footer-settings:focus-visible {outline:3px solid #e0bb44;outline-offset:3px}
+@media(max-width:760px){.commercial-hero,.commercial-grid,.growth-links{grid-template-columns:1fr}.commercial-hero small{grid-column:1}.brand-name{font-size:1.6rem}}
+@media(max-width:480px){.brand-name{font-size:1.35rem}.metrics-choice{left:10px;right:10px;bottom:10px;max-width:none}}
